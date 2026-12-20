@@ -123,7 +123,7 @@ fn main() -> Result<()> {
             solutes.entry(domain).or_default().insert(s[0].to_string());
             for &j in cols {
                 let val = v[j].parse::<f64>()?;
-                let label = format!("{}_{}", domain, &r_headers()[j]);
+                let label = format!("{}_{}", domain, r_headers()[j]);
                 *invalid.entry(label.clone()).or_default() += usize::from(val >= 0.);
                 out.entry(label)
                     .or_default()

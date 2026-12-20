@@ -1,0 +1,23 @@
+{
+  "binary_endpoint_rows": 18,
+  "by_doi": {
+    "10.1021/acsomega.5c10953": 12,
+    "10.1021/acsomega.6c04286": 15,
+    "10.3390/molecules24183404": 60,
+    "10.3390/molecules26113091": 75,
+    "10.3390/molecules27041437": 50,
+    "10.3390/molecules27134043": 60,
+    "10.3390/ph13110395": 99
+  },
+  "changes": "Flattened whitespace and superscripts; removed parenthetical SD only for numeric projection; applied declared scale. p in kPa. No imputed identities. Retained labels and printed SD text.",
+  "data": "literature_data.csv",
+  "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+  "locator": "XML table-wrap id and one-based body tr and td. PDF pages counted from 1.",
+  "peg400_rows": 15,
+  "publication_solute_reported_solvent_keys": 57,
+  "records": 371,
+  "restriction": "No supplement extraction or automatic benchmark admission. UID uniqueness is not evidence of independence. Dose, safety or production use unsupported.",
+  "rows_shared_doi": 0,
+  "snapshot": "2026-12-20",
+  "upstream": "PMC Open Access version 1, JATS XML. See article_manifest.csv and raw.sha256"
+}

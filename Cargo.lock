@@ -1601,6 +1601,7 @@ dependencies = [
  "flate2",
  "rayon",
  "serde_json",
+ "sha2 0.10.9",
  "solventiq-core",
  "solventiq-uncertainty",
  "tar",

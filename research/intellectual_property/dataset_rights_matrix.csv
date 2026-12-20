@@ -1,0 +1,33 @@
+asset,version,terms_or_signal,local_scope,commercial_decision_before_launch,evidence
+BigSolDB,2.2,CC BY 4.0 record,training and evaluation,Conditional on source and attribution review including adapted curves and model artifacts,https://zenodo.org/records/22648301
+BigSolDB,2.0,CC BY 4.0 record,historical replay only,Keep attribution and revision trail separate,https://zenodo.org/records/15094979
+MixtureSolDB,18660057,CC BY 4.0 record,conditional models and diagnostics,Review upstream sources and endpoints as well as credits,https://zenodo.org/records/18660057
+SolProp,1.2,CC BY 4.0 record,inventory and article overlap,Hold QM and compiled rows for origin and simulation terms review,https://zenodo.org/records/5970538
+SolProp pretrained models,1.2 checkpoint folder,record license alone insufficient for chain of title,unloaded,Hold pending checkpoint terms and training corpora and leakage audit,https://doi.org/10.1021/jacs.2c01768
+ThermoML,2020-09-30,archive availability with publisher permission,census and local aggregate diagnostics,Hold commercial training and redistribution until publisher and NIST terms reconciled,https://www.nist.gov/mml/acmd/trc/thermoml/thermoml-archive
+NIST Chemistry WebBook and IUPAC solubility,SRD 69 and 106,SRD rules apply separately,discovery only,Verify product-specific agreement before use,https://www.nist.gov/open/license
+AqSolDB,1.0,CC0 1.0 metadata,quality checks,Verify upstream source licenses before including data or descriptors,https://doi.org/10.7910/DVN/OVHAW8
+FreeSolv,0.52,CC BY 4.0 data and MIT code,reference statistics,Observe upstream caveat and preserve credits and software notices separately,https://github.com/MobleyLab/FreeSolv/tree/6c7d19b4b565537365ffd22006aa2cd4643200c6
+Solubility of amlodipine besylate,14771033,CC BY 4.0 record,quality checks,Preserve notices and exclude undersaturated endpoints from equilibrium fitting,https://zenodo.org/records/14771033
+SolCbio3Database,18624099,CC BY 4.0 record,reference only,Review underlying reused sources and malformed IDs,https://zenodo.org/records/18624099
+Fusion Cycle,16275416,CC BY 4.0 record,inventory,Hold COSMO calculations and merged labels pending origin review,https://zenodo.org/records/16275416
+Deep eutectic systems,20640835,CC BY 4.0 record,inventory,Review source compilation and intended scope,https://zenodo.org/records/20640835
+SoluBench,4ea06a4ef87859c52117cc4afee382402e82584c,CC BY 4.0 repository,benchmark replay only,Review upstream model outputs independently and prohibit using test prompts as training,https://github.com/levakrasnovs/SoluBench/tree/4ea06a4ef87859c52117cc4afee382402e82584c
+Gemfibrozil supplement,8123927,CC BY 4.0 Figshare,provenance only,No independent experimental rows inferred,https://doi.org/10.6084/m9.figshare.8123927.v1
+ACS supplementary material,31423073,CC BY-NC 4.0 Figshare,retained but excluded,Exclude from commercial research and distribution unless separate rights secured,https://api.figshare.com/v2/articles/31423073
+ACS supplementary material,33085291,CC BY-NC 4.0 Figshare,retained but excluded,Exclude from commercial research and distribution unless separate rights secured,https://api.figshare.com/v2/articles/33085291
+Mendeley blocked records,4 records version 1,CC BY 4.0 catalog entries,metadata only,No payload use until legitimate access and object-specific check,https://data.mendeley.com/datasets/g686s23sy5/1
+Dortmund Data Bank and restricted updates,commercial collections,No blanket license identified,excluded,Require explicit data and model rights,https://www.ddbst.com/ddb.html
+Published UNIFAC tables,original model,Public display separate from use rights,theory research only,Clear every compilation and model version before embedding,https://www.ddbst.com/published-parameters-unifac.html
+FeOs parameter files,version-dependent JSON,Previously published parameters cited in repository,isolated synthetic probe without importing tables,Review original citations and individual parameter terms,https://github.com/feos-org/feos/tree/main/parameters
+Founder BitMako,MIT license blob 97b9405c157d09c147a26a650be990c39336af06,MIT software only,review only,Retain notices and audit joint ownership plus independent data permissions,https://github.com/AndrejRumenovski/bitmako/blob/main/LICENSE
+Founder StericX,manifest blob 01b8d62f09e1082f08cb890ad748c9c50c38e714,MIT OR Apache-2.0 software only,review only,Check third-party notices and restricted benchmarks and coordinate rights,https://github.com/AndrejRumenovski/StericX/blob/main/Cargo.toml
+Customer materials,prospective,No grant received,no customer data,Written scope for analysis and retention and optional model fitting plus deletion,local contract required
+Journal article PMC12980224.1,10.1021/acsomega.5c10953,CC BY 4.0 JATS main article,main article only,Check table credits and exclude supplements absent separate terms,https://doi.org/10.1021/acsomega.5c10953
+Journal article PMC13074312.1,10.3390/molecules31071117,CC BY 4.0 JATS main article,main article only,Check table credits and exclude supplements absent separate terms,https://doi.org/10.3390/molecules31071117
+Journal article PMC13470819.1,10.1021/acsomega.6c04286,CC BY 4.0 JATS main article,main article only,Check table credits and exclude supplements absent separate terms,https://doi.org/10.1021/acsomega.6c04286
+Journal article PMC6767300.1,10.3390/molecules24183404,CC BY 4.0 JATS main article,main article only,Check table credits and exclude supplements absent separate terms,https://doi.org/10.3390/molecules24183404
+Journal article PMC7696640.1,10.3390/ph13110395,CC BY 4.0 JATS main article,main article only,Check table credits and exclude supplements absent separate terms,https://doi.org/10.3390/ph13110395
+Journal article PMC8196874.1,10.3390/molecules26113091,CC BY 4.0 JATS main article,main article only,Check table credits and exclude supplements absent separate terms,https://doi.org/10.3390/molecules26113091
+Journal article PMC8879539.1,10.3390/molecules27041437,CC BY 4.0 JATS main article,main article only,Check table credits and exclude supplements absent separate terms,https://doi.org/10.3390/molecules27041437
+Journal article PMC9268579.1,10.3390/molecules27134043,CC BY 4.0 JATS main article,main article only,Check table credits and exclude supplements absent separate terms,https://doi.org/10.3390/molecules27134043

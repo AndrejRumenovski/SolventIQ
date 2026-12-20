@@ -160,7 +160,7 @@ impl<'a> Model<'a> {
     }
 }
 fn audit(split: usize, roles: &[Vec<&Row>; 3], w: &mut Writer) -> Result<()> {
-    for i in 0..AXES.len() {
+    for (i, axis) in AXES.iter().enumerate() {
         let groups = roles.each_ref().map(|v| {
             v.iter()
                 .map(|r| r.key[i].as_str())
@@ -178,7 +178,7 @@ fn audit(split: usize, roles: &[Vec<&Row>; 3], w: &mut Writer) -> Result<()> {
                 .count();
             w.serialize((
                 AXES[split],
-                AXES[i],
+                axis,
                 ROLES[a],
                 ROLES[b],
                 groups[a].len(),

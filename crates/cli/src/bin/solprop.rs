@@ -60,7 +60,7 @@ fn main() -> Result<()> {
                 let skip = usize::from(sheet != "Abraham_references");
                 let headers = r.rows().next().unwrap();
                 let distinct = |col: &str| {
-                    if let Some(j) = headers.iter().position(|v| v.to_string() == col) {
+                    if let Some(j) = headers.iter().position(|v| v == col) {
                         r.rows()
                             .skip(skip)
                             .map(|x| x[j].to_string())

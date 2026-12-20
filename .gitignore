@@ -16,3 +16,4 @@ __pycache__/
 
 # Rebuild using experiments/pure_solvents/replay.sh
 /experiments/pure_solvents/predictions.csv
+/data/archives/

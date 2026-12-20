@@ -1,0 +1,60 @@
+{
+  "id": "03",
+  "responsibilities": "Literature and numerical supplement extraction",
+  "status": "completed_with_limits",
+  "completed": [
+    "Acquired eight PMC articles with 7 supplements and Figshare 8123927",
+    "Inspected eight CC BY 4.0 article licenses, excluded separately licensed ACS supplements",
+    "Extracted 371 main-table observations with Rust",
+    "3 tests, strict Clippy and SHA-256 replay passed",
+    "Literature review and supplement rights screen"
+  ],
+  "sources": [
+    "https://api.figshare.com/v2/articles/31423073",
+    "https://api.figshare.com/v2/articles/33085291",
+    "https://api.figshare.com/v2/articles/8123927",
+    "https://doi.org/10.1021/acs.cgd.5c01655",
+    "https://doi.org/10.1021/acs.jcim.6c03244",
+    "https://doi.org/10.1021/acs.oprd.9b00244",
+    "https://doi.org/10.1021/acsomega.5c10953",
+    "https://doi.org/10.1021/acsomega.6c04286",
+    "https://doi.org/10.1021/jacs.2c01768",
+    "https://doi.org/10.1038/s41597-025-05559-8",
+    "https://doi.org/10.1080/03639045.2019.1594884",
+    "https://doi.org/10.3390/molecules21050593",
+    "https://doi.org/10.3390/molecules24183404",
+    "https://doi.org/10.3390/molecules26113091",
+    "https://doi.org/10.3390/molecules27041437",
+    "https://doi.org/10.3390/molecules27134043",
+    "https://doi.org/10.3390/molecules31071117",
+    "https://doi.org/10.3390/ph13110395",
+    "https://orbit.dtu.dk/en/publications/a-computer-aided-molecular-design-framework-for-crystallization-s/",
+    "https://pmc-oa-opendata.s3.amazonaws.com/",
+    "https://pure.ul.ie/en/publications/nucleation-kinetics-based-solvent-selection-for-the-liquid-antiso/",
+    "https://www.mdpi.com/about/termsofuse",
+    "https://www.sciencedirect.com/science/article/pii/S0022024823004888",
+    "https://www.sciencedirect.com/science/article/pii/S0098135425002741",
+    "https://www.sciencedirect.com/science/article/pii/S0378381210004565",
+    "https://zenodo.org/records/18660057"
+  ],
+  "files": [
+    "research/literature",
+    "data/raw/literature"
+  ],
+  "findings": [
+    "Eight tables from seven papers. No matching primary DOI. Unknown laboratory independence.",
+    "18 endpoint cells, 15 PEG-400 entries, 11 amygdalin rows outside methods temperature range.",
+    "ACS supplementary licenses can be narrower than parent licenses."
+  ],
+  "unresolved": [
+    "Commercial rights review for supplements",
+    "Non-commercial terms for 31423073 and 33085291"
+  ],
+  "dependencies": [
+    "A01 catalog",
+    "BigSolDB 2.2 and MixtureSolDB"
+  ],
+  "next_actions": [
+    "Resolve retained form, endpoint contradictions and third-party rights before promotion."
+  ]
+}

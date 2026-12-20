@@ -1,0 +1,44 @@
+{
+  "resolved_third_party_by_build": 271,
+  "unique_external_packages": 220,
+  "missing_license_expression": [],
+  "conjunctions": [
+    {
+      "name": "arrow-array",
+      "version": "60.2.0",
+      "license": "Apache-2.0 AND MIT"
+    },
+    {
+      "name": "encoding_rs",
+      "version": "0.8.44",
+      "license": "(Apache-2.0 OR MIT) AND BSD-3-Clause"
+    },
+    {
+      "name": "unicode-ident",
+      "version": "1.0.27",
+      "license": "(MIT OR Apache-2.0) AND Unicode-3.0"
+    }
+  ],
+  "legacy": [
+    "core_detect",
+    "csv-core",
+    "csv",
+    "filetime",
+    "matrixmultiply",
+    "page_size",
+    "rawpointer",
+    "same-file",
+    "version_check",
+    "walkdir",
+    "winapi-i686-pc-windows-gnu",
+    "winapi-x86_64-pc-windows-gnu",
+    "winapi"
+  ],
+  "copyleft_option": [
+    {
+      "name": "r-efi",
+      "version": "7.2.0",
+      "license": "MIT OR Apache-2.0 OR LGPL-2.1-or-later"
+    }
+  ]
+}
