@@ -25,4 +25,3 @@ for k,gg in res.items():
  boot=np.random.default_rng(7391).choice(diffs,(2000,len(diffs))).mean(axis=1)
  out[k]=dict(components=len(gg),macro=statistics.fmean(diffs),ci=np.quantile(boot,[.025,.975]).tolist())
 Path('benchmarks/phase_2/fastsolv_delta.json').write_text(json.dumps(out,indent=2,sort_keys=True)+'\n')
-
