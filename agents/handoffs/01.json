@@ -1,0 +1,52 @@
+{
+  "id": "01",
+  "responsibilities": "Global solubility sources, extras and acquisition catalog",
+  "status": "completed_with_blockers",
+  "completed": [
+    "International targeted source search, 17 payloads acquired, combined inventory verified for 27 files from 8 records"
+  ],
+  "sources": [
+    "https://zenodo.org/records/22648301",
+    "https://zenodo.org/records/18660057",
+    "https://zenodo.org/records/5970538",
+    "https://doi.org/10.18434/mds2-2422",
+    "https://doi.org/10.7910/DVN/OVHAW8",
+    "https://github.com/MobleyLab/FreeSolv/tree/6c7d19b4b565537365ffd22006aa2cd4643200c6",
+    "https://zenodo.org/records/14771033",
+    "https://zenodo.org/records/18624099",
+    "https://data.mendeley.com/datasets/g686s23sy5/1",
+    "https://data.mendeley.com/datasets/35zpyyk6nz/1",
+    "https://data.mendeley.com/datasets/tdncddf88n/1",
+    "https://data.mendeley.com/datasets/j6b8krv99j/1",
+    "https://webbook.nist.gov/",
+    "https://srdata.nist.gov/solubility/",
+    "https://github.com/Bayer-Group/solvmate",
+    "https://datadryad.org/dataset/doi%3A10.5061/dryad.gv3vg",
+    "https://figshare.com/articles/Solubility_measurement_Hansen_solubility_parameters_and_solution_thermodynamics_of_gemfibrozil_in_different_pharmaceutically_used_solvents/8123927",
+    "https://www.nature.com/articles/s41597-019-0151-1",
+    "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/OVHAW8",
+    "https://github.com/MobleyLab/FreeSolv"
+  ],
+  "files": [
+    "research/datasets/acquisition/acquisition_manifest.json",
+    "research/datasets/acquisition/dataset_catalog.csv",
+    "research/datasets/acquisition/dataset_cards/",
+    "research/datasets/acquisition/acquisition_report.md",
+    "research/datasets/acquisition/fetch.sh",
+    "research/datasets/acquisition/inventory.sh",
+    "research/datasets/acquisition/blocked.tsv",
+    "data/raw/extra/"
+  ],
+  "findings": [
+    "Prague salt dataset identifies undersaturated samples. SolCbio3 includes AqSolDB and BigSolDB and corrupted source IDs. No extras admitted to training."
+  ],
+  "unresolved": [
+    "Mendeley HTTP 403 on 12 file URLs. SRD reuse not established. Search not exhaustive."
+  ],
+  "dependencies": [
+    "Lead supplied three primary Zenodo records, A02 supplied NIST, A03 owns journal supplements"
+  ],
+  "next_actions": [
+    "Resolve Mendeley public download availability, prioritize g686s23sy5. Repair malformed DOIs and audit units and overlaps."
+  ]
+}

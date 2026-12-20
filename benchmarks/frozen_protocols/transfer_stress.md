@@ -1,0 +1,6 @@
+# P1b | Exploratory challenge after P1
+Motivation. Top-1 results for P1 tied and many form labels were empty. Both ranking methods require the hottest measurement. The control uses a constant cold estimate equal to the measured middle value. It does not reduce the number of measurements required to compute the recovery proxy.
+
+- Compare the two P1 rules in exactly the same test panels, counting wins, losses, and component-resampled intervals for mean regret difference and top-1 accuracy difference. Use 10,000 nonparametric draws of whole components with replacement using a fixed stream. This estimates panel-weighted variability conditional on this selected literature sample.
+- Stress transfer by looking for a P1 test series in a different publication with exactly the same solute and solvent SMILES, identical label text, and an exactly matching cold temperature. Report unlabelled and labelled pairs separately. Count once per direction. Labels are local and cannot establish identity of solid form across laboratories. Compare source vs target measured cold concentrations and transfer errors. No other tolerances or matches will be tried.
+- Characterize typical cold log error and extreme observations. Keep this exploratory. No new benchmark selection or fitting.

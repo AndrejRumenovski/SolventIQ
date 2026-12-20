@@ -1,0 +1,18 @@
+# Solubility acquisition review, 20 December 2026
+
+The cross-check covers eight records, 27 original files totaling 589,480,445 bytes, including 17 files (52,230,402 bytes) acquired by A01. It excludes other agents’ supplements and ancillary property datasets. These byte totals measure storage. The [catalog](dataset_catalog.csv) documents 17 acquired, excluded or blocked leads. This is an international targeted search across Zenodo, Harvard Dataverse, GitHub, NIST, Figshare, Mendeley Data and Dryad for organic-solute equilibrium data, cosolvent series, aqueous logS and transfer thermodynamics. It is not an exhaustive enumeration. The [manifest](acquisition_manifest.json) joins exact URLs, local paths, licenses, versions and per-file SHA-256 values. Consult the matching [cards](dataset_cards/) and original records for attribution.
+
+## What can enter a benchmark
+
+- The pure and binary Zenodo tables support evaluations in their declared fractional units. Require segregation by paper and structure. Earlier versions and the Solvmate mirror add no automatic independent evidence. Segregate SolProp and ThermoML until a property-level provenance audit clears duplicates.
+- The [AqSolDB paper](https://www.nature.com/articles/s41597-019-0151-1) documents heterogeneous parent studies. The CSV has 9,982 data lines. Count neither its TAB rendering nor SolCbio3 as independent replication. The latter cites both AqSolDB and BigSolDB and has malformed article identifiers starting in its first line of data.
+- [FreeSolv](https://github.com/MobleyLab/FreeSolv) has 642 non-comment lines in database.txt. Hydration free energies alone lack solid-state terms. Some experimental uncertainties are defaults. Treat this as auxiliary evidence. Do not deserialize supplied pickle files.
+- [Prague amlodipine study](https://zenodo.org/records/14771033) includes ten solvent systems, raw replicates and mean mg/mL. The first summary line identifies undersaturation for 70–100% DMF and 90–100% NMP. Exclude those means from equilibrium labels. The temperatures span ambient 24–26 °C and compositions are v/v, so do not infer cooling slopes or merge with mole fraction sweeps.
+
+## Verification and resumption
+
+From the root run `bash research/datasets/acquisition/fetch.sh` to resume only A01 payloads. It locks, checks disk, verifies files before renaming, preserves partials and skips valid local files. After primary acquisition run `bash research/datasets/acquisition/inventory.sh` to rebuild. For verification against the committed snapshot before any rebuild run `jq -r '.[]|.sha256+"  "+.path' research/datasets/acquisition/acquisition_manifest.json | sha256sum -c -`. The five Zenodo records were checked against publisher MD5. Harvard datafile 3407241 original CSV matched 02f732e52de921b8adaf4ef03cf747bf, its catalog MD5. TAB, pinned GitHub archive and the NIST sidecar use local fixity values in this inventory. Local hashes alone cannot establish authorship. `assemble.sh` describes discovery from local metadata and includes blocked candidates, separate from the pinned replay list.
+
+## Unresolved
+
+Mendeley supplied public metadata, licenses and SHA-256 values at https://data.mendeley.com/public-api/datasets/ followed by the catalog ID. Its 12 linked files across four records returned HTTP 403. Keep [blocked list](blocked.tsv) separate until access is available legitimately. First pursue the temperature-dependent drug cosolvent CSV. Review SRD terms before any bulk retrieval. Check the Figshare supplement with A03. Do not assume compilation licenses cover third-party content. No customer or repository contacts were made.
