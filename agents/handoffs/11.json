@@ -1,0 +1,38 @@
+{
+  "id": "11",
+  "responsibilities": "Binary mixtures, symmetry and cosolvency",
+  "status": "completed_with_limits",
+  "completed": [
+    "Froze M1 against A08 mask before scoring",
+    "Rust M1 benchmark and basis-specific residuals",
+    "Exchange checks, three tests, strict Clippy and hash replay",
+    "Report, coefficients, row-level diagnostics"
+  ],
+  "sources": [
+    "https://zenodo.org/records/18660057",
+    "https://www.nature.com/articles/s41597-026-07047-z",
+    "https://doi.org/10.1007/s10765-022-03061-6",
+    "https://doi.org/10.1208/s12249-021-02192-7"
+  ],
+  "files": [
+    "crates/mixtures",
+    "experiments/binary_mixtures"
+  ],
+  "findings": [
+    "72555 paired interior rows passed exact exchange",
+    "Conditional test MAE 0.23374 mass / 0.21930 mole with T",
+    "Only 35 of 223 mass and 4 of 872 mole enhancements detected"
+  ],
+  "unresolved": [
+    "No form controls or independent laboratory validation",
+    "Poor enhancement sensitivity and broad simultaneous intervals"
+  ],
+  "dependencies": [
+    "A08 mask",
+    "Lead acquisition",
+    "solventiq-core and uncertainty"
+  ],
+  "next_actions": [
+    "Freeze independent composition sweeps before any optimization claim"
+  ]
+}

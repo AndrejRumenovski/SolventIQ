@@ -1,0 +1,7 @@
+name,decision,reason,source
+nalgebra,used,Small dense normal matrices and Cholesky. SVD cutoff and singular analytic test guard collinearity but normal equations lose conditioning.,https://docs.rs/nalgebra/0.35.0/nalgebra/
+SmartCore,used,Seeded forest and squared-loss gradient boosting. Native serde round-trip verification. Avoid claiming equivalence to Python XGBoost.,https://docs.rs/smartcore/0.9.1/smartcore/
+Linfa,candidate,Useful typed regression pipeline. A second framework would need split and transform parity tests.,https://github.com/rust-ml/linfa
+Burn,candidate,Consider trainable graph message passing with seeded backends and operator parity checks after independent data validation.,https://github.com/tracel-ai/burn
+Candle,candidate,Tensor inference candidate for reviewed weights. Confirm operator and weight format compatibility first.,https://github.com/huggingface/candle
+StericX,conditional,Require prepared conformers and chemically defined axes. Validate geometry coverage before claiming utility.,https://github.com/AndrejRumenovski/StericX

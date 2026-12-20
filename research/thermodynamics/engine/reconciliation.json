@@ -1,0 +1,10 @@
+{
+  "dsc_at_or_above_tm": 0,
+  "max_abs_diff_ln_gamma": 3.3236702279282326e-10,
+  "max_abs_diff_ln_x_ideal": 3.3236702279282326e-10,
+  "max_abs_diff_ln_x_using_R_8_314": 0.001003432084996092,
+  "max_abs_diff_ln_x_using_R_8_314462618": 5.329070518200751e-15,
+  "max_internal_ln_gamma_diff": 1.7763568394002505e-15,
+  "n_derived": 59680,
+  "qa_mask_count": 6671
+}

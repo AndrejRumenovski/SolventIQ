@@ -1,0 +1,36 @@
+{
+  "antisolvent": {
+    "mass": {
+      "lower_x": 6537,
+      "lower_x_but_zero_product": 3276,
+      "positive": 3261,
+      "rows": 7088,
+      "sweeps_without_ties": 894,
+      "tied_endpoints": 0
+    },
+    "mole": {
+      "lower_x": 6912,
+      "lower_x_but_zero_product": 2818,
+      "positive": 4094,
+      "rows": 8310,
+      "sweeps_without_ties": 1161,
+      "tied_endpoints": 0
+    }
+  },
+  "cooling": {
+    "comparable_panels": 408,
+    "different_min_charge_vs_max_recovery": 355,
+    "interpolation_mae_log10": 0.028053180370410217,
+    "max_mol_residual": 2.220446049250313e-16,
+    "max_signed_difference": 1.1102230246251565e-16,
+    "median_recovery": 0.7766731383084904,
+    "median_recovery_80pct_loading": 0.720841422885613,
+    "median_solvent_kg_kg_positive_only": 17.455618813103683,
+    "naive_abs_error_mean": 0.018940280416402378,
+    "series": 3951,
+    "stress_cross_zero": 48,
+    "stress_invalid": 7,
+    "zero_recovery": 9,
+    "zero_recovery_80pct_loading": 35
+  }
+}

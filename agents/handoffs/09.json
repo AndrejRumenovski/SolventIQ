@@ -1,0 +1,48 @@
+{
+  "id": "09",
+  "responsibilities": "Molecular learning and comparative models",
+  "status": "completed_with_limits",
+  "completed": [
+    "Frozen P2-C specification",
+    "Implemented and unit-tested descriptor regressors and fingerprint kernel",
+    "8 fixed models across 2 splits",
+    "Per-group calibration and applicability audit",
+    "Binary serialization round trips and bitwise artifact replay",
+    "Review of StericX, messages and licenses"
+  ],
+  "sources": [
+    "https://github.com/AndrejRumenovski/StericX",
+    "https://docs.rs/smartcore/0.9.1/smartcore/",
+    "https://zenodo.org/records/22648301",
+    "https://github.com/AndrejRumenovski/StericX/blob/main/Cargo.toml",
+    "https://github.com/AndrejRumenovski/StericX/blob/main/LICENSE-MIT",
+    "https://github.com/AndrejRumenovski/StericX/blob/main/LICENSE-APACHE",
+    "https://doi.org/10.1038/s41597-025-05559-8",
+    "https://arxiv.org/abs/1704.01212",
+    "https://arxiv.org/abs/2306.14809",
+    "https://doi.org/10.1021/jacs.2c01768",
+    "https://doi.org/10.1021/jacs.5c13746"
+  ],
+  "files": [
+    "crates/ml",
+    "research/ml",
+    "data/processed/ml"
+  ],
+  "findings": [
+    "Joint test 25280 rows in 275 groups. Matched solvent 0.9080 versus forest 0.7272, worst group 4.1728. Radius 2.8247 log10. No accuracy claim on strict QA subset.",
+    "Exact replay of 12 fitted payloads. No external checkpoint."
+  ],
+  "unresolved": [
+    "Missing vetted 3D conformer data for StericX",
+    "Unknown form and wide intervals",
+    "No trained graph network or adjudicated third party transfer trial"
+  ],
+  "dependencies": [
+    "A05 chemistry",
+    "P2 split protocol",
+    "BigSolDB v2.2"
+  ],
+  "next_actions": [
+    "Secure prospective independent panels, lock ranking regret and applicability gates before further model comparison"
+  ]
+}

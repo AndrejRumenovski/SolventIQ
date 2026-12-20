@@ -1,0 +1,45 @@
+{
+  "id": "07",
+  "responsibilities": "Rust thermodynamics and numerical verification",
+  "status": "completed_with_limits",
+  "completed": [
+    "Implemented SI types, stable SLE equation, NRTL, bracketed log root, standalone FeOs PC-SAFT probe",
+    "Generated independent thermo/chemicals/SciPy reference grid",
+    "Five integration tests and strict Clippy passed",
+    "Reconciled all 59680 derived rows and measured ideal errors against A08 DSC cohort",
+    "Ran FeOs 0.11.0 native PC-SAFT symmetry probe"
+  ],
+  "sources": [
+    "https://docs.rs/feos/0.11.0",
+    "https://docs.rs/feos-core/0.11.0",
+    "https://docs.rs/roots/0.0.8/roots/fn.find_root_brent.html",
+    "https://thermo.readthedocs.io/thermo.nrtl.html",
+    "https://chemicals.readthedocs.io/chemicals.solubility.html",
+    "https://zenodo.org/records/22648301",
+    "https://physics.nist.gov/cgi-bin/cuu/Value?r=",
+    "https://doi.org/10.1002/aic.690140124",
+    "https://doi.org/10.1038/s41597-025-05559-8",
+    "https://github.com/feos-org/feos",
+    "https://docs.rs/root1d/0.4.1"
+  ],
+  "files": [
+    "crates/thermodynamics",
+    "research/thermodynamics/engine"
+  ],
+  "findings": [
+    "Independent grid max abs ln x discrepancy 1.404e-12",
+    "MAE 0.81759 log10 x for 3485 A08 DSC observations. Fold 0 MAE 0.89650",
+    "Ideal approximation cannot rank solvents. Synthetic PC-SAFT identical-fluid max abs ln gamma 5.253e-12"
+  ],
+  "unresolved": [
+    "Commercial pair-parameter and optional dependency rights",
+    "Phase stability, form transitions, heat capacities, external NRTL and PC-SAFT experimental validation"
+  ],
+  "dependencies": [
+    "BigSolDB v2.2 measurements, solid forms and methods",
+    "crates.io snapshot"
+  ],
+  "next_actions": [
+    "Acquire cleared parameters and validate activities and SLE on independent systems"
+  ]
+}

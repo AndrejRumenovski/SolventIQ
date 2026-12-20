@@ -1,0 +1,12 @@
+{
+  "admitted": 125745,
+  "ambiguous": 3196,
+  "conflicting_endpoint_groups": 211,
+  "dois_disjoint": 1115,
+  "endpoint_groups": 21251,
+  "endpoints": 28870,
+  "incomplete": 49994,
+  "input": 175166,
+  "solutes_disjoint": 810,
+  "symmetry_checked": 72555
+}

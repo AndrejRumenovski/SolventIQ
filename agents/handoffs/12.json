@@ -1,0 +1,10 @@
+{
+ "id":"12","responsibilities":"Crystallization equilibrium balances, sensitivity and engineering feasibility","status":"completed_with_limits",
+ "completed":["Reviewed kinetic, thermodynamic and solid-form evidence","Implemented Rust equilibria, interpolation, charge, dilution, heat and bounds","Five integration tests, strict Clippy and deterministic release replay passed"],
+ "sources":["https://zenodo.org/records/22648301","https://zenodo.org/records/18660057","https://doi.org/10.1039/C3CE40619A","https://doi.org/10.1021/acs.cgd.9b01493","https://doi.org/10.1039/C9CE00843H","https://doi.org/10.1016/S0022-0248%2801%2902284-9","https://doi.org/10.1021/jacs.9b06634","https://www.sciencedirect.com/science/article/pii/S0263876225004125","https://www.sciencedirect.com/science/article/pii/S0009250905007049"],
+ "files":["crates/crystallization","research/crystallization/crystallization_science_review.md","research/crystallization/crystallization_feasibility.md","research/crystallization/recovery_calculation_tests","research/crystallization/results.json","research/crystallization/cooling.csv","research/crystallization/antisolvent.csv","research/crystallization/protocol.md","research/crystallization/protocol.sha256","research/crystallization/results.sha256","research/crystallization/timing.txt"],
+ "findings":["355/408 panels disagree on maximum recovery vs minimum gross solvent kg/kg","3276/6537 mass and 2818/6912 mole lower-x interiors have zero theoretical solids under dilution path","Max one mole balance residual 2.22e-16 mol"],
+ "unresolved":["Kinetics, energy, phase and isolated yield require verified matched experimental inputs"],
+ "dependencies":["A05 mass estimates","P1c identified test rows","A11 M1 conditional test ordinals"],
+ "next_actions":["Use balances only on verified phases","Test actual customer decisions and independent outcomes when authorized"]
+}

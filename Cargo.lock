@@ -1377,6 +1377,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6"
 
 [[package]]
+name = "roots"
+version = "0.0.8"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "082f11ffa03bbef6c2c6ea6bea1acafaade2fd9050ae0234ab44a2153742b058"
+
+[[package]]
 name = "rustc-hash"
 version = "2.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1613,6 +1619,11 @@ dependencies = [
 [[package]]
 name = "solventiq-crystallization"
 version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "csv",
+ "serde_json",
+]
 
 [[package]]
 name = "solventiq-data"
@@ -1726,6 +1737,12 @@ dependencies = [
 [[package]]
 name = "solventiq-thermodynamics"
 version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "csv",
+ "roots",
+ "serde_json",
+]
 
 [[package]]
 name = "solventiq-thermophysical"
