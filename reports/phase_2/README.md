@@ -2,7 +2,9 @@
 
 **Keep a research program for choosing informative measurements. Defer autonomous screening and product investment.** The best-supported use is helping a scientist estimate missing values from existing measurements on a known compound. A useful system must improve actual shortlist quality. Reducing error alone did not establish that improvement.
 
-[18-page report](../../output/pdf/SolventIQ-Phase-2.pdf) · [Scorecard](targets.csv) · [108 model scores](scores.csv) · [Consolidated JSON](results.json) · [Blockers and risks](blockers.csv) · [Phase 3 handoff](phase_3.md) · [Pilot outline](pilot.md)
+[148-page report](../../output/pdf/SolventIQ-Phase-2.pdf) · [Scorecard](targets.csv) · [108 model scores](scores.csv) · [Consolidated JSON](results.json) · [Blockers and risks](blockers.csv) · [Phase 3 handoff](phase_3.md) · [Pilot outline](pilot.md)
+
+The contents page links to both studies and the scientific supplement. Page 148 lists the 30 files available in the PDF attachments panel. Raw experimental archives and model weights remain separate.
 
 ## Strongest and weakest evidence
 

@@ -1,6 +1,8 @@
 """Typeset the local decision report. Numerical inputs come from Rust artifacts."""
 import json,csv,os,math,sys
 from pathlib import Path
+from io import BytesIO
+from complete_report import assemble
 os.environ['SOURCE_DATE_EPOCH']='1797793200'
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.lib.colors import HexColor
@@ -16,7 +18,7 @@ C=HexColor
 ink='#102E38';muted='#405C63';teal='#006D65';mint='#D8F0E8';amber='#AD4625';paper='#F9FBF9';faint='#E8EFED';white='#FFFFFF';rule='#C6D7D2';sea='#83E2C2'
 W,H=612,792
 L=43;R=W-L;B=R-L
-out='output/pdf/SolventIQ-Phase-2.pdf'
+out=BytesIO()
 Path('output/pdf').mkdir(exist_ok=True,parents=True)
 c=Canvas(out,pagesize=(W,H),invariant=1,pageCompression=1)
 c.setTitle('SolventIQ | Phase 2 | What a measurement buys')
@@ -286,3 +288,5 @@ p('The baseline rebuild, alias graph, conditional kernel solve, mixture labels, 
 note('Reproduce the decision','Use scripts/phase_2/check.sh and scripts/phase_2/replay.sh from the repository root. The archive, geometry reference and optional FastSolv environment are documented separately. See reports/phase_2 for the blocker matrix, results, pilot materials and handoff.')
 end('SolventIQ   /   Phase 2, 20 December 2026. Historical base 317d221. Assignment freeze 984dec9. Model and engineering freeze eeda99f. Internal research only.')
 c.save()
+out.seek(0)
+assemble(out, 'output/pdf/SolventIQ-Phase-2.pdf')

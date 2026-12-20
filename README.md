@@ -2,7 +2,7 @@
 
 ## Phase 2 · local research update
 
-[Decision and evidence](reports/phase_2/README.md) · [18-page study](output/pdf/SolventIQ-Phase-2.pdf) · [Benchmarks](benchmarks/phase_2/final/) · [Verification](reports/phase_2/verification.md) · [Phase 3 handoff](reports/phase_2/phase_3.md)
+[Decision and evidence](reports/phase_2/README.md) · [148-page study](output/pdf/SolventIQ-Phase-2.pdf) · [Benchmarks](benchmarks/phase_2/final/) · [Verification](reports/phase_2/verification.md) · [Phase 3 handoff](reports/phase_2/phase_3.md)
 
 One measured reference helped solubility estimates but left broad top-choice accuracy unchanged. Keep measurement-assisted shortlists in research. Autonomous solvent and composition decisions remain disabled. Run `bash scripts/phase_2/check.sh` for current checks and `bash scripts/phase_2/replay.sh` for an isolated replay with staged inputs. Historical commands below reproduce Phase 1 only and can write files in place. Use a separate checkout or `bash scripts/phase_2/baseline.sh`.
 

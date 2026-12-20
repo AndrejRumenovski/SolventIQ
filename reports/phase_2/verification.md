@@ -50,7 +50,7 @@ bash scripts/phase_2/comparator.sh
 bash scripts/phase_2/package.sh
 ```
 
-The document script requires Noto Sans and Noto Serif, ReportLab 5.1.3 and the checked-in result files. Review the rendered PDF pages with pdftoppm and verify that equations preserve minus signs. The summary CSV is a projection of the JSON files. Use the separate learning and workload CSVs for conditional policies.
+The document script requires Noto Sans, Noto Serif, DejaVu Sans, ReportLab 5.1.3, pypdf 7.4.2, the Phase 1 PDF and the checked-in result files. Review the rendered PDF pages with pdftoppm and verify that equations preserve minus signs. The summary CSV is a projection of the JSON files. Use the separate learning and workload CSVs for conditional policies.
 
 ## Optional performance probes
 
