@@ -1,0 +1,13 @@
+quantity,units,incumbent,proposal,unit_cost_or_value,source_and_date
+existing_anchors,observations,,,,
+new_anchors,observations,,,,
+cold_checks,observations,,,,
+repeat_assays,observations,,,,
+scientist_review,hours,,,,
+compute,hours,,,,
+false_exclusions,events,,,,
+infeasible_choices,events,,,,
+deployment_and_integration,currency,,,,
+license_and_support,currency,,,,
+other_nonoverlapping_rework,currency,,,,
+incremental_investment,currency,,,,

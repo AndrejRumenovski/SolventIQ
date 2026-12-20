@@ -1,5 +1,13 @@
 # SolventIQ
 
+## Phase 2 · local research update
+
+[Decision and evidence](reports/phase_2/README.md) · [18-page study](output/pdf/SolventIQ-Phase-2.pdf) · [Benchmarks](benchmarks/phase_2/final/) · [Verification](reports/phase_2/verification.md) · [Phase 3 handoff](reports/phase_2/phase_3.md)
+
+One measured reference helped solubility estimates but left broad top-choice accuracy unchanged. Keep measurement-assisted shortlists in research. Autonomous solvent and composition decisions remain disabled. Run `bash scripts/phase_2/check.sh` for current checks and `bash scripts/phase_2/replay.sh` for an isolated replay with staged inputs. Historical commands below reproduce Phase 1 only and can write files in place. Use a separate checkout or `bash scripts/phase_2/baseline.sh`.
+
+## Phase 1 record
+
 Rust research workspace for solvent screening and cooling crystallization. **Defer product development.** On 665 temperature series from 151 external papers, a straight line in temperature gave a lower mean absolute error in log₁₀ mole fraction than the reciprocal-temperature curve, 0.0661 versus 0.0735. Both used the same two warmer measurements. The straight line was added during the audit. A prospective comparison would be needed to establish a repeatable advantage. Customer demand and commercial rights remain unverified.
 
 [Decision brief](reports/executive_summary.md) · [28-page study](output/pdf/SolventIQ-Phase-1.pdf) · [Results JSON](reports/results.json) · [Phase 2 handoff](reports/phase_2_handoff.md) · [Open issues](BLOCKERS.md)

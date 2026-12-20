@@ -1,4 +1,10 @@
 # Research gates
+
+## Phase 2 review and next decision
+
+Stages 1–9 have recorded results or explicit gaps in [the evidence index](reports/phase_2/README.md). A positive product decision is deferred. Follow the [ordered Phase 3 plan](reports/phase_2/phase_3.md). First lock externally reviewed cohorts and sponsor constraints. Then test measurement-conditioned transfer against corrected worksheets and the strongest equal-budget policy. Last, require prospective validation, rights clearance and measured buyer value. Do not reopen the frozen final data for tuning.
+
+## Historical Phase 1 gates
 1. Register owners, file scopes and evidence standards.
 2. Search primary sources and record reuse limits.
 3. Acquire and authenticate originals.

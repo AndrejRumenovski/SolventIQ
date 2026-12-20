@@ -13,3 +13,10 @@
 - Do not advance the forest, mixture residual or uncertainty targeting rule to production. The upper bound did not guarantee feasibility, interval widths were large and most enhancements went undetected.
 - Rank conditional curve generation first for research only (49/100). Keep ratings fixed for the stated sensitivity analysis. Require an equal-input direct-T worksheet after the audit. Its external error was lower than the inverse-T rule. No evidence establishes a proprietary prediction advantage.
 - Stop product investment. The reference site price and provider cost cannot be reconciled at assumed capacity. The most defensible next evidence would be a local data-review pilot after rights clearance and explicit permission. See reports/audit_response.md.
+
+## 20 December 2026 · Phase 2
+
+- Freeze DOI and connectivity assignments before training. Keep historical controls and refit the comparator on identical new rows. Archive 984dec9 and eeda99f. No reuse of final outcomes for further tuning.
+- Continue limited-reference transfer research. Reject a general blind accuracy claim. Maintain the enhanced forest, thermal residual and simple offset as controls. No required StericX, BitMako, GPU or FeOs dependency without broader evidence.
+- Reject endpoint-only peak optimization and autonomous cooling choices. Selected extra measurements can help, but the strongest matched decision control remains competitive and the recovery gate fails. Keep mixture basis and additional information budgets explicit.
+- Require external customer and legal validation before release. Do not revise speculative pricing from retrospective measurements. No Phase 2 publication, remote push or contact.

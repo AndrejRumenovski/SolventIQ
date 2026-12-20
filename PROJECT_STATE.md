@@ -1,5 +1,11 @@
 # SolventIQ | local campaign state
 
+## Current as of 20 December 2026 · Phase 2
+
+Single-agent retrospective campaign evaluated. Starting HEAD and cached origin/main were 317d221. This supersedes the earlier remote-state snapshot below. Phase 2 remained local. No contact, purchases or external publication. Read [the decision](reports/phase_2/README.md), [checks](reports/phase_2/verification.md), [blockers](reports/phase_2/blockers.csv) and [handoff](reports/phase_2/phase_3.md). The 65 new files have separate internal archive and checksum records. The initial 73-payload archive remains intact. All 44 frozen scientific result digests reproduced. The optional external model audit has its own environment and hashes. No held-out population in this study is untouched for future work.
+
+## Phase 1 snapshot
+
 **20 December 2026.** All 18 specialist workstreams delivered work and structured handoffs. The ten requested research rounds and follow-up sensitivity checks were run. Phase 1 ends in a **decision to defer a product build**. Evidence gaps and blocked acquisitions remain open. This does not authorize release, outreach, manufacturing, paid work or experiments.
 
 ## Resume here

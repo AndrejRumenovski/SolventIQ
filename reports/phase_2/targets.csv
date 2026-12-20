@@ -1,0 +1,11 @@
+target,population,registered_gate,result,decision,reason
+blind_mae,24129 rows 247 components,<0.50,0.724957,miss,enhanced forest vs matched forest 0.775312
+one_reference_mae,2367 panels 203 components,<0.40,0.450895,miss,0.316903 on 33 dense components cannot substitute
+mixture_endpoint_mae_mole,5459 rows 36 components,<0.15,0.190995,miss,historical formulation wins on row error
+mixture_endpoint_mae_mass,10544 rows 41 components,<0.15,0.203859,miss,composition expansion
+enhancement_mole,564 positive interior observations,recall>0.70 and precision>=0.50,0.629433 recall and 0.404789 precision,miss,one additional measurement changes the task
+enhancement_mass,617 positive interior observations,recall>0.70 and precision>=0.50,0.329011 recall and 0.325843 precision,miss,forest
+external_complete_article,151 historical articles,>=0.90,0.900662,numerical_only,mean width 0.548642 log units and no independent site confirmation
+floor_75,237 menus 189 feasible,risk<0.05 and retention>=0.90,1 failure in 152 plus 151 valid of 189,miss,five point margin improves risk at expense of feasible menus
+selection,160 components 20 percent budget,practical paired improvement without worse feasibility,0.013244 hit delta vs highest first,unproven,interval spans zero and one additional infeasible choice
+commercial,qualified independent campaigns,verified advantage and funding,none,blocked,no external outreach or demand evidence

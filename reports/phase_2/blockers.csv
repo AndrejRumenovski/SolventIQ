@@ -1,0 +1,23 @@
+id,issue,severity,status,evidence,release_requirement
+B01,Blind generalization,high,open,0.7250 at 247 components vs 0.50 target,independent blind chemistry and a locked comparator
+B02,Wide intervals,high,open,5.092 log width for blind component calibration,predefine useful width and report all abstentions
+B03,Solid metadata,critical,partial,110939 unknown labels and 1956 changes,independent batch and phase evidence
+B04,Conflicting measurements,high,contained,59 flagged rows and 35 duplicates with possible overlap,source adjudication and replicated uncertainty
+B05,Chemical aliases,critical,mitigated,all 300918 assignments reconstructed including mobile H alias,recheck every new import and do not equate connectivity with identity
+B06,Physical support,critical,partial,zero reported nonphysical broad blind outputs and guarded domain path,validate bounds and phase proof on new inputs
+B07,Unfamiliar families,high,open,69 novel solvent rows in 8 components,additional independent scaffolds and solvents
+B08,Conservative population,high,open,1617 strict rows from 24 components,external reviewed and independently prepared series
+B09,Binary enhancements,critical,open,355 of 564 detected with 522 false alarms,exceed event gates on both bases and confirm liquid stability
+B10,Recovery violations,critical,open,19 failures among 181 raw choices,meet joint retention and failure targets with gross inventory limits
+B11,Experiment selection,high,open,loss vs high paired interval includes zero,win over strongest matched policy at fixed cost
+B12,Competition,high,open,FastSolv comparison inconclusive after overlap screen,no claims without matched independent comparison
+B13,Customer demand,critical,external,no buyer validation or permission to contact,authorized customer study and funding evidence
+B14,Reuse rights,critical,external,fitted parameter rights and third-party tables unconfirmed,qualified legal and license review before delivery
+B15,External coverage,high,partial,136 of 151 historical articles covered,blinded new site and useful width
+B16,Temperature portability,high,open,article bootstrap spans zero for direct vs reciprocal,prospective anchors with known form continuity
+B17,Acquisition,medium,external,12 Mendeley 403 and two restricted or embargoed records,lawful release and updated rights check
+B18,FeOs availability,high,open,2 DSC solutes and no published pair matches,liquid stability and qualified pairs before integration
+B19,Measurement independence,high,open,repeated curves and shared journal contributors,site and experimental batch IDs
+B20,Prospective economic value,critical,external,checks avoided conditional on 3604 anchors,measure rework review and actual incremental cost
+B21,Founder integration,medium,deferred,70 changed neighbors and mixed steric effects,replicated improvement justifying maintenance
+B22,Contamination,high,ongoing,legacy source matches 50321 rows and previous releases inspected,new escrowed evaluation and dated training manifests

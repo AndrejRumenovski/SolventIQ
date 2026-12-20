@@ -106,5 +106,59 @@
     "role": "Independent audit and verdict",
     "status": "completed_with_limits",
     "handoff": "agents/handoffs/18.json"
+  },
+  {
+    "id": "P2-01",
+    "role": "Baseline preservation",
+    "status": "verified",
+    "handoff": "benchmarks/phase_2/baseline.txt"
+  },
+  {
+    "id": "P2-02",
+    "role": "Dataset review and identity",
+    "status": "verified_with_access_gaps",
+    "handoff": "research/phase_2/inventory.md"
+  },
+  {
+    "id": "P2-03",
+    "role": "Blind, graph, thermal and few-shot models",
+    "status": "evaluated",
+    "handoff": "research/phase_2/methods.md"
+  },
+  {
+    "id": "P2-04",
+    "role": "Binary maxima and directional temperature",
+    "status": "evaluated_with_negative_results",
+    "handoff": "benchmarks/phase_2/final/mixtures.json"
+  },
+  {
+    "id": "P2-05",
+    "role": "Conditional equilibrium and decisions",
+    "status": "joint_gate_failed",
+    "handoff": "benchmarks/phase_2/final/cooling.json"
+  },
+  {
+    "id": "P2-06",
+    "role": "Uncertainty and domain",
+    "status": "external_replication_open",
+    "handoff": "benchmarks/phase_2/final/external.json"
+  },
+  {
+    "id": "P2-07",
+    "role": "Independent numerical verification and replay",
+    "status": "verified_same_investigator",
+    "handoff": "reports/phase_2/verification.md"
+  },
+  {
+    "id": "P2-08",
+    "role": "Competitive evidence and proposed pilot",
+    "status": "external_validation_open",
+    "handoff": "research/phase_2/competition.md"
+  },
+  {
+    "id": "P2-09",
+    "role": "Synthesis and next engineering decision",
+    "status": "defer_release",
+    "handoff": "reports/phase_2/phase_3.md"
   }
 ]
