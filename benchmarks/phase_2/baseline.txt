@@ -1,0 +1,5 @@
+Rust replay complete
+tmp/workspace-tests.log 48 passed 0 failed 0 ignored
+tmp/literature-tests.log 3 passed 0 failed 0 ignored
+Pinned payload hashes and frozen evaluation protocol match.
+Scientific and commercial result hashes verified
