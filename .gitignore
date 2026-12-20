@@ -6,3 +6,10 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .cache/
+/target/
+/tmp/
+/data/raw/
+/data/processed/
+/data/quarantine/
+*.part
+*.partial

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "01",
+    "role": "Global solubility sources, extras and acquisition catalog",
+    "status": "queued",
+    "handoff": "agents/handoffs/01.json"
+  },
+  {
+    "id": "02",
+    "role": "Thermophysical properties and NIST ThermoML archive census",
+    "status": "queued",
+    "handoff": "agents/handoffs/02.json"
+  },
+  {
+    "id": "03",
+    "role": "Literature and numerical supplement extraction",
+    "status": "queued",
+    "handoff": "agents/handoffs/03.json"
+  },
+  {
+    "id": "04",
+    "role": "Rust ingestion, schema, provenance, Parquet and tests",
+    "status": "queued",
+    "handoff": "agents/handoffs/04.json"
+  },
+  {
+    "id": "05",
+    "role": "Chemical identity and representations",
+    "status": "queued",
+    "handoff": "agents/handoffs/05.json"
+  },
+  {
+    "id": "06",
+    "role": "Thermodynamic theory, models and parameters",
+    "status": "queued",
+    "handoff": "agents/handoffs/06.json"
+  },
+  {
+    "id": "07",
+    "role": "Rust thermodynamics and numerical verification",
+    "status": "queued",
+    "handoff": "agents/handoffs/07.json"
+  },
+  {
+    "id": "08",
+    "role": "Quality, grouping, conflicts and benchmark admission",
+    "status": "queued",
+    "handoff": "agents/handoffs/08.json"
+  },
+  {
+    "id": "09",
+    "role": "Molecular learning and comparative models",
+    "status": "queued",
+    "handoff": "agents/handoffs/09.json"
+  },
+  {
+    "id": "10",
+    "role": "Pure-solvent reproduction, prediction and diagnostics",
+    "status": "queued",
+    "handoff": "agents/handoffs/10.json"
+  },
+  {
+    "id": "11",
+    "role": "Binary mixtures, symmetry and cosolvency",
+    "status": "queued",
+    "handoff": "agents/handoffs/11.json"
+  },
+  {
+    "id": "12",
+    "role": "Crystallization balances and feasibility",
+    "status": "queued",
+    "handoff": "agents/handoffs/12.json"
+  },
+  {
+    "id": "13",
+    "role": "Constrained screening and optimization",
+    "status": "queued",
+    "handoff": "agents/handoffs/13.json"
+  },
+  {
+    "id": "14",
+    "role": "Frozen evaluation, metrics and reproducibility",
+    "status": "queued",
+    "handoff": "agents/handoffs/14.json"
+  },
+  {
+    "id": "15",
+    "role": "Competitor intelligence",
+    "status": "queued",
+    "handoff": "agents/handoffs/15.json"
+  },
+  {
+    "id": "16",
+    "role": "Customer discovery and economics",
+    "status": "queued",
+    "handoff": "agents/handoffs/16.json"
+  },
+  {
+    "id": "17",
+    "role": "Rights, patents, architecture and security",
+    "status": "queued",
+    "handoff": "agents/handoffs/17.json"
+  },
+  {
+    "id": "18",
+    "role": "Independent audit and verdict",
+    "status": "queued",
+    "handoff": "agents/handoffs/18.json"
+  }
+]

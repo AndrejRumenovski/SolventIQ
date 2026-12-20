@@ -1,0 +1,14 @@
+{
+  "id": "18",
+  "responsibilities": "Independent audit and verdict",
+  "status": "queued",
+  "completed": [],
+  "sources": [],
+  "files": [],
+  "findings": [],
+  "unresolved": [],
+  "dependencies": [],
+  "next_actions": [
+    "Execute specified role and update handoff"
+  ]
+}

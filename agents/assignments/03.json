@@ -1,0 +1,14 @@
+{
+  "id": "03",
+  "responsibilities": "Literature and numerical supplement extraction",
+  "status": "queued",
+  "completed": [],
+  "sources": [],
+  "files": [],
+  "findings": [],
+  "unresolved": [],
+  "dependencies": [],
+  "next_actions": [
+    "Execute specified role and update handoff"
+  ]
+}

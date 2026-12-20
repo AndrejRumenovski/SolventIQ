@@ -1,0 +1,14 @@
+{
+  "id": "15",
+  "responsibilities": "Competitor intelligence",
+  "status": "queued",
+  "completed": [],
+  "sources": [],
+  "files": [],
+  "findings": [],
+  "unresolved": [],
+  "dependencies": [],
+  "next_actions": [
+    "Execute specified role and update handoff"
+  ]
+}

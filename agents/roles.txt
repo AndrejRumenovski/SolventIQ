@@ -1,0 +1,18 @@
+Global solubility sources, extras and acquisition catalog
+Thermophysical properties and NIST ThermoML archive census
+Literature and numerical supplement extraction
+Rust ingestion, schema, provenance, Parquet and tests
+Chemical identity and representations
+Thermodynamic theory, models and parameters
+Rust thermodynamics and numerical verification
+Quality, grouping, conflicts and benchmark admission
+Molecular learning and comparative models
+Pure-solvent reproduction, prediction and diagnostics
+Binary mixtures, symmetry and cosolvency
+Crystallization balances and feasibility
+Constrained screening and optimization
+Frozen evaluation, metrics and reproducibility
+Competitor intelligence
+Customer discovery and economics
+Rights, patents, architecture and security
+Independent audit and verdict

@@ -1,0 +1,14 @@
+{
+  "id": "13",
+  "responsibilities": "Constrained screening and optimization",
+  "status": "queued",
+  "completed": [],
+  "sources": [],
+  "files": [],
+  "findings": [],
+  "unresolved": [],
+  "dependencies": [],
+  "next_actions": [
+    "Execute specified role and update handoff"
+  ]
+}
