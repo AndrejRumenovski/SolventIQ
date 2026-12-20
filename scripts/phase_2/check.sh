@@ -12,3 +12,6 @@ for package in experiments/phase_2 research/phase_2/feos;do
  cargo clippy --manifest-path "$manifest" --workspace --all-targets --locked -- -D warnings
  cargo test --manifest-path "$manifest" --workspace --locked
 done
+CARGO_TARGET_DIR="$PWD/target/literature" cargo test --locked --manifest-path research/literature/Cargo.toml
+bash scripts/verify_inputs.sh
+sha256sum --quiet -c benchmarks/phase_2/{acquired,science}.sha256

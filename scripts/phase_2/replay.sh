@@ -22,6 +22,8 @@ if [[ ${REBUILD_GEOMETRY:-0} == 1 ]];then
 else cp "$root/research/phase_2/steric.csv" research/phase_2/;fi
 "$bin/fingerprints"
 "$bin/sources"
+"$bin/legacy"
+cmp research/phase_2/legacy.json "$root/research/phase_2/legacy.json"
 "$bin/articles"
 for f in article_index.csv new_inventory.json journal_measurements.csv journal_results.json;do cmp "research/phase_2/$f" "$root/research/phase_2/$f";done
 if [[ ${REBUILD_NIST:-1} == 1 ]];then "$bin/external2";else cp "$root/data/processed/phase_2/external.csv" data/processed/phase_2/;fi

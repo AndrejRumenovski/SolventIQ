@@ -1,4 +1,5 @@
 //! Finite retrospective ranking. No safety classifier or chemical approval is provided.
+pub mod envelope;
 use anyhow::{ensure, Result};
 use solventiq_crystallization::cooling;
 
