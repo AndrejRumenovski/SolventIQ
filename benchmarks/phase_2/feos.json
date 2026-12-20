@@ -1,0 +1,20 @@
+{
+  "pure_unique": 1842,
+  "mapped": 262,
+  "binary_bidirectional": 15696,
+  "dev_dsc": 7731,
+  "dev_systems": 14,
+  "dev_rows": 104,
+  "ethanol_water": {
+    "nrtl_gamma1": 1.9360516514475439,
+    "zero": [
+      1.5928778995319066,
+      1.1564016583676349
+    ],
+    "available": true,
+    "file": [
+      1.6146123076875474,
+      1.1583584870842094
+    ]
+  }
+}

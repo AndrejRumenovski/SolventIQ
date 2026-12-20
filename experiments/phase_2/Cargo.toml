@@ -2,6 +2,7 @@
 
 [package]
 name="solventiq-campaign"
+default-run="solventiq-campaign"
 edition="2021"
 version="0.2.0"
 publish=false
@@ -27,3 +28,6 @@ solventiq-ml={path="../../crates/ml"}
 solventiq-mixtures={path="../../crates/mixtures"}
 solventiq-uncertainty={path="../../crates/uncertainty"}
 solventiq-cli={path="../../crates/cli"}
+
+flate2="1"
+tar="0.4"

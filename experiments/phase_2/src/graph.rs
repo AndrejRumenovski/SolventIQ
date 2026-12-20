@@ -175,6 +175,10 @@ pub fn run(db: &Data) -> Result<()> {
             .map(|(i, w)| (format!("W{i}"), w.as_tensor().clone()))
             .collect();
         candle_core::safetensors::save(&ww, &path)?;
+        let meta = format!("{}/{}.version.json", db.raw, kind);
+        let tag = json!({"schema":2,"network":kind,"features":"chemical16","hidden":H,"split":fs::read_to_string(format!("{ROOT}/split.sha256"))?.trim(),"fold":db.test,"sha256":format!("{:x}",Sha256::digest(fs::read(&path)?))});
+        save(&meta, &tag)?;
+        validate_tag(&fs::read_to_string(meta)?, &tag)?;
         let ww = candle_core::safetensors::load(path, DEVICE)?;
         for (i, w) in weights.iter().enumerate() {
             w.set(&ww[&format!("W{i}")])?;
@@ -205,4 +209,16 @@ mod tests {
         b.sort_by(|x, y| x.partial_cmp(y).unwrap());
         assert_eq!(a, b);
     }
+}
+fn validate_tag(s: &str, expected: &V) -> Result<()> {
+    let tag: V = serde_json::from_str(s)?;
+    ensure!(
+        tag["schema"] == 2 && tag == *expected,
+        "incompatible checkpoint"
+    );
+    Ok(())
+}
+#[test]
+fn rejects_old_weights() {
+    assert!(validate_tag(r#"{"schema":1}"#, &json!({"schema":2})).is_err());
 }

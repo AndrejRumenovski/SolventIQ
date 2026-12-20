@@ -214,9 +214,11 @@ pub fn run(db: &Data) -> Result<()> {
     }
     save(&format!("{}/domains.json", db.out), stats)?;
     let geo = steric(db)?;
-    for arm in ["thermal", "steric"] {
+    for arm in ["thermal", "steric", "thermal_steric"] {
         let ok = |r: &&&Row| {
-            if arm == "thermal" {
+            if arm == "thermal_steric" {
+                r.ideal.is_some() && geo.contains_key(&r.s) && geo.contains_key(&r.b)
+            } else if arm == "thermal" {
                 r.ideal.is_some()
             } else {
                 geo.contains_key(&r.s) && geo.contains_key(&r.b)
@@ -225,7 +227,9 @@ pub fn run(db: &Data) -> Result<()> {
         let a = train.iter().filter(ok).copied().collect::<Vec<_>>();
         let b = test.iter().filter(ok).copied().collect::<Vec<_>>();
         let mut results = Map::new();
-        for name in if arm == "thermal" {
+        for name in if arm == "thermal_steric" {
+            vec!["structure", "residual", "residual_volume"]
+        } else if arm == "thermal" {
             vec![
                 "structure",
                 "thermal",
@@ -306,6 +310,49 @@ pub fn run(db: &Data) -> Result<()> {
             }
         }
         dump(db, arm, &results, "structure")?;
+        conditioned(db, arm, &results, &b)?;
     }
+    Ok(())
+}
+fn conditioned(
+    db: &Data,
+    arm: &str,
+    results: &Map<String, Vec<Point>>,
+    test: &[&Row],
+) -> Result<()> {
+    let mut panels = Map::<_, Vec<_>>::new();
+    for (i, r) in test.iter().enumerate() {
+        if !r.unsafe_t && !r.transition {
+            panels.entry((r.panel, r.t.to_bits())).or_default().push(i);
+        }
+    }
+    let mut preds = Map::new();
+    for mut p in panels.into_values() {
+        if p.len() < 4
+            || p.iter()
+                .map(|&i| &db.mol[test[i].b].key)
+                .collect::<Set<_>>()
+                .len()
+                != p.len()
+        {
+            continue;
+        }
+        p.sort_by_key(|&i| hash(&format!("adaptation/{}", test[i].n)));
+        for (name, v) in results {
+            let delta = v[p[3]].y - v[p[3]].p;
+            for &i in &p[..3] {
+                for (label, d) in [("one", delta), ("zero", 0.)] {
+                    preds
+                        .entry(format!("{label}_{name}"))
+                        .or_insert_with(Vec::new)
+                        .push(Point {
+                            p: (v[i].p + d).min(-1e-10),
+                            ..v[i]
+                        });
+                }
+            }
+        }
+    }
+    dump(db, &format!("{arm}_conditioned"), &preds, "one_structure")?;
     Ok(())
 }

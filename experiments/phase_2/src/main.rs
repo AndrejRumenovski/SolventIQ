@@ -1,4 +1,7 @@
+mod decision;
 mod few;
+mod mix;
+mod temperature;
 use anyhow::{ensure, Result};
 use nalgebra::{DMatrix, DVector};
 use rayon::prelude::*;
@@ -39,7 +42,22 @@ fn main() -> Result<()> {
     }
     db.check()?;
     let task = std::env::args().nth(2).unwrap_or_default();
-    ensure!(!task.is_empty());
+    ensure!(
+        matches!(
+            task.as_str(),
+            "temperature" | "decision" | "mix" | "graph" | "few" | "model"
+        ),
+        "unknown analysis"
+    );
+    if task == "decision" {
+        decision::run(&db)?;
+    }
+    if task == "temperature" {
+        temperature::run(&db)?;
+    }
+    if task == "mix" {
+        mix::run(&db)?;
+    }
     if task == "graph" {
         graph::run(&db)?;
     }

@@ -1,0 +1,15 @@
+[workspace]
+[package]
+name="solventiq-feos-audit"
+version="0.1.0"
+edition="2021"
+publish=false
+[dependencies]
+feos = { version = "=0.11.0", features = ["pcsaft"] }
+feos-core = "=0.11.0"
+quantity="0.16"
+nalgebra="0.35"
+
+csv="1"
+serde_json="1"
+solventiq-thermodynamics={path="../../../crates/thermodynamics"}

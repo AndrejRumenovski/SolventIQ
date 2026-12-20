@@ -1888,6 +1888,7 @@ dependencies = [
  "candle-nn",
  "chematic",
  "csv",
+ "flate2",
  "nalgebra",
  "rayon",
  "roxmltree",
@@ -1903,6 +1904,7 @@ dependencies = [
  "solventiq-ml",
  "solventiq-thermodynamics",
  "solventiq-uncertainty",
+ "tar",
 ]
 
 [[package]]
