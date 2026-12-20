@@ -1,0 +1,24 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"SolventIQ ThermoML block index (one JSON object per line)",
+ "description":"Index into the pinned 2020-09-30 NIST archive. Values and units reside in the corresponding original ThermoML fields. Preserve RegNum, phase and sample references within the article.",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["member","doi","block","components","standard_inchikeys","phases","candidate","constraints","variables","variable_ranges","properties","rows","counts_by_property","inside_unit_interval"],
+ "properties":{
+  "member":{"type":"string","description":"Archive path without extension"},
+  "doi":{"type":"string","description":"sDOI, falling back to the archive path stem"},
+  "block":{"type":"integer","minimum":1},
+  "components":{"type":"array","items":{"type":"object","required":["RegNum"]}},
+  "standard_inchikeys":{"type":["null","array"],"description":"Component order. Null for the whole block when any key is missing.","items":{"type":"string"}},
+  "phases":{"type":"array","items":{"type":"object","required":["ePhase"]}},
+  "candidate":{"enum":["SLE","LLE","VLE","complex","other"]},
+  "constraints":{"type":"array","items":{"type":"object"}},
+  "variables":{"type":"array","items":{"type":"object"}},
+  "properties":{"type":"array","items":{"type":"object","required":["Property-MethodID","nPropNumber"]}},
+  "rows":{"type":"integer","minimum":0},
+  "variable_ranges":{"type":"object","description":"nVarNumber to minimum and maximum in source units","additionalProperties":{"type":"array","minItems":2,"maxItems":2,"items":{"type":"number"}}},
+  "counts_by_property":{"type":"object","description":"nPropNumber to tuple [responses, finite responses, responses with uncertainty object]","additionalProperties":{"type":"array","minItems":3,"maxItems":3,"items":{"type":"integer","minimum":0}}},
+  "inside_unit_interval":{"type":"object","description":"Count in (0,1) by property number. Missing number means zero. Apply only after checking property basis and presentation.","additionalProperties":{"type":"integer","minimum":0}}
+ }
+}

@@ -1,0 +1,98 @@
+family,property_with_native_unit,definitions,values,numeric,uncertainty_object,articles,resolved_systems,methods,pure,binary,higher,sle_candidate,vle_candidate,lle_candidate,temperature_context,pressure_context,commercial_gate
+ActivityFugacityOsmoticProp,(Relative) activity,496,11918,11918,11918,102,379,52,0,5236,6682,116,3591,2,11918,8239,NIST-review
+ActivityFugacityOsmoticProp,Activity coefficient,9696,44979,44979,44843,261,8997,54,0,43356,1623,55,12026,54,44979,32677,NIST-review
+ActivityFugacityOsmoticProp,Fugacity coefficient,49,160,160,160,1,49,2,0,160,0,0,0,0,160,160,NIST-review
+ActivityFugacityOsmoticProp,Mean ionic activity coefficient,94,6160,6160,6160,43,68,14,0,1579,4581,0,220,0,6160,5940,NIST-review
+ActivityFugacityOsmoticProp,Osmotic coefficient,299,6068,6068,6068,69,276,33,0,4775,1293,89,3041,0,6068,2938,NIST-review
+CompositionAtPhaseEquilibrium,"Amount concentration (molarity), mol/dm3",755,6340,6340,6322,91,702,56,0,3067,3273,2053,2381,1173,6340,5627,NIST-review
+CompositionAtPhaseEquilibrium,Amount ratio of solute to solvent,42,1088,1088,1088,15,39,13,0,88,1000,138,898,16,1088,1088,NIST-review
+CompositionAtPhaseEquilibrium,Azeotropic composition: mole fraction,247,566,566,563,112,171,9,0,555,11,0,566,0,324,251,NIST-review
+CompositionAtPhaseEquilibrium,Eutectic composition: mass fraction,38,44,44,44,10,26,6,0,20,24,35,0,0,11,3,NIST-review
+CompositionAtPhaseEquilibrium,Eutectic composition: mole fraction,228,229,229,226,67,212,14,0,225,4,216,0,0,7,22,NIST-review
+CompositionAtPhaseEquilibrium,"Henry's Law constant (amount concentration scale), kPa*dm3/mol",55,449,449,449,11,50,10,0,142,307,0,449,0,449,45,NIST-review
+CompositionAtPhaseEquilibrium,"Henry's Law constant (molality scale), kPa*kg/mol",95,617,617,617,3,95,3,0,617,0,0,617,0,617,0,NIST-review
+CompositionAtPhaseEquilibrium,"Henry's Law constant (mole fraction scale), kPa",549,3088,3088,2952,46,526,29,0,2428,660,0,3088,0,3088,0,NIST-review
+CompositionAtPhaseEquilibrium,Lower consolute composition: mass fraction,1,1,1,1,1,1,1,0,1,0,0,0,1,0,1,NIST-review
+CompositionAtPhaseEquilibrium,Lower consolute composition: mole fraction,4,4,4,4,2,4,2,0,4,0,0,0,4,0,0,NIST-review
+CompositionAtPhaseEquilibrium,"Mass concentration, kg/m3",204,1867,1867,1867,39,195,22,0,864,1003,817,635,271,1867,1846,NIST-review
+CompositionAtPhaseEquilibrium,Mass fraction,7072,88622,88622,74780,811,2435,204,0,4588,84034,14095,1350,72806,88594,88481,NIST-review
+CompositionAtPhaseEquilibrium,Mass ratio of solute to solvent,413,3509,3509,3509,71,378,54,0,1246,2263,2848,446,144,3509,3471,NIST-review
+CompositionAtPhaseEquilibrium,"Molality, mol/kg",974,16349,16349,16278,214,821,124,0,4497,11852,6971,8261,902,16349,16348,NIST-review
+CompositionAtPhaseEquilibrium,Mole fraction,20920,365879,365879,322916,3413,13348,541,0,153636,212243,132083,138036,80806,332268,327257,NIST-review
+CompositionAtPhaseEquilibrium,Mole fraction in LLG critical state,2,2,2,2,1,2,1,0,0,2,0,2,0,2,0,NIST-review
+CompositionAtPhaseEquilibrium,Monotectic composition: mole fraction,2,2,2,2,1,1,1,0,2,0,0,0,0,0,0,NIST-review
+CompositionAtPhaseEquilibrium,Ostwald coefficient,14,79,79,79,2,14,3,0,79,0,0,79,0,79,79,NIST-review
+CompositionAtPhaseEquilibrium,"Partial pressure, kPa",35,1948,1948,1948,12,26,11,0,585,1363,0,1948,0,1948,142,NIST-review
+CompositionAtPhaseEquilibrium,"Ratio of amount of solute to mass of solution, mol/kg",2,34,34,34,1,2,1,0,0,34,34,0,0,34,34,NIST-review
+CompositionAtPhaseEquilibrium,Upper consolute composition: mole fraction,41,44,44,43,24,37,18,0,40,4,0,0,42,5,12,NIST-review
+CompositionAtPhaseEquilibrium,Volume fraction,3,19,19,19,1,1,1,0,0,19,0,0,19,19,19,NIST-review
+Criticals,"Critical density, kg/m3",107,262,262,262,33,90,20,65,193,4,0,262,0,0,0,NIST-review
+Criticals,"Critical molar volume, m3/mol",14,14,14,14,1,14,1,14,0,0,0,14,0,0,0,NIST-review
+Criticals,"Critical pressure, kPa",606,2008,2008,2007,138,519,51,374,1214,420,0,1993,0,64,0,NIST-review
+Criticals,"Critical temperature, K",694,2243,2243,2243,152,593,54,443,1402,398,0,2237,3,0,6,NIST-review
+Criticals,"Lower consolute pressure, kPa",2,15,15,15,1,2,1,0,0,15,0,0,0,15,0,NIST-review
+Criticals,"Lower consolute temperature, K",11,16,16,16,6,8,5,0,10,6,0,0,14,0,1,NIST-review
+Criticals,"Upper consolute pressure, kPa",3,3,3,3,3,3,2,0,3,0,0,0,1,1,0,NIST-review
+Criticals,"Upper consolute temperature, K",89,111,111,111,32,81,19,0,83,28,0,0,108,0,35,NIST-review
+ExcessPartialApparentEnergyProp,"Apparent molar enthalpy, kJ/mol",12,84,84,84,1,12,1,0,3,81,0,0,0,84,84,NIST-review
+ExcessPartialApparentEnergyProp,"Apparent molar heat capacity, J/K/mol",70,10875,10875,10875,23,68,5,0,8331,2544,0,0,0,10875,10875,NIST-review
+ExcessPartialApparentEnergyProp,"Excess molar Gibbs energy, kJ/mol",5,42,42,42,2,4,2,0,2,40,0,0,0,42,42,NIST-review
+ExcessPartialApparentEnergyProp,"Excess molar enthalpy (molar enthalpy of mixing), kJ/mol",1703,45970,45970,45970,391,1569,55,0,38732,7238,0,876,50,45970,45044,NIST-review
+ExcessPartialApparentEnergyProp,"Excess molar heat capacity, J/K/mol",23,1105,1105,1105,7,23,4,0,940,165,0,0,0,1105,1105,NIST-review
+ExcessPartialApparentEnergyProp,"Molar enthalpy of dilution, kJ/mol",246,9456,9456,9456,55,208,19,0,3204,6252,0,0,0,9456,9456,NIST-review
+ExcessPartialApparentEnergyProp,"Molar enthalpy of mixing with solvent, kJ/mol",23,1097,1097,1097,14,23,5,0,0,1097,0,0,0,1097,1097,NIST-review
+ExcessPartialApparentEnergyProp,"Molar enthalpy of solution, kJ/mol",1970,10072,10072,10071,263,1758,46,0,4587,5485,250,207,38,10070,9889,NIST-review
+ExcessPartialApparentEnergyProp,"Partial molar enthalpy, kJ/mol",41,1595,1595,1595,15,31,10,0,754,841,0,212,0,1595,1393,NIST-review
+HeatCapacityAndDerivedProp,"Heat capacity at constant pressure per volume, J/K/m3",71,3185,3185,3185,23,67,10,41,3057,87,0,0,280,3185,2908,NIST-review
+HeatCapacityAndDerivedProp,"Joule-Thomson coefficient, K/kPa",3,5,5,5,1,3,1,2,3,0,0,0,0,5,5,NIST-review
+HeatCapacityAndDerivedProp,"Molar enthalpy function {Hm(T)-Hm(0)}/T, J/K/mol",210,4650,4650,4650,73,88,18,4650,0,0,0,143,0,4650,4306,NIST-review
+HeatCapacityAndDerivedProp,"Molar enthalpy, kJ/mol",760,9708,9708,9661,252,458,55,9432,276,0,4,16,0,9706,9669,NIST-review
+HeatCapacityAndDerivedProp,"Molar entropy, J/K/mol",521,13178,13178,13178,207,289,33,13139,39,0,0,147,0,13178,12783,NIST-review
+HeatCapacityAndDerivedProp,"Molar heat capacity at constant pressure, J/K/mol",3113,164989,164989,164683,750,1698,99,117429,40845,6715,14,281,0,164989,164204,NIST-review
+HeatCapacityAndDerivedProp,"Molar heat capacity at constant volume, J/K/mol",53,8543,8543,8543,24,25,10,5554,2989,0,0,99,0,8543,3135,NIST-review
+HeatCapacityAndDerivedProp,"Molar heat capacity at saturation pressure, J/K/mol",271,15046,15046,15046,51,94,14,14453,593,0,0,3784,0,15046,0,NIST-review
+HeatCapacityAndDerivedProp,"Specific heat capacity at constant pressure, J/K/kg",34,2326,2326,2326,6,28,6,0,2015,311,0,0,0,2326,2326,NIST-review
+PhaseTransition,"Eutectic temperature, K",518,578,578,576,159,464,25,0,557,21,550,1,0,0,64,NIST-review
+PhaseTransition,"Liquid-liquid equilibrium temperature, K",896,13013,13013,13013,155,825,30,13,12344,656,0,0,13000,0,13013,NIST-review
+PhaseTransition,"Molar enthalpy of transition or fusion, kJ/mol",2891,3293,3293,3264,1015,1894,61,3293,0,0,1992,440,0,528,0,NIST-review
+PhaseTransition,"Molar enthalpy of vaporization or sublimation, kJ/mol",903,1008,1008,1008,221,795,49,1008,0,0,0,678,0,1008,0,NIST-review
+PhaseTransition,"Monotectic temperature, K",29,29,29,29,8,29,4,0,29,0,0,0,0,0,2,NIST-review
+PhaseTransition,"Normal melting temperature, K",2756,2756,2756,2732,1049,1906,57,2756,0,0,2756,0,0,0,0,NIST-review
+PhaseTransition,"Peritectic temperature, K",8,8,8,8,7,8,2,0,7,1,8,0,0,0,4,NIST-review
+PhaseTransition,"Quadruple (quintuple) point temperature, K",55,55,55,55,19,54,13,0,54,1,10,0,0,0,1,NIST-review
+PhaseTransition,"Solid-liquid equilibrium temperature, K",2786,32184,32184,32140,450,1824,85,435,24649,7100,31963,0,0,0,32184,NIST-review
+PhaseTransition,"Triple point temperature, K",1963,2774,2774,2771,589,1279,80,1867,707,200,657,24,0,0,541,NIST-review
+RefractionSurfaceTensionSoundSpeed,"Interfacial tension, N/m",210,4602,4602,4602,51,154,21,0,2368,2234,0,1708,1182,4602,4384,NIST-review
+RefractionSurfaceTensionSoundSpeed,Refractive index (Na D-line),6772,82070,82070,82063,1365,2678,48,11629,52298,18143,631,7,891,82070,81149,NIST-review
+RefractionSurfaceTensionSoundSpeed,Refractive index (other wavelength),287,15077,15077,15077,48,152,25,1197,10655,3225,195,17,1842,15077,14884,NIST-review
+RefractionSurfaceTensionSoundSpeed,Relative permittivity at various frequencies,280,5320,5320,5320,49,226,22,1114,4078,128,0,0,0,5320,5320,NIST-review
+RefractionSurfaceTensionSoundSpeed,Relative permittivity at zero frequency,264,6374,6374,6374,47,206,27,1713,4183,478,0,0,0,6374,6374,NIST-review
+RefractionSurfaceTensionSoundSpeed,"Speed of sound, m/s",5781,195448,195448,195448,1033,3377,119,30677,102754,62017,37,1570,511,195448,193747,NIST-review
+RefractionSurfaceTensionSoundSpeed,"Surface tension liquid-gas, N/m",2525,47469,47469,47367,507,1682,94,9175,27812,10482,0,15436,60,47446,1301,NIST-review
+TransportProp,"Binary diffusion coefficient, m2/s",540,6973,6973,6973,115,477,49,0,5963,1010,19,1115,21,6973,6151,NIST-review
+TransportProp,"Electrical conductivity, S/m",1162,73646,73646,73646,288,947,95,4561,27608,41477,317,216,100,73646,72643,NIST-review
+TransportProp,"Kinematic viscosity, m2/s",283,6908,6908,6908,70,266,18,1396,3950,1562,0,326,0,6908,6492,NIST-review
+TransportProp,"Molar conductivity, S*m2/mol",310,13961,13961,13961,71,300,22,0,5496,8465,0,0,0,13961,13961,NIST-review
+TransportProp,"Self diffusion coefficient, m2/s",28,450,450,450,8,23,4,450,0,0,0,0,0,450,450,NIST-review
+TransportProp,"Thermal conductivity, W/m/K",484,25794,25794,25793,120,331,28,21479,3366,949,0,347,0,25794,25202,NIST-review
+TransportProp,"Thermal diffusivity, m2/s",138,4289,4289,4289,29,121,16,2156,2022,111,0,539,0,4289,3783,NIST-review
+TransportProp,"Tracer diffusion coefficient, m2/s",54,408,408,408,10,48,10,0,199,209,0,32,10,408,366,NIST-review
+TransportProp,"Viscosity, Pa*s",8475,261339,261339,261232,1690,4800,128,43044,137229,81066,1037,1258,140,261285,258301,NIST-review
+VaporPBoilingTAzeotropTandP,"Azeotropic pressure, kPa",73,231,231,228,48,68,8,0,231,0,0,231,0,198,0,NIST-review
+VaporPBoilingTAzeotropTandP,"Azeotropic temperature, K",85,169,169,169,48,80,4,0,167,2,0,169,0,0,128,NIST-review
+VaporPBoilingTAzeotropTandP,"Boiling temperature at pressure P, K",2438,54182,54182,54057,730,1911,65,1567,42207,10408,0,54128,0,0,53935,NIST-review
+VaporPBoilingTAzeotropTandP,"Normal boiling temperature, K",590,590,590,590,167,223,44,590,0,0,0,590,0,0,0,NIST-review
+VaporPBoilingTAzeotropTandP,"Vapor or sublimation pressure, kPa",8067,177241,177241,177151,2176,4266,246,66226,93442,17573,1677,148755,915,177092,14,NIST-review
+VolumetricProp,"2nd virial coefficient, m3/mol",7,108,108,88,6,7,3,46,62,0,0,0,0,108,0,NIST-review
+VolumetricProp,"3rd virial coefficient, m6/mol2",5,73,73,53,4,5,1,38,35,0,0,0,0,73,0,NIST-review
+VolumetricProp,"Amount density, mol/m3",62,3506,3506,3506,30,43,8,1961,1332,213,0,63,0,3506,3443,NIST-review
+VolumetricProp,"Apparent molar volume, m3/mol",77,4125,4125,4125,20,73,4,0,2480,1645,0,0,0,4125,4015,NIST-review
+VolumetricProp,Compressibility factor,4,658,658,658,4,4,2,126,532,0,0,0,0,658,658,NIST-review
+VolumetricProp,"Excess molar volume, m3/mol",546,17970,17970,17970,121,538,8,0,14226,3744,0,736,0,17960,17244,NIST-review
+VolumetricProp,"Isobaric coefficient of expansion, 1/K",82,4452,4452,4452,19,72,18,3565,887,0,0,0,0,4452,4452,NIST-review
+VolumetricProp,"Isothermal compressibility, 1/kPa",11,1562,1562,1562,4,11,6,1202,360,0,0,0,0,1562,1562,NIST-review
+VolumetricProp,"Mass density, kg/m3",23070,838293,838293,837764,4673,10267,239,182802,458437,197054,5594,8832,2433,838116,827052,NIST-review
+VolumetricProp,"Molar volume, m3/mol",282,3757,3757,3757,64,206,26,476,2913,368,0,819,388,3607,3302,NIST-review
+VolumetricProp,"Partial molar volume, m3/mol",25,504,504,504,6,23,3,0,504,0,0,0,0,504,504,NIST-review
+VolumetricProp,"Specific volume, m3/kg",48,3883,3883,3883,20,37,10,1566,2261,56,0,471,0,3883,3468,NIST-review
+VolumetricProp,"Thermal pressure coefficient, kPa/K",3,326,326,326,2,2,2,17,309,0,0,17,0,326,0,NIST-review

@@ -1,0 +1,14 @@
+benchmark,url,scope,decision
+BigSolDB2.2,https://zenodo.org/records/22648301,raw mole fractions,P2 target as acquired
+BigSolDB2.0,https://www.nature.com/articles/s41597-025-05559-8,older release,assume overlap
+BigSolDB2.1 OOD,https://doi.org/10.1021/acs.jcim.6c01879,five unseen solvents,distinct target split and descriptor inventory
+MixtureSolDB,https://zenodo.org/records/18660057,binary systems,pure endpoints require blocking
+SoluBench,https://doi.org/10.1021/acs.jcim.6c00677,LLM evaluation on pure and mixed solvents,incorrect as independent test of its own source databases
+SoluBench implementation,https://github.com/levakrasnovs/SoluBench,BigSolDB2.0 and MixtureSolDB,compare tasks separately
+SolProp,https://doi.org/10.1021/jacs.2c01768,thermodynamic cycle and ML,reference rather than disjoint test
+ASKCOS,https://askcos.mit.edu/solprop?tab=solscreen,SolProp and fusion cycle,reference only
+RDKit,https://www.rdkit.org/docs/source/rdkit.Chem.Scaffolds.MurckoScaffold.html,independent Murcko mapping,freeze predefined reference keys
+FreeSolv,https://doi.org/10.1021/acs.jced.7b00104,GAFF hydration statistics,replay summary metrics
+FreeSolv archive,https://github.com/MobleyLab/FreeSolv/tree/6c7d19b4b565537365ffd22006aa2cd4643200c6,v0.52,experimental and calculated columns separate
+FreeSolv full text,https://gduarter.github.io/files/2017-FreeSolv.pdf,reported hydration statistics,compare to v0.52 replay
+OpenFF Evaluator,https://docs.openforcefield.org/projects/evaluator/en/stable/properties/properties.html,physical properties,check reference state before comparing

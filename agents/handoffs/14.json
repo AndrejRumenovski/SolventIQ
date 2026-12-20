@@ -1,0 +1,57 @@
+{
+  "id": "14",
+  "responsibilities": "Frozen evaluation, metrics and reproducibility",
+  "status": "completed",
+  "completed": [
+    "Frozen protocols and reference keys",
+    "8 Rust diagnostic splits and 4 baselines",
+    "Repeated output SHA256 verification",
+    "FreeSolv summary replication",
+    "External benchmark and pretrained contamination review"
+  ],
+  "sources": [
+    "https://zenodo.org/records/22648301",
+    "https://www.nature.com/articles/s41597-025-05559-8",
+    "https://doi.org/10.1021/acs.jcim.6c01879",
+    "https://zenodo.org/records/18660057",
+    "https://doi.org/10.1021/acs.jcim.6c00677",
+    "https://github.com/levakrasnovs/SoluBench",
+    "https://doi.org/10.1021/jacs.2c01768",
+    "https://askcos.mit.edu/solprop?tab=solscreen",
+    "https://www.rdkit.org/docs/source/rdkit.Chem.Scaffolds.MurckoScaffold.html",
+    "https://doi.org/10.1021/acs.jced.7b00104",
+    "https://github.com/MobleyLab/FreeSolv/tree/6c7d19b4b565537365ffd22006aa2cd4643200c6",
+    "https://gduarter.github.io/files/2017-FreeSolv.pdf",
+    "https://docs.openforcefield.org/projects/evaluator/en/stable/properties/properties.html"
+  ],
+  "files": [
+    "crates/evaluation",
+    "benchmarks/evaluation_results.csv",
+    "benchmarks/overlap.csv",
+    "benchmarks/frozen_protocols/evaluation.md",
+    "benchmarks/frozen_protocols/scaffolds.csv",
+    "benchmarks/reproducibility_report.md",
+    "benchmarks/reference_benchmarks.csv",
+    "benchmarks/evaluation_results.json",
+    "benchmarks/freesolv.csv",
+    "benchmarks/replay.sh",
+    "benchmarks/test_groups.csv",
+    "benchmarks/results.sha256"
+  ],
+  "findings": [
+    "DOI split still shares 239 training systems. Joint isolation removes all exact overlapping solutes, publications and systems.",
+    "Random-row system fallback MAE 0.2290 versus joint 0.9067. Warm test group coverage 65.63 percent at nominal 90 percent.",
+    "FreeSolv v0.52 metrics agree with quoted v0.5 bands."
+  ],
+  "unresolved": [
+    "Original preliminary split unavailable",
+    "No prospective independent data or exact pretrained membership"
+  ],
+  "dependencies": [
+    "A01 pinned FreeSolv",
+    "Lead BigSolDB, core and uncertainty"
+  ],
+  "next_actions": [
+    "Blind independent prospective panel; nest any tuning within training only."
+  ]
+}

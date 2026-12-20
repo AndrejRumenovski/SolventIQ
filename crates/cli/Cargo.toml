@@ -13,3 +13,10 @@ anyhow.workspace = true
 rayon.workspace = true
 zip = {version="4.6", default-features=false,features=["deflate"]}
 calamine = "0.31"
+
+[dev-dependencies]
+criterion = {version="0.8",default-features=false,features=["cargo_bench_support"]}
+
+[[bench]]
+name = "curves"
+harness = false

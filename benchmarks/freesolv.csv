@@ -1,0 +1,5 @@
+metric,n,v052_replay,v05_reported,v05_quoted_uncertainty,within_quoted_band
+bias_kJ_mol,642,1.3261064174454817,1.3,0.3,true
+rmse_kJ_mol,642,6.449895402293041,6.4,0.3,true
+mae_kJ_mol,642,4.65896872274143,4.7,0.2,true
+pearson,642,0.9328013888447103,0.933,0.008,true

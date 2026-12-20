@@ -2,13 +2,13 @@
   {
     "id": "01",
     "role": "Global solubility sources, extras and acquisition catalog",
-    "status": "queued",
+    "status": "completed_with_blockers",
     "handoff": "agents/handoffs/01.json"
   },
   {
     "id": "02",
     "role": "Thermophysical properties and NIST ThermoML archive census",
-    "status": "queued",
+    "status": "completed",
     "handoff": "agents/handoffs/02.json"
   },
   {
@@ -20,13 +20,13 @@
   {
     "id": "04",
     "role": "Rust ingestion, schema, provenance, Parquet and tests",
-    "status": "queued",
+    "status": "completed",
     "handoff": "agents/handoffs/04.json"
   },
   {
     "id": "05",
     "role": "Chemical identity and representations",
-    "status": "queued",
+    "status": "in_progress",
     "handoff": "agents/handoffs/05.json"
   },
   {
@@ -44,7 +44,7 @@
   {
     "id": "08",
     "role": "Quality, grouping, conflicts and benchmark admission",
-    "status": "queued",
+    "status": "active",
     "handoff": "agents/handoffs/08.json"
   },
   {
@@ -56,7 +56,7 @@
   {
     "id": "10",
     "role": "Pure-solvent reproduction, prediction and diagnostics",
-    "status": "queued",
+    "status": "active",
     "handoff": "agents/handoffs/10.json"
   },
   {
@@ -80,7 +80,7 @@
   {
     "id": "14",
     "role": "Frozen evaluation, metrics and reproducibility",
-    "status": "queued",
+    "status": "completed",
     "handoff": "agents/handoffs/14.json"
   },
   {

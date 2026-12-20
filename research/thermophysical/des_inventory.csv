@@ -1,0 +1,8 @@
+member,sheet,nonempty_rows_including_header,raw_column_headers
+Viscosity_.xlsx,Viscosity,1528,HBA|HBD|HBD2|SMILES_HBA|SMILES_HBD1|SMILE_HBD2|x_HBA|x_HBD|x_HBD_2|viscosity_25°C_mPa_s|viscosity_30°C_mPa_s|viscosity_35°C_mPa_s|viscosity_40°C_mPa_s|viscosity_45°C_mPa_s|viscosity_50°C_mPa_s|viscosity_55°C_mPa_s|viscosity_60°C_mPa_s|Uncertainty|reference
+density_.xlsx,density,1274,HBA|HBD|HBD2|SMILES_HBA|SMILES_HBD1|SMILES_HBD2|x_HBA|x_HBD|x_HBD2|density_20°C_kg/m3|density_25°C_kg/m3|density_30°C_kg/m3|density_35°C_kg/m3|density_40°C_kg/m3|density_45°C_kg/m3|density_50°C_kg/m3|density_55°C_kg/m3|density_60°C_kg/m3|Uncertainty|reference
+electrical_conductivity.xlsx,conductivity,329,HBA|HBD1|HBD2|SMILES_HBA|SMILES_HBD1|SMILESHBD2|x_HBA|x_HBD1|x_HBD2|20°C|25°C|30°C|35°C|40°C|45°C|50°C|55°C|60°C|65°C|70°C|75°C|80°C|UNCERTAINTY|Ref||||||||||||||||||||||||||||||
+heat_capacity.xlsx,heat_capacity,131,HBA|HBD1|HBD2|HBD3|SMILES_HBA|SMILES_HBD1|SMILES_HBD2|SMILES_HBD3|x_HBA|x_HBD1|x_HBD2|x_HBD3|Temperature (°C)|Cp (J mol-1K-1)|Uncertainty|reference
+heat_of_fusion.xlsx,heat_of_fusion,322,HBA|HBD|HBD2|HB3|SMILES_HBA|SMILES_HBD1|SMILES_HBD2|SMILES_HBD3|SMILES_HBD4|%_mass_HB4|Tm(°C)|Hfus(J/g)|reference
+solubility of CO2.xlsx,Sheet1,162,HBA|HBD|SMILES_HBA|SMILES_HBD|x_HBA|x_HBD|gCO2/gsolvent|T_C|P_kPa|uncertainty_gCO2/gDES|Reference
+thermal_conductivity_.xlsx,thermal_conductivity_,167,HBA|HBD|SMILES_HBA|SMILES_HBD|x_HBA|x_HBD|temperature(°C)|thermal_conductivity_w_m_k|uncertainty|reference

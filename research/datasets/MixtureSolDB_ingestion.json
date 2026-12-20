@@ -1,0 +1,191 @@
+{
+  "version": "v1",
+  "source": "data/raw/18660057/MixtureSolDB.csv",
+  "input": {
+    "bytes": 41107737,
+    "sha256": "be72940b1d9ba03eacf142cfb26e774b658617dbf8fefb3cfb96f27c4da5e51d"
+  },
+  "binary": true,
+  "accepted": 175166,
+  "rejected": 0,
+  "duplicates": 0,
+  "endpoints": 28870,
+  "parts": [
+    {
+      "first": 1,
+      "count": 16384,
+      "accepted": 16384,
+      "rejected": 0,
+      "duplicates": 0,
+      "endpoints": 7134,
+      "parquet": {
+        "bytes": 234518,
+        "sha256": "77379ed68c1776d25ce9ea0f83796b0e6952178184eca8b71a4fd3d1e083611c"
+      },
+      "quarantine": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "first": 16385,
+      "count": 16384,
+      "accepted": 16384,
+      "rejected": 0,
+      "duplicates": 0,
+      "endpoints": 5726,
+      "parquet": {
+        "bytes": 251266,
+        "sha256": "82fc3d6121c218852ced0c345b9e72dc143b6c90106c278f61f083291d456dc2"
+      },
+      "quarantine": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "first": 32769,
+      "count": 16384,
+      "accepted": 16384,
+      "rejected": 0,
+      "duplicates": 0,
+      "endpoints": 1652,
+      "parquet": {
+        "bytes": 239451,
+        "sha256": "986ec7d4493ac88f576876eaaa241ff860dca94e1c4b4a7a75e77bbc9f25aa63"
+      },
+      "quarantine": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "first": 49153,
+      "count": 16384,
+      "accepted": 16384,
+      "rejected": 0,
+      "duplicates": 0,
+      "endpoints": 1744,
+      "parquet": {
+        "bytes": 235232,
+        "sha256": "a1d84ba2a168629d6dd5cce13796ba0b205b3e41baef450d2b5a673e78ea47dc"
+      },
+      "quarantine": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "first": 65537,
+      "count": 16384,
+      "accepted": 16384,
+      "rejected": 0,
+      "duplicates": 0,
+      "endpoints": 1667,
+      "parquet": {
+        "bytes": 263090,
+        "sha256": "92fa282b25035f98de9968f87cccde66f91174b256dd85e9eefe23e9775d8001"
+      },
+      "quarantine": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "first": 81921,
+      "count": 16384,
+      "accepted": 16384,
+      "rejected": 0,
+      "duplicates": 0,
+      "endpoints": 2981,
+      "parquet": {
+        "bytes": 261899,
+        "sha256": "deda1e886cea4e135dd6e5e8aa527bb8f49106a84b6ad459becca5065c79a9f7"
+      },
+      "quarantine": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "first": 98305,
+      "count": 16384,
+      "accepted": 16384,
+      "rejected": 0,
+      "duplicates": 0,
+      "endpoints": 1906,
+      "parquet": {
+        "bytes": 242931,
+        "sha256": "ab5d925a4ec29ca2a00ff28ad822db47443a9d9db647b98cf563838e024c4f4c"
+      },
+      "quarantine": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "first": 114689,
+      "count": 16384,
+      "accepted": 16384,
+      "rejected": 0,
+      "duplicates": 0,
+      "endpoints": 2101,
+      "parquet": {
+        "bytes": 250389,
+        "sha256": "f270387194aa02b332ca643663dfb72989e105b89fcf6c2194290a1094ad3d17"
+      },
+      "quarantine": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "first": 131073,
+      "count": 16384,
+      "accepted": 16384,
+      "rejected": 0,
+      "duplicates": 0,
+      "endpoints": 1082,
+      "parquet": {
+        "bytes": 247433,
+        "sha256": "dcdc6692ae671a210de82a60d0d95efdfb555748bb4d4fcd97fb872b2c61b0e8"
+      },
+      "quarantine": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "first": 147457,
+      "count": 16384,
+      "accepted": 16384,
+      "rejected": 0,
+      "duplicates": 0,
+      "endpoints": 1056,
+      "parquet": {
+        "bytes": 261011,
+        "sha256": "73c0509a078f5e9ff6753c694f64300b763e55f25eabe2547551b5e7eb893d80"
+      },
+      "quarantine": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "first": 163841,
+      "count": 11326,
+      "accepted": 11326,
+      "rejected": 0,
+      "duplicates": 0,
+      "endpoints": 1821,
+      "parquet": {
+        "bytes": 210320,
+        "sha256": "3a5cce5033e7fea6aafb8e2201293a916a220b6ecbca46573afbd0e76fab1a91"
+      },
+      "quarantine": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ]
+}

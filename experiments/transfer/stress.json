@@ -1,0 +1,34 @@
+{
+  "clusters": 334,
+  "cross_study": [
+    {
+      "articles": 22,
+      "components": 10,
+      "directed_pairs": 80,
+      "labelled": false,
+      "measured_cross_mae": 0.046308033113616774,
+      "two_point_cross_mae": 0.055372277563250374
+    },
+    {
+      "articles": 6,
+      "components": 3,
+      "directed_pairs": 26,
+      "labelled": true,
+      "measured_cross_mae": 0.10465348616008144,
+      "two_point_cross_mae": 0.12145081809666357
+    }
+  ],
+  "labelled_mae": 0.04546649296113566,
+  "net_top1_losses": 6,
+  "net_top1_wins": 6,
+  "panels": 411,
+  "regret_two_minus_control_ci": [
+    -0.0005279642665119417,
+    0.00007659128483764807
+  ],
+  "top1_two_minus_control_ci": [
+    -0.016908212560386472,
+    0.01647058823529412
+  ],
+  "unlabelled_mae": 0.05961780199126205
+}

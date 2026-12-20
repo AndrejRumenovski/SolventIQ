@@ -1,0 +1,10 @@
+source,version_or_record,url,status,properties,rights,join_or_use_limit
+NIST ThermoML,2020-09-30,https://doi.org/10.18434/mds2-2422,verified archive and XSD,see property_inventory.csv,https://www.nist.gov/open/license,hold commercial use pending NIST and publisher provenance review
+Fusion Cycle,16275416,https://zenodo.org/records/16275416,verified complete ZIP,melting and fusion plus logP and experimental-labelled or COSMO-RS activity coefficients,CC BY 4.0 record,check derivative source rights and overlapping datasets including BiggerSolDB
+Deep eutectic systems,20640835,https://zenodo.org/records/20640835,verified seven XLSX files,thermal and electrical conductivity plus heat capacity and fusion and viscosity density CO2 solubility,CC BY 4.0 record,complex mixtures outside pure-solvent scope
+SolProp,5970538,https://zenodo.org/records/5970538,shared lead download,solvation free energy and enthalpy plus aqueous and nonaqueous solubility,CC BY 4.0 record,distinguish QM vs compiled experiments and screen source overlap
+BigSolDB,22648301,https://zenodo.org/records/22648301,shared lead download,melting and fusion plus density and calculated activities,CC BY 4.0 record,derived coefficients would leak solubility target
+MixtureSolDB,18660057,https://zenodo.org/records/18660057,shared lead download,binary solubility and boiling point references,CC BY 4.0 record,group pure endpoints separately
+Dortmund Data Bank,live,https://www.ddbst.com/ddb.html,excluded,activity coefficients and phase equilibria and excess functions,licensed,do not scrape or buy
+DTU aqueous salt data,live,https://www.cere.dtu.dk/expertise/data-for-aqueous-salt-solutions,excluded,aqueous salt equilibria and heat effects,non-profit and academic order,domain and rights incompatible
+KDB,live,https://www.mdlkdb.com/,discovery only,VLE and pure properties,no bulk rights established,do not assume license for extracted parameters

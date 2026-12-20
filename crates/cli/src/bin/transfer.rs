@@ -144,6 +144,14 @@ fn score(v: &[Case], i: usize) -> Result<Value> {
     )
 }
 fn main() -> Result<()> {
+    let scope = std::env::args().nth(1).unwrap_or_else(|| "raw".into());
+    ensure!(matches!(scope.as_str(), "raw" | "identified" | "labelled"));
+    let out = if scope == "raw" {
+        "experiments/transfer".to_string()
+    } else {
+        format!("experiments/transfer/{scope}")
+    };
+    std::fs::create_dir_all(&out)?;
     let graph = Components::read_pure()?;
     let mut eq = Set::new();
     for row in csv::Reader::from_path("data/raw/22648301/BigSolDBv2.2_methods.csv")?.records() {
@@ -180,6 +188,8 @@ fn main() -> Result<()> {
             || forms.get(&k) != Some(&true)
             || k.1.contains('.')
             || r[3].contains('.')
+            || (scope != "raw" && &r[3] == "-")
+            || (scope == "labelled" && k.2.trim().is_empty())
         {
             continue;
         }
@@ -203,7 +213,7 @@ fn main() -> Result<()> {
         .flatten()
         .collect::<Vec<_>>();
     let report = json!({"matched_rows":rows,"series_before_filters":count,"eligible_series":v.len(),"middle_only":score(&v,0)?,"two_point":score(&v,1)?});
-    let mut w = csv::Writer::from_path("experiments/transfer/predictions.csv")?;
+    let mut w = csv::Writer::from_path(format!("{out}/predictions.csv"))?;
     w.write_record([
         "doi",
         "solute",
@@ -221,7 +231,7 @@ fn main() -> Result<()> {
         "observed_potential",
     ])?;
     for s in v {
-        let truth=s.truth();
+        let truth = s.truth();
         w.serialize((
             s.key.0,
             s.key.1,
@@ -241,7 +251,7 @@ fn main() -> Result<()> {
     }
     w.flush()?;
     std::fs::write(
-        "experiments/transfer/results.json",
+        format!("{out}/results.json"),
         serde_json::to_string_pretty(&report)?,
     )?;
     println!("{report:#}");

@@ -1,0 +1,11 @@
+member,rows,target,finite_target,matching_BigSolDB_solute_rows,matching_BigSolDB_system_T_rows,matching_BigSolDB_distinct_system_T,zero_x_rows
+activity_coefficients/gamma_exp_DB.csv,21284,lngamma,21284,1900,0,0,21284
+activity_coefficients/gamma_QM_DB.csv,1162300,lngamma_cosmo,1162300,22776,,,80025
+dHfus_DB.csv,5184,dHfus [kcal/mol],4657,497,,,
+logP/SAMPL7.csv,22,logP,22,0,,,
+logP/SAMPL6.csv,11,logP,11,0,,,
+logP/OPERA.csv,12709,logP,12709,17,,,
+Solubility/BiggerSolDB_no_zwitterion.csv,101167,mole_fraction,101158,84144,80155,80155,
+Solubility/all_solubility.csv,185280,mole_fraction,185270,162100,157077,95583,
+Solubility/BiggerSolDB_with_zwitterion.csv,119242,mole_fraction,119233,99745,95583,95583,
+Tmp_DB.csv,273236,Tm[K],252612,138,,,

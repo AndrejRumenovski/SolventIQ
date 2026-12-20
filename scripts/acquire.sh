@@ -8,6 +8,7 @@ exec 8>data/raw/.acquire.lock
 flock -n 8 || { echo "Acquisition already active" >&2; exit 1; }
 fetch() {
  local id=$1 name=$2 bytes=$3 md5=$4 url=$5 path="data/raw/$1/$2"
+ if [[ $name == BigSolDBv2.0_densities.csv && ! -e $path && -f data/raw/22648301/BigSolDBv2.2_densities.csv ]] && echo "$md5  data/raw/22648301/BigSolDBv2.2_densities.csv" | md5sum -c --status -; then cp -n data/raw/22648301/BigSolDBv2.2_densities.csv "$path"; fi
  if ! test -e "$path"; then
   for src in "$url" "https://zenodo.org/records/$id/files/$name?download=1"; do
    curl -fLsS --retry 3 --retry-delay 3 -C - "$src" -o "$path.part" || continue
@@ -23,7 +24,7 @@ fetch() {
  sha256sum "$path" > "data/manifests/$id-$name.sha256"
 }
 pids=()
-for id in 22648301 18660057 5970538; do
+for id in 22648301 18660057 5970538 15094979; do
  meta=data/metadata/$id.json
  if [[ ! -s $meta ]]; then
    curl -fsSL --retry 3 "https://zenodo.org/api/records/$id" -o "$meta.part"

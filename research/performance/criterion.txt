@@ -1,0 +1,20 @@
+cold_log10              time:   [24.252 ns 24.361 ns 24.477 ns]
+Found 5 outliers among 50 measurements (10.00%)
+  3 (6.00%) high mild
+  2 (4.00%) high severe
+
+series/sequential       time:   [127.42 µs 127.95 µs 128.51 µs]
+                        thrpt:  [56.494 Melem/s 56.743 Melem/s 56.979 Melem/s]
+Found 1 outliers among 50 measurements (2.00%)
+  1 (2.00%) high mild
+series/rayon-1          time:   [134.51 µs 134.99 µs 135.49 µs]
+                        thrpt:  [53.583 Melem/s 53.782 Melem/s 53.972 Melem/s]
+series/rayon-4          time:   [46.570 µs 46.933 µs 47.308 µs]
+                        thrpt:  [153.46 Melem/s 154.69 Melem/s 155.89 Melem/s]
+Found 1 outliers among 50 measurements (2.00%)
+  1 (2.00%) low mild
+series/rayon-12         time:   [61.859 µs 64.569 µs 68.298 µs]
+                        thrpt:  [106.30 Melem/s 112.44 Melem/s 117.36 Melem/s]
+Found 1 outliers among 50 measurements (2.00%)
+  1 (2.00%) high mild
+

@@ -1,0 +1,11 @@
+member,category,rows_ex_header,column_count,solutes_raw,solvents_raw,normalized_doi,doi_in_bigsol,rows_shared_doi,notes
+SolProp_v1.2/Data/AqueousSolu.csv,curated,11804,8,11804,0,0,0,0,Exact strings. Zero for absent fields. Shared article does not imply identical observations.
+SolProp_v1.2/Data/CombiSolu-Exp-HighT.csv,curated,1306,19,67,15,68,8,92,Exact strings. Zero for absent fields. Shared article does not imply identical observations.
+SolProp_v1.2/Data/CombiSolu-Exp.csv,curated,4953,16,116,98,104,43,3329,Exact strings. Zero for absent fields. Shared article does not imply identical observations.
+SolProp_v1.2/Data/CombiSolv-Exp.xlsx/data,curated,8780,8,1415,309,,,,Nonblank records excluding header if present. Check curation before use.
+SolProp_v1.2/Data/CombiSolv-Exp.xlsx/Abraham_references,bibliography,38,2,,,,,,Nonblank records excluding header if present. Check curation before use.
+SolProp_v1.2/Data/CombiSolv-QM.txt,calculated,1000000,5,11029,284,0,0,0,Exact strings. Zero for absent fields. Shared article does not imply identical observations.
+SolProp_v1.2/Data/CombiSolvH-Exp.xlsx/data,curated,6609,9,1930,1524,,,,Nonblank records excluding header if present. Check curation before use.
+SolProp_v1.2/Data/CombiSolvH-Exp.xlsx/references,bibliography,3,4,,,,,,Nonblank records excluding header if present. Check curation before use.
+SolProp_v1.2/Data/CombiSolvH-QM.txt,calculated,800000,5,10891,284,0,0,0,Exact strings. Zero for absent fields. Shared article does not imply identical observations.
+SolProp_v1.2/Data/SoluteDB_all.xlsx/Sheet1,descriptor,8481,7,8481,,,,,Nonblank records excluding header if present. Check curation before use.

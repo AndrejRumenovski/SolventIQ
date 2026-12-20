@@ -1,0 +1,51 @@
+{
+  "id": "04",
+  "responsibilities": "Rust ingestion, schema, provenance, Parquet and tests",
+  "status": "completed",
+  "completed": [
+    "Verified vendor file schema",
+    "Compiled Rust workspace crates for CSV, Parquet, schemas and provenance",
+    "Ingested BigSolDB 2.2",
+    "Ingested MixtureSolDB and verified local replay integrity of both sources",
+    "Tested Parquet roundtrip, repair, quarantine, units, duplicate detection, archive and article parsing",
+    "Matched XML and JSON ThermoML numeric projection for one article",
+    "Seven tests, full two-file replay and clippy -D warnings passed"
+  ],
+  "sources": [
+    "https://zenodo.org/records/22648301",
+    "https://zenodo.org/records/18660057",
+    "https://doi.org/10.18434/mds2-2422",
+    "https://trc.nist.gov/ThermoML/",
+    "https://crates.io/crates/parquet/60.2.0",
+    "https://doi.org/10.1007/s10765-005-5566-6"
+  ],
+  "files": [
+    "crates/data",
+    "crates/schema",
+    "crates/provenance",
+    "research/datasets/BigSolDBv2.2_ingestion.json",
+    "research/datasets/MixtureSolDB_ingestion.json",
+    "research/datasets/data_dictionary.md",
+    "tests/ingestion",
+    "data/processed/ingestion",
+    "data/quarantine/ingestion"
+  ],
+  "findings": [
+    "MixtureSolDB has no RecordID field despite repository description. The source SHA-256 and logical ordinal preserve record identity.",
+    "125752 pure and 175166 binary rows, 28870 pure endpoints inside mixture source, no structural rejects and zero exact duplicate field vectors. Broader scientific duplicates remain possible.",
+    "19 Parquet shards, 4849508 bytes. Full replays reused every chunk.",
+    "Projection for DOI 10.1007/s10765-005-5566-6 retained 257 rows in two pure or mixture blocks and was byte-identical across JSON and XML."
+  ],
+  "unresolved": [
+    "Projection leaves phase, unit, method, solid-form joins and model eligibility to downstream scientific audit.",
+    "One writer per input and output pair. Memory scales with number of unique field vectors."
+  ],
+  "dependencies": [
+    "A02 NIST archive",
+    "Lead BigSolDB and MixtureSolDB"
+  ],
+  "next_actions": [
+    "Run bash tests/ingestion/replay.sh after source retrieval",
+    "Apply A08 controls before benchmarking."
+  ]
+}

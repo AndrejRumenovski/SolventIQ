@@ -56,13 +56,21 @@ fn main() -> Result<()> {
             let mut x: Xlsx<_> = Xlsx::new(Cursor::new(bytes))?;
             for sheet in x.sheet_names() {
                 let r = x.worksheet_range(&sheet)?;
-                let reference=sheet.to_lowercase().contains("reference");
-                let skip=usize::from(sheet!="Abraham_references");
-                let headers=r.rows().next().unwrap();
-                let distinct=|col:&str|{
-                    if let Some(j)=headers.iter().position(|v|v.to_string()==col){
-                    r.rows().skip(skip).map(|x|x[j].to_string()).filter(|s|!s.is_empty()).collect::<Set<_>>().len().to_string()
-                    }else{String::new()}
+                let reference = sheet.to_lowercase().contains("reference");
+                let skip = usize::from(sheet != "Abraham_references");
+                let headers = r.rows().next().unwrap();
+                let distinct = |col: &str| {
+                    if let Some(j) = headers.iter().position(|v| v.to_string() == col) {
+                        r.rows()
+                            .skip(skip)
+                            .map(|x| x[j].to_string())
+                            .filter(|s| !s.is_empty())
+                            .collect::<Set<_>>()
+                            .len()
+                            .to_string()
+                    } else {
+                        String::new()
+                    }
                 };
                 let rows = r
                     .rows()
@@ -70,11 +78,15 @@ fn main() -> Result<()> {
                     .filter(|r| r.iter().any(|v| !v.to_string().is_empty()))
                     .count();
                 w.write_record([
-                    &format!("{name}/{sheet}"),
-                    if reference{"bibliography"}else{class},
+                    format!("{name}/{sheet}").as_str(),
+                    if reference { "bibliography" } else { class },
                     &rows.to_string(),
                     &r.width().to_string(),
-                    &distinct(if class=="descriptor"{"SMILES"}else{"smiles_solute"}),
+                    &distinct(if class == "descriptor" {
+                        "SMILES"
+                    } else {
+                        "smiles_solute"
+                    }),
                     &distinct("smiles_solvent"),
                     "",
                     "",

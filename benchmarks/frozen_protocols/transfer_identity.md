@@ -1,0 +1,2 @@
+# P1c | Identity sensitivity
+Post hoc response to the A05 identity audit. Ten P1 curves use an unresolved hyphen placeholder for solvent. Recompute P1 excluding these rows before grouping and stratify an additional analysis requiring a nonempty solid form label. All other exclusions and metrics unchanged. Use the placeholder-filtered population as the decision population. Retain the original table for reproducibility. Do not interpret local labels as cross-study identity.

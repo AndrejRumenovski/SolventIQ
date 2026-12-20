@@ -1,0 +1,8 @@
+{
+ "id":"02","responsibilities":"Thermophysical properties and NIST ThermoML archive census","status":"completed",
+ "completed":["Verified NIST tgz and XSD, and all Zenodo files for 16275416 and 20640835","Matched XML and JSON counts per article in Rust","Measured publication and condition overlap, inventoried properties and evaluated eligibility","Two Rust tests and strict Clippy passed"],
+ "sources":["https://doi.org/10.18434/mds2-2422","https://data.nist.gov/od/ds/mds2-2422/ThermoML.v2020-09-30.tgz","https://data.nist.gov/od/ds/mds2-2422/ThermoML.xsd","https://www.nist.gov/open/license","https://www.nist.gov/mml/acmd/trc/thermoml/thermoml-archive","https://doi.org/10.1002/jcc.26842","https://zenodo.org/records/16275416","https://zenodo.org/records/20640835","https://zenodo.org/records/5970538","https://www.ddbst.com/ddb.html","https://www.cere.dtu.dk/expertise/data-for-aqueous-salt-solutions","https://www.mdlkdb.com/"],
+ "files":["research/thermophysical","crates/thermophysical","data/raw/nist","data/raw/thermophysical","data/processed/thermophysical"],
+ "findings":["NIST 11923 article pairs, 8517 distinct standard InChIKeys, 122481 blocks, 2690357 rows, 2784119 property values","757 BigSolDB and 379 MixtureSolDB source matches with NIST","7354 narrowed candidate values outside both DOI lists"],
+ "unresolved":["NIST and upstream commercial clearance","Solid form and system overlap checks before any external benchmark"],"dependencies":["Shared lead BigSolDB and MixtureSolDB copies"],"next_actions":["Audit 200 candidate publications before holdout use"]
+}

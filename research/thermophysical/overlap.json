@@ -1,0 +1,39 @@
+{
+  "BigSolDB": {
+    "distinct_sources": 1842,
+    "rows": 125752,
+    "rows_with_nist_doi": 48233,
+    "shared_dois_with_nist": 757
+  },
+  "Fusion_Cycle_all_solubility_dataset_labels": {
+    "AqSolDB": 8613,
+    "Bao": 3902,
+    "BigSolDB": 54173,
+    "BigSolDB2": 103645,
+    "Boobier": 1465,
+    "Boobier_Aq": 900,
+    "CombiSoluExp": 4953,
+    "CombiSoluExpHighT": 1306,
+    "Drug_Aq": 72,
+    "ETC003": 346,
+    "ETC004": 340,
+    "Handbook": 5264,
+    "PROTAC": 21,
+    "Ran & Yalkowsky": 148,
+    "Solubility_challenge": 132
+  },
+  "MixtureSolDB": {
+    "distinct_sources": 1115,
+    "rows": 175166,
+    "rows_with_nist_doi": 55957,
+    "shared_dois_with_nist": 379
+  },
+  "NIST_filtered_binary_sle": {
+    "dois": 914,
+    "dois_outside_both_lists": 200,
+    "systems": 5732,
+    "systems_outside_both_doi_lists": 889,
+    "values": 53215,
+    "values_outside_both_doi_lists": 7354
+  }
+}

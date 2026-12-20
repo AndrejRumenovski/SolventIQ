@@ -1,0 +1,50 @@
+{
+  "articles_json": 11923,
+  "articles_xml": 11923,
+  "distinct_citation_dois": 11922,
+  "missing_doi_fallback": 1,
+  "article_ids_with_fallback": 11923,
+  "doi_path_discrepancies": 0,
+  "compound_occurrences": 61113,
+  "distinct_standard_inchikeys": 8517,
+  "unkeyed_occurrences": 61,
+  "distinct_resolved_component_sets": 44632,
+  "distinct_resolved_publication_component_sets": 72452,
+  "unresolved_blocks": 44,
+  "rows_unresolved_system": 2141,
+  "property_definitions": 128858,
+  "uncertain_values": 2725485,
+  "non_numeric_values": 0,
+  "pure_or_mixture_json": {
+    "blocks": 122481,
+    "rows": 2690357,
+    "property_values": 2784119
+  },
+  "pure_or_mixture_xml": {
+    "blocks": 122481,
+    "rows": 2690357,
+    "property_values": 2784119
+  },
+  "excluded_reaction_blocks": 1246,
+  "excluded_reaction_rows": 2577,
+  "blocks_by_component_count": {
+    "1": 45855,
+    "2": 58302,
+    "3": 18324
+  },
+  "rows_by_component_count": {
+    "1": 563741,
+    "2": 1385778,
+    "3": 740838
+  },
+  "rows_by_phase_candidate": {
+    "LLE": 111927,
+    "SLE": 207225,
+    "VLE": 402258,
+    "complex": 6856,
+    "other": 1962091
+  },
+  "candidate_sle_mole_fraction_values": 132083,
+  "candidate_sle_mole_fraction_systems": 7182,
+  "paired_xml_agreement": 11923
+}
