@@ -165,11 +165,14 @@ p('The primary Zenodo files matched their published sizes and MD5 checksums. Loc
 note('One identifier can conceal several substances','The 217 solvent strings in BigSolDB include a dash shared by five solvent names. Only 215 distinct solvent Standard InChIKeys were recovered. The prepared screen excludes the unresolved placeholder.')
 end('Original releases   /   '+big+'   ·   '+mix+'   ·   '+prop+'   ·   '+nit+'. See DATASET_REGISTRY.csv, research/datasets and research/thermophysical/census.json.')
 page('Evidence   /   02','The cost of independence','Raw data volume falls sharply once identity, provenance and phase requirements are applied. These filters are conservative and can change the chemistry represented.')
+quality_counts={r['subset']:r for r in rows('research/quality/independent_sample_counts.csv')}
+def count_pair(field, suffix=''):
+ return [format(int(quality_counts[scope+suffix][field]),',') for scope in ('pure','mixture')]
 table(['Unit of analysis','Pure','Mixture','Why it matters'],[
- ['Raw systems','13,447','2,984','Exact input structures. Mixtures use unordered pairs.'],
- ['Paper × system','14,553','3,044','A series can contribute many temperatures or compositions.'],
- ['Quality mask, rows','6,671','125,745','Pure requires named forms and supporting checks. Mixtures lack that evidence.'],
- ['Quality mask, solutes','105','657','A large fraction of the chemical domain is absent from the strict pure mask.']],[138,69,75,244])
+ ['Raw systems',*count_pair('systems'),'Exact input structures. Mixtures use unordered pairs.'],
+ ['Paper × system',*count_pair('publication_systems'),'A series can contribute many temperatures or compositions.'],
+ ['Quality mask, rows',*count_pair('rows','_admitted'),'Pure requires named forms and supporting checks. Mixtures lack that evidence.'],
+ ['Quality mask, solutes',*count_pair('solute_strings','_admitted'),'A large fraction of the chemical domain is absent from the strict pure mask.']],[138,69,75,244])
 head('Provenance changes the denominator')
 p('The two primary tables share 722 source identifiers. Of 28,870 mixture endpoints, 20,062 match pure rows exactly by source, nonplaceholder structures, temperature and x. Fusion Cycle also reuses prior releases. ThermoML shares 757 sources with the pure collection and 379 with the mixture collection.')
 head('A mole fraction is not a volume concentration')
