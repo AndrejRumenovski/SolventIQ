@@ -1,0 +1,42 @@
+{
+  "id": "10",
+  "responsibilities": "Pure-solvent reproduction, prediction and diagnostics",
+  "status": "completed_with_blockers",
+  "completed": [
+    "Protocol frozen",
+    "Rust ridge and ideal model implemented",
+    "Training and inference on three P2 partitions",
+    "DSC and one-anchor comparisons",
+    "3 tests and strict Clippy",
+    "Digest replay and independent reference on 51000 predictions"
+  ],
+  "sources": [
+    "https://zenodo.org/records/22648301",
+    "https://www.nature.com/articles/s41597-025-05559-8",
+    "https://www.nature.com/articles/s41467-025-62717-7",
+    "https://pubs.acs.org/doi/abs/10.1021/jacs.2c01768",
+    "https://askcos.mit.edu/guide/3-Advanced-Usage/3.5-Utilities.html"
+  ],
+  "files": [
+    "crates/solubility",
+    "experiments/pure_solvents",
+    "agents/handoffs/10.json"
+  ],
+  "findings": [
+    "Ridge_T MAE solute 0.79207 publication 0.79198 joint 0.82070. Solvent median 0.91208 / 0.89109 / 0.90665.",
+    "Historical direction reversed for the new reconstruction. Joint calibration radius exceeds three log units and 238 outputs imply x >= 1.",
+    "Measured DSC controls and same-T anchors help conditional error. Anchor shift keeps solvent ranking unchanged."
+  ],
+  "unresolved": [
+    "Original training partition, feature map, model settings and code absent"
+  ],
+  "dependencies": [
+    "BigSolDB v2.2",
+    "P2 split protocol",
+    "solventiq-core"
+  ],
+  "next_actions": [
+    "Recover original artifacts to determine exact cause of historical discrepancy",
+    "Prospective independent validation with verified forms and a new locked cohort before use"
+  ]
+}

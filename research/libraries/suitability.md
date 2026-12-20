@@ -1,0 +1,20 @@
+# Rust technology review | 20 December 2026
+
+The [registry snapshot](releases.csv) records latest stable versions, release dates, upstream repositories, documentation and declared licenses for 30 crates. Check the linked version pages and Cargo.lock before use. A recent publication is a maintenance signal, not a support promise. Re-run inspect.sh for a missing cached response. Archive a new dated snapshot separately to compare releases. Tests in this workspace establish coverage only for the exercised combinations of code and data. A package license does not authorize a scientific parameter database.
+
+| Component | Evidence and choice | Validation or rejection gate |
+|---|---|---|
+| CSV, Serde, quick-xml, SHA-2 | Streaming records, typed JSON, event XML and original-file digests. Preserve lexical identifiers. | Check malformed input, nonfinite quantities and replay against reference counts. |
+| Arrow, Parquet, Polars | Arrow arrays and Parquet shards support typed downstream projection. Polars lazy queries could simplify joins if I/O dominates. | A streaming first pass is adequate at the current size. Benchmark joins, memory and schema behavior before adding Polars. |
+| Calamine, ZIP | Read the three SolProp spreadsheets and text payloads without executing checkpoints. | Workbook counts disagree with the README. Preserve sheet identity. Validate headers separately. |
+| Rayon | Deterministic indexed series processing. Criterion measures serial and fixed worker counts. | Retain serial fallbacks. Thread count is a deployment variable. |
+| nalgebra, faer, ndarray | Dense algebra, optimized factorization, array views respectively. Validate with well-conditioned examples and singular rejection. | Favor factorization over explicit inversion. Test scaling, precision and solver exit codes independently for each model. |
+| Linfa, SmartCore | Conventional estimators, including regression and tree approaches. | Compare matched group splits with independent references. Pin feature order, training seed and artifact round trips. |
+| Burn, Candle | Candidate tensor training or inference layers. | Require better held-out metrics, deterministic CPU parity, model rights and device-specific tolerances before shipping. |
+| Argmin | Candidate constrained fitting building block, not a constraint policy. | Test poor initializations, infeasibility, scaling and bounded domains against analytic controls. Prefer enumeration for finite allowed lists. |
+| Chemfiles, Petgraph | Trajectory/file I/O with native dependencies versus a generic graph data structure. Chemfiles has the oldest stable release of these candidates. | Neither provides verified stereochemical standardization on its own. See chemical identity review and graph tests. |
+| FeOS, feos-core, feos-derive, feos-dft | Helmholtz thermodynamic models, core state and phase equilibria, derive support and classical density functionals. num-dual and quantity support derivatives and dimensions. | Verify the selected property, reference state, parameter provenance, binary interactions, temperature span and solid-state model. No automatic transfer from liquid EOS accuracy to solubility. |
+| Axum, Tokio | Optional HTTP routing and async I/O for controlled deployments. | Keep compute on isolated bounded workers. Authentication, privacy review and workload governance precede service deployment. |
+| Criterion, PyO3 | Time repeatable workloads in Rust. Bindings may support reference comparisons. | Keep production inference Rust-only. Record CPU, compiler, repeat counts and precision. |
+
+[FeOS core](https://docs.rs/feos-core/0.11.0/feos_core/) exposes state calculations and phase equilibria. [FeOS models](https://docs.rs/feos/0.11.0/feos/) and [parameter examples](https://github.com/feos-org/feos) require separate review for each component and pair. Latest stable does not imply selected or tested. Older pinned crates such as Calamine 0.31 and ZIP 4.6 reflect the exercised ingestion stack and require dependency review before processing untrusted customer data.

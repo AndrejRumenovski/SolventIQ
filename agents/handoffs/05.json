@@ -1,0 +1,43 @@
+{
+  "id": "05",
+  "responsibilities": "Chemical identity and representations",
+  "status": "completed_with_limits",
+  "completed": [
+    "Verified public BitMako terms and representation format",
+    "Implemented Rust representation and audited 1972 strings",
+    "Independent RDKit structure and descriptor checks",
+    "Four Rust tests and strict clippy passed",
+    "Checked InChI, aliases, stereochemistry, cross-partition overlap and TPSA conventions"
+  ],
+  "sources": [
+    "https://github.com/AndrejRumenovski/bitmako",
+    "https://github.com/AndrejRumenovski/bitmako/blob/main/LICENSE",
+    "https://crates.io/crates/chematic/1.3.10",
+    "https://www.inchi-trust.org/about-the-inchi-standard/",
+    "https://www.rdkit.org/new_docs/cppapi/namespaceRDKit.html",
+    "https://zenodo.org/records/22648301",
+    "https://zenodo.org/records/18660057",
+    "https://www.rdkit.org/docs/RDKit_Book.html",
+    "https://docs.rs/chematic/latest/chematic/"
+  ],
+  "files": [
+    "crates/chemistry",
+    "research/identity"
+  ],
+  "findings": [
+    "1952 strings accepted. 19 salt valence warnings, one missing identifier. TPSA differs under RDKit defaults.",
+    "All 1952 candidate graph roundtrips matched isomeric RDKit. TPSA requires includeSandP=True for agreement.",
+    "P1 unresolved solvent series: 5 test, 5 calibration. P2 solute train and test share 7 nonisomeric strings."
+  ],
+  "unresolved": [
+    "Missing solvent structures, unknown stereochemistry and form labels, excluded valence warnings. BitMako indexes require revalidation and separate corpus rights."
+  ],
+  "dependencies": [
+    "A01 and lead verified raw CSVs",
+    "Optional P1 predictions for split audit",
+    "RDKit 2026.09.3 independent checks"
+  ],
+  "next_actions": [
+    "Review ambiguous identities, audit solvent exclusion sensitivity, adjudicate any future merges at source level."
+  ]
+}

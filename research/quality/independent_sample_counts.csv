@@ -1,0 +1,10 @@
+subset,rows,solute_strings,solvent_strings,systems,publications,publication_systems,labelled_article_solute_forms,batches,joint_components,test_rows,cal_rows,train_rows
+pure_P2_single_release_graph,125752,1627,217,13447,1842,14553,301,unknown,1266,25435,29993,70324
+pure,125752,1627,217,13447,1842,14553,301,unknown,1244,25336,23414,77002
+pure_admitted,6671,105,85,884,128,895,131,unknown,90,1975,750,3946
+mixture,175166,810,135,2984,1115,3044,0,unknown,685,36600,30362,108204
+mixture_admitted,125745,653,132,2608,935,2656,0,unknown,547,26997,21977,76771
+mixture_interior,146296,807,135,2980,1115,3038,0,unknown,685,30331,25963,90002
+endpoints_as_pure,28870,692,119,2488,964,3241,0,unknown,579,6269,4399,18202
+admitted_mass,68798,332,63,1062,434,1069,0,unknown,283,12954,14779,41065
+admitted_mole,56947,383,117,1559,501,1587,0,unknown,307,14043,7198,35706

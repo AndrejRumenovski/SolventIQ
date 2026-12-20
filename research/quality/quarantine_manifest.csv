@@ -1,0 +1,14 @@
+subset,first_failed_rule,count,example_1based_ordinals
+pure,form_not_labelled,61075,112|113|114|115
+pure,multi_fragment,1558,100|101|102|103
+pure,no_unique_before_after_xrd_without_change,52729,1|2|3|4
+pure,placeholder_solvent,43,105319|105320|105321|105322
+pure,protocol_not_confirmed_equilibrium,1538,1142|1143|1144|1145
+pure,shared_condition_review,2136,588|589|590|591
+pure,within_source_disagreement,2,14013|14014
+mixture,endpoint,28870,1|2|3|4
+mixture,identity_review,324,79964|79965|79966|79967
+mixture,multi_fragment,18242,13|14|15|16
+mixture,placeholder_solvent,1181,21920|21921|21922|21923
+mixture,shared_condition_review,802,3864|3865|3866|3867
+mixture,within_source_disagreement,2,84179|84180

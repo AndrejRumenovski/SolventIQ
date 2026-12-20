@@ -1,0 +1,33 @@
+{
+  "novel_paper": {
+    "article_coverage": 0.8609271523178808,
+    "articles": 151,
+    "control_mae": 0.31556253704107984,
+    "invalid": 0,
+    "mae_logx": 0.07351856809365798,
+    "median_abs_logx": 0.03432249720766767,
+    "rmse_logx": 0.1392492880139075,
+    "row_coverage": 0.9458646616541353,
+    "series": 665,
+    "solutes": 190,
+    "systems": 652,
+    "worst_abs_logx": 1.2229807087185107
+  },
+  "novel_paper_and_solute": {
+    "article_coverage": 0.868421052631579,
+    "articles": 76,
+    "control_mae": 0.2861239977728374,
+    "invalid": 0,
+    "mae_logx": 0.06516326208371405,
+    "median_abs_logx": 0.03317245273489622,
+    "rmse_logx": 0.11853460224038355,
+    "row_coverage": 0.9534883720930233,
+    "series": 344,
+    "solutes": 100,
+    "systems": 340,
+    "worst_abs_logx": 0.7160296229245444
+  },
+  "radius": 0.2826947729858378,
+  "reference_inchikeys": 1736,
+  "reference_solutes": 1742
+}

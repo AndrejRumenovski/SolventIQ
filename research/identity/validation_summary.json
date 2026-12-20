@@ -1,0 +1,168 @@
+{
+  "rdkit": "2026.09.3",
+  "strings": 1972,
+  "tolerance": {
+    "mw": 0.05,
+    "heavy": 0,
+    "hbd": 0,
+    "hba": 0,
+    "tpsa": 0.05,
+    "logp": 0.01,
+    "rotors": 0,
+    "charge": 0,
+    "tpsa_with_S_P": 0.05
+  },
+  "rust_ok": 1952,
+  "rejected_pure_solvent_rows": 319,
+  "rejected_mix_solvent_occurrences": 1450,
+  "rdkit_reject": 1,
+  "missing_inchi": 0,
+  "multiple_fragments": 244,
+  "unassigned_centers_any": 222,
+  "multiple_CAS": 2,
+  "multiple_CID": 5,
+  "roundtrip_mismatch": 0,
+  "fingerprint_changed": 0,
+  "rejected_pure_solute_rows": 628,
+  "rdkit_ok_rust_reject": 19,
+  "rejected_mix_solute_rows": 362,
+  "domains": {
+    "pure_solvent_rows": {
+      "strings": 217,
+      "rust_ok": 216,
+      "rdkit_iso": 215,
+      "std_keys": 215,
+      "unknown_stereo": 27
+    },
+    "mix_solvent_occurrences": {
+      "strings": 135,
+      "rust_ok": 134,
+      "rdkit_iso": 134,
+      "std_keys": 134,
+      "unknown_stereo": 12
+    },
+    "pure_solute_rows": {
+      "strings": 1627,
+      "rust_ok": 1609,
+      "rdkit_iso": 1627,
+      "std_keys": 1626,
+      "multi": 200,
+      "unknown_stereo": 171
+    },
+    "mix_solute_rows": {
+      "strings": 810,
+      "rust_ok": 806,
+      "rdkit_iso": 810,
+      "std_keys": 809,
+      "multi": 150,
+      "unknown_stereo": 85
+    }
+  },
+  "descriptor_errors": {
+    "tpsa_with_S_P": {
+      "count": 1952,
+      "mae": 0.0,
+      "max": 0.0,
+      "outside": 0
+    },
+    "mw": {
+      "count": 1952,
+      "mae": 0.0005189549180334666,
+      "max": 0.011999999999716238,
+      "outside": 0
+    },
+    "heavy": {
+      "count": 1952,
+      "mae": 0.0,
+      "max": 0.0,
+      "outside": 0
+    },
+    "hbd": {
+      "count": 1952,
+      "mae": 0.0,
+      "max": 0.0,
+      "outside": 0
+    },
+    "hba": {
+      "count": 1952,
+      "mae": 0.0,
+      "max": 0.0,
+      "outside": 0
+    },
+    "tpsa": {
+      "count": 1952,
+      "mae": 5.191331967213115,
+      "max": 157.68,
+      "outside": 448
+    },
+    "logp": {
+      "count": 1952,
+      "mae": 0.0,
+      "max": 0.0,
+      "outside": 0
+    },
+    "rotors": {
+      "count": 1952,
+      "mae": 0.0,
+      "max": 0.0,
+      "outside": 0
+    },
+    "charge": {
+      "count": 1952,
+      "mae": 0.0,
+      "max": 0.0,
+      "outside": 0
+    }
+  },
+  "ambiguous_groups": {
+    "isomeric": 6,
+    "nonisomeric": 37,
+    "inchikey": 4,
+    "rust_candidate": 0
+  },
+  "P1_solvent_unresolved": {
+    "test": 5,
+    "calibration": 5
+  },
+  "test_overlap_by_identity": {
+    "P2_solute": {
+      "rdkit_iso": {
+        "train": 0,
+        "calibration": 0
+      },
+      "std_inchikey": {
+        "train": 0,
+        "calibration": 0
+      },
+      "nonisomeric": {
+        "train": 7,
+        "calibration": 1
+      }
+    },
+    "P2_solvent": {
+      "rdkit_iso": {
+        "train": 0,
+        "calibration": 0
+      },
+      "std_inchikey": {
+        "train": 0,
+        "calibration": 0
+      },
+      "nonisomeric": {
+        "train": 0,
+        "calibration": 0
+      }
+    },
+    "P1_solute": {
+      "rdkit_iso": {
+        "calibration": 0
+      },
+      "std_inchikey": {
+        "calibration": 0
+      },
+      "nonisomeric": {
+        "calibration": 2
+      }
+    }
+  }
+}

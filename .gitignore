@@ -13,3 +13,6 @@ __pycache__/
 /data/quarantine/
 *.part
 *.partial
+
+# Rebuild using experiments/pure_solvents/replay.sh
+/experiments/pure_solvents/predictions.csv

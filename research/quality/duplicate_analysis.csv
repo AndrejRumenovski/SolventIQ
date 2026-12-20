@@ -1,0 +1,7 @@
+subset,key,distinct_keys,repeated_keys,rows_after_first,keys_different_x,keys_range_gt_0.3_log10x,max_range_log10x
+pure,source_form_condition,125717,24,35,24,19,0.4552026616380376
+pure,condition,120439,4845,5313,4728,643,4.494995978489366
+mixture,source_form_condition,146140,120,156,120,52,0.6896827399791317
+mixture,condition,145694,521,602,521,289,1.3058451362579122
+endpoints,source_condition,21251,3949,7619,211,43,3.3417248787328937
+endpoints,condition,19543,4468,9327,1070,151,3.351092694498302

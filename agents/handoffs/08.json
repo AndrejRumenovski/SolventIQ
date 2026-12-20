@@ -1,0 +1,52 @@
+{
+  "id": "08",
+  "responsibilities": "Quality, grouping, conflicts and benchmark admission",
+  "status": "completed_with_limitations",
+  "completed": [
+    "Matched primary release manifests and reference group counts",
+    "Investigated overlap, derived values, identity flags and within-source conflicts",
+    "Produced cross-release masks and full ordinal rejection trace",
+    "Reproduced P2 pure-only graph and quantified fold changes",
+    "Passed two tests, Clippy and deterministic replay"
+  ],
+  "sources": [
+    "https://zenodo.org/records/22648301",
+    "https://zenodo.org/records/18660057",
+    "https://www.nature.com/articles/s41597-026-07047-z",
+    "https://zenodo.org/records/5970538",
+    "https://doi.org/10.18434/mds2-2422",
+    "https://doi.org/10.7910/DVN/OVHAW8",
+    "https://zenodo.org/records/14771033",
+    "https://zenodo.org/records/18624099",
+    "https://github.com/MobleyLab/FreeSolv/tree/6c7d19b4b565537365ffd22006aa2cd4643200c6",
+    "https://zenodo.org/records/16275416",
+    "https://zenodo.org/records/20640835"
+  ],
+  "files": [
+    "crates/quality",
+    "research/quality",
+    "data/quarantine/quality"
+  ],
+  "findings": [
+    "3,001 named mixture systems vs 2,984 exact SMILES systems",
+    "20,062 nonplaceholder endpoint rows with exact article, solute, solvent, T and x match to pure data",
+    "6,671 conservative pure rows and 125,745 binary diagnostic interiors",
+    "P2 test 25,435 pure only vs 25,336 when adding both release edges"
+  ],
+  "unresolved": [
+    "Experimental batches unidentified",
+    "Unknown forms and unchecked phase persisted",
+    "Secondary sources screened only",
+    "Raw string alias leakage remains possible"
+  ],
+  "dependencies": [
+    "A01, A02 and A04 source files and manifests",
+    "A05 identity validation",
+    "A14 frozen P2 graph"
+  ],
+  "next_actions": [
+    "Obtain source-level provenance and adjudicate collisions",
+    "Compare transfer on form confirmed paired panels",
+    "Verify lab replication before claiming utility"
+  ]
+}
