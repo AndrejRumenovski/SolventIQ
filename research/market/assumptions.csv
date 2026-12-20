@@ -1,0 +1,4 @@
+case,fee_usd,projects_per_site_year,net_hours_saved_per_project,support_hours_per_year,opportunity_hours,win_share,churn_share
+stress,6000,12,1,48,22,0.10,0.30
+reference,12000,40,3,24,15,0.20,0.15
+favorable,24000,80,5,18,12,0.30,0.10

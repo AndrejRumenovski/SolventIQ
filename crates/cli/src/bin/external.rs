@@ -18,6 +18,7 @@ struct Case {
     solvent: String,
     err: f64,
     control: f64,
+    direct: f64,
     valid: bool,
 }
 fn extract(b: &V, doi: &str, keys: &Map<u64, String>) -> Option<Case> {
@@ -88,6 +89,9 @@ fn extract(b: &V, doi: &str, keys: &Map<u64, String>) -> Option<Case> {
         solvent: solvent.clone(),
         err: (y - c.1.log10()).abs(),
         control: (m.1.log10() - c.1.log10()).abs(),
+        direct: (m.1.log10() + (h.1.log10() - m.1.log10()) * (c.0 - m.0) / (h.0 - m.0)
+            - c.1.log10())
+        .abs(),
         valid: y < 0.,
     })
 }
@@ -108,7 +112,7 @@ fn summary(v: &[&Case], radius: f64) -> V {
     }
     errors.sort_by(f64::total_cmp);
     let n = v.len();
-    json!({"series":n,"articles":articles.len(),"solutes":solutes.len(),"systems":systems.len(),"invalid":v.iter().filter(|s|!s.valid).count(),"mae_logx":errors.iter().sum::<f64>()/n as f64,"median_abs_logx":(errors[n/2]+errors[(n-1)/2])/2.,"rmse_logx":(errors.iter().map(|x|x*x).sum::<f64>()/n as f64).sqrt(),"worst_abs_logx":errors.last(),"control_mae":v.iter().map(|s|s.control).sum::<f64>()/n as f64,"row_coverage":v.iter().filter(|s|s.err<=radius).count() as f64/n as f64,"article_coverage":articles.values().filter(|&&x|x<=radius).count() as f64/articles.len() as f64})
+    json!({"series":n,"articles":articles.len(),"solutes":solutes.len(),"systems":systems.len(),"invalid":v.iter().filter(|s|!s.valid).count(),"mae_logx":errors.iter().sum::<f64>()/n as f64,"median_abs_logx":(errors[n/2]+errors[(n-1)/2])/2.,"rmse_logx":(errors.iter().map(|x|x*x).sum::<f64>()/n as f64).sqrt(),"worst_abs_logx":errors.last(),"posthoc_direct_mae":v.iter().map(|s|s.direct).sum::<f64>()/n as f64,"control_mae":v.iter().map(|s|s.control).sum::<f64>()/n as f64,"row_coverage":v.iter().filter(|s|s.err<=radius).count() as f64/n as f64,"article_coverage":articles.values().filter(|&&x|x<=radius).count() as f64/articles.len() as f64})
 }
 fn main() -> Result<()> {
     let mut seen = Set::new();

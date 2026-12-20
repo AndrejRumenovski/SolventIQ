@@ -14,7 +14,7 @@
   {
     "id": "03",
     "role": "Literature and numerical supplement extraction",
-    "status": "queued",
+    "status": "completed_with_limits",
     "handoff": "agents/handoffs/03.json"
   },
   {
@@ -26,55 +26,55 @@
   {
     "id": "05",
     "role": "Chemical identity and representations",
-    "status": "in_progress",
+    "status": "completed_with_limits",
     "handoff": "agents/handoffs/05.json"
   },
   {
     "id": "06",
     "role": "Thermodynamic theory, models and parameters",
-    "status": "queued",
+    "status": "completed_with_limits",
     "handoff": "agents/handoffs/06.json"
   },
   {
     "id": "07",
     "role": "Rust thermodynamics and numerical verification",
-    "status": "queued",
+    "status": "completed_with_limits",
     "handoff": "agents/handoffs/07.json"
   },
   {
     "id": "08",
     "role": "Quality, grouping, conflicts and benchmark admission",
-    "status": "active",
+    "status": "completed_with_limitations",
     "handoff": "agents/handoffs/08.json"
   },
   {
     "id": "09",
     "role": "Molecular learning and comparative models",
-    "status": "queued",
+    "status": "completed_with_limits",
     "handoff": "agents/handoffs/09.json"
   },
   {
     "id": "10",
     "role": "Pure-solvent reproduction, prediction and diagnostics",
-    "status": "active",
+    "status": "completed_with_blockers",
     "handoff": "agents/handoffs/10.json"
   },
   {
     "id": "11",
     "role": "Binary mixtures, symmetry and cosolvency",
-    "status": "queued",
+    "status": "completed_with_limits",
     "handoff": "agents/handoffs/11.json"
   },
   {
     "id": "12",
     "role": "Crystallization balances and feasibility",
-    "status": "queued",
+    "status": "completed_with_limits",
     "handoff": "agents/handoffs/12.json"
   },
   {
     "id": "13",
     "role": "Constrained screening and optimization",
-    "status": "queued",
+    "status": "completed_with_limits",
     "handoff": "agents/handoffs/13.json"
   },
   {
@@ -86,25 +86,25 @@
   {
     "id": "15",
     "role": "Competitor intelligence",
-    "status": "queued",
+    "status": "completed_with_limits",
     "handoff": "agents/handoffs/15.json"
   },
   {
     "id": "16",
     "role": "Customer discovery and economics",
-    "status": "queued",
+    "status": "completed_with_limits",
     "handoff": "agents/handoffs/16.json"
   },
   {
     "id": "17",
     "role": "Rights, patents, architecture and security",
-    "status": "queued",
+    "status": "completed_with_limits",
     "handoff": "agents/handoffs/17.json"
   },
   {
     "id": "18",
     "role": "Independent audit and verdict",
-    "status": "queued",
+    "status": "completed_with_limits",
     "handoff": "agents/handoffs/18.json"
   }
 ]

@@ -1,0 +1,47 @@
+{
+  "ab_priority_roster": 12,
+  "abc_candidates": 16,
+  "currency": "USD",
+  "scenarios": [
+    {
+      "annual_margin_at_capacity": -219306.66666666666,
+      "capacity": 4,
+      "case": "stress",
+      "fee": 6000.0,
+      "full_cost_sites": null,
+      "max_fee_for_roi25": -34.0,
+      "min_solo_fee": 60826.666666666664,
+      "operating_sites": null,
+      "roi": -0.8510948905109489
+    },
+    {
+      "annual_margin_at_capacity": -85581.66666666666,
+      "capacity": 14,
+      "case": "reference",
+      "fee": 12000.0,
+      "full_cost_sites": 25,
+      "max_fee_for_roi25": 7310.0,
+      "min_solo_fee": 18112.97619047619,
+      "operating_sites": 18,
+      "roi": -0.20622568093385218
+    },
+    {
+      "annual_margin_at_capacity": 270373.3333333334,
+      "capacity": 22,
+      "case": "favorable",
+      "fee": 24000.0,
+      "full_cost_sites": 10,
+      "max_fee_for_roi25": 26350.0,
+      "min_solo_fee": 11710.30303030303,
+      "operating_sites": 7,
+      "roi": 0.3682092555331993
+    }
+  ],
+  "status": "hypotheses only",
+  "tiers": [
+    5,
+    7,
+    4,
+    3
+  ]
+}

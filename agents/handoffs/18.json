@@ -1,0 +1,45 @@
+{
+  "id": "18",
+  "responsibilities": "Independent audit and verdict",
+  "status": "completed_with_limits",
+  "completed": [
+    "Independent XML scan, source digests and connected folds",
+    "P1 P1c P2 P3 P4 M1 C1 O1 and derived gamma checks",
+    "Commercial and opportunity arithmetic, estimation challenge and verdict"
+  ],
+  "sources": [
+    "https://zenodo.org/records/22648301",
+    "https://zenodo.org/records/18660057",
+    "https://doi.org/10.18434/mds2-2422",
+    "https://ardena.com/services/solid-state/solid-state-research-quote/",
+    "https://dwsim.org/help/main/63-results.html",
+    "https://www.nist.gov/open/license"
+  ],
+  "files": [
+    "research/audit/audit_checks.json",
+    "research/audit/challenged_claims.csv",
+    "research/audit/external_check.json",
+    "research/audit/feasibility_verdict.md",
+    "research/audit/independent_audit.md",
+    "research/audit/reference.py",
+    "research/audit/reference_external.py",
+    "research/audit/replay.sh",
+    "research/audit/risk_register.csv"
+  ],
+  "findings": [
+    "Linear T MAE 0.06607 vs reciprocal 0.07352 on 665 XML series. 133 share solute and individual solvent key pairs.",
+    "One shared training and calibration chemical key. Removal leaves RF radius unchanged.",
+    "75% illustrative screening incurs 50/364 unsafe-to-assume floor decisions.",
+    "Even favorable first post-build year deficit $2,560 before build."
+  ],
+  "unresolved": [
+    "No proprietary data, legal clearance, independent laboratories or verified willingness to pay.",
+    "Scores re-evaluated using submitted fitted outputs. No independent retraining of forest."
+  ],
+  "dependencies": [
+    "Raw archives and published hashes, independent reference identity table, submitted predictions and masks, commercial assumption file"
+  ],
+  "next_actions": [
+    "Defer launch. Subject to permission, compare the incumbent worksheet and local review tool on independent blinded campaigns."
+  ]
+}

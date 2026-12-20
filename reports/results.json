@@ -1,0 +1,548 @@
+{
+  "version": "2026-12-20",
+  "decision": "Defer product development. Consider authorized retrospective validation only.",
+  "scope": "Local research. Independent checks share source observations with the main results. Never sum across overlapping datasets.",
+  "payloads": {
+    "files": 73,
+    "bytes": 741302534,
+    "record_md5_matches": 11
+  },
+  "pure_release": {
+    "n": 125752,
+    "solutes": 1627,
+    "solvents": 217,
+    "papers": 1842,
+    "systems": 13447,
+    "article_systems": 14553,
+    "components": 1266
+  },
+  "mixtures_with_known_endpoints": {
+    "n": 175166,
+    "endpoints": 28870,
+    "endpoint_overlap": 20062,
+    "solutes": 810,
+    "dois": 1115,
+    "systems": 2984,
+    "mask_fold_errors": 0,
+    "mass": {
+      "n": 7088,
+      "mae": 0.23374198574058316,
+      "baseline": 0.364790090271396,
+      "enhanced": 223,
+      "correct": 35
+    },
+    "mole": {
+      "n": 8310,
+      "mae": 0.21929591407494547,
+      "baseline": 0.33005737583299605,
+      "enhanced": 872,
+      "correct": 4
+    }
+  },
+  "thermoML": {
+    "articles_json": 11923,
+    "articles_xml": 11923,
+    "distinct_standard_inchikeys": 8517,
+    "pure_or_mixture_json": {
+      "blocks": 122481,
+      "rows": 2690357,
+      "property_values": 2784119
+    },
+    "pure_or_mixture_xml": {
+      "blocks": 122481,
+      "rows": 2690357,
+      "property_values": 2784119
+    }
+  },
+  "grouping": "../research/quality/independent_sample_counts.csv",
+  "conditional_log10_mole_fraction": {
+    "inputs": "Two warmer measurements of the same system. Constant uses middle point. Linear-in-T comparator added post hoc.",
+    "identified_primary": {
+      "eligible_series": 7250,
+      "matched_rows": 66039,
+      "middle_only": {
+        "calibration_components": 281,
+        "component_coverage": 0.8628571428571429,
+        "invalid_prediction": 0,
+        "macro_mae_logx": 0.3176875661923754,
+        "mae_logx": 0.3213600691562719,
+        "mae_potential": 0.2170088164403358,
+        "mean_regret": 0.005083375082419417,
+        "mean_solvents": 8.883211678832117,
+        "median_absolute_logx": 0.3018179507913552,
+        "negative_observed_potential": 9,
+        "nonempty_form_label": 570,
+        "panels": 411,
+        "panels_excluded_invalid": 0,
+        "radius_90": 0.7051558203138222,
+        "rmse_logx": 0.3616745422467729,
+        "row_coverage": 0.9731713490255631,
+        "test_articles": 411,
+        "test_components": 350,
+        "test_series": 3951,
+        "test_solutes": 370,
+        "top1": 0.781021897810219,
+        "top3": 0.9440389294403893,
+        "uniform_top1": 0.13591501190792807,
+        "worst_component_mae": 1.0569929239327631
+      },
+      "series_before_filters": 7388,
+      "two_point": {
+        "calibration_components": 281,
+        "component_coverage": 0.8885714285714286,
+        "invalid_prediction": 0,
+        "macro_mae_logx": 0.05843286625189681,
+        "mae_logx": 0.057633874606423,
+        "mae_potential": 0.025131580974068465,
+        "mean_regret": 0.0048967816339553485,
+        "mean_solvents": 8.883211678832117,
+        "median_absolute_logx": 0.03480347985096266,
+        "negative_observed_potential": 9,
+        "nonempty_form_label": 570,
+        "panels": 411,
+        "panels_excluded_invalid": 0,
+        "radius_90": 0.2826947729858378,
+        "rmse_logx": 0.10171312048254244,
+        "row_coverage": 0.9772209567198178,
+        "test_articles": 411,
+        "test_components": 350,
+        "test_series": 3951,
+        "test_solutes": 370,
+        "top1": 0.781021897810219,
+        "top3": 0.9416058394160584,
+        "uniform_top1": 0.13591501190792807,
+        "worst_component_mae": 0.7361787090611885
+      }
+    },
+    "new_sources": {
+      "novel_paper": {
+        "article_coverage": 0.8609271523178808,
+        "articles": 151,
+        "control_mae": 0.31556253704107984,
+        "invalid": 0,
+        "mae_logx": 0.07351856809365798,
+        "median_abs_logx": 0.03432249720766767,
+        "posthoc_direct_mae": 0.06607078141949516,
+        "rmse_logx": 0.1392492880139075,
+        "row_coverage": 0.9458646616541353,
+        "series": 665,
+        "solutes": 190,
+        "systems": 652,
+        "worst_abs_logx": 1.2229807087185107
+      },
+      "novel_paper_and_solute": {
+        "article_coverage": 0.868421052631579,
+        "articles": 76,
+        "control_mae": 0.2861239977728374,
+        "invalid": 0,
+        "mae_logx": 0.06516326208371405,
+        "median_abs_logx": 0.03317245273489622,
+        "posthoc_direct_mae": 0.060241110423180685,
+        "rmse_logx": 0.11853460224038355,
+        "row_coverage": 0.9534883720930233,
+        "series": 344,
+        "solutes": 100,
+        "systems": 340,
+        "worst_abs_logx": 0.7160296229245444
+      },
+      "radius": 0.2826947729858378,
+      "reference_inchikeys": 1736,
+      "reference_solutes": 1742
+    },
+    "independent_xml": {
+      "sha256": "231161b5e443dc1ae0e5da8429d86a88474cb722016e5b790817bb31c58d7ec2",
+      "counts": {
+        "JSON": 11923,
+        "XML": 11923,
+        "blocks": 122481,
+        "rows": 2690357,
+        "inchikeys": 8517
+      },
+      "standard_solutes": 1736,
+      "methods": {
+        "Chromatography": 156,
+        "other": 447,
+        "Index of refraction calibration data": 6,
+        "Phase equilibration": 55,
+        "Density calibration data": 1
+      },
+      "all": {
+        "series": 665,
+        "papers": 151,
+        "solutes": 190,
+        "directed_systems": 652,
+        "systems_present_in_primary_or_component_pairs": 133,
+        "mae": 0.07351856809365795,
+        "baseline": 0.31556253704107984,
+        "mae_macro_paper": 0.08001711985817896,
+        "max": 1.222980708718506,
+        "coverage": 0.8609271523178808,
+        "direct_T_mae": 0.06607078141949521,
+        "x_hot_ge_half": 57
+      },
+      "unseen": {
+        "series": 344,
+        "papers": 76,
+        "solutes": 100,
+        "directed_systems": 340,
+        "systems_present_in_primary_or_component_pairs": 0,
+        "mae": 0.065163262083714,
+        "baseline": 0.28612399777283753,
+        "mae_macro_paper": 0.07597871887991932,
+        "max": 0.716029622924545,
+        "coverage": 0.868421052631579,
+        "direct_T_mae": 0.06024111042318073,
+        "x_hot_ge_half": 17
+      }
+    },
+    "audit_response": {
+      "cal_groups_retained": 250,
+      "clean_coverage": 0.9345454545454546,
+      "clean_radius": 2.8247101711852487,
+      "direct_temperature_mae": 0.057106511977087,
+      "excluded_groups": [
+        274
+      ],
+      "identified_series": 3951,
+      "original_radius": 2.8247101711852487,
+      "overlap": [
+        "QGBSISYHAICWAH-UHFFFAOYSA-N"
+      ],
+      "removed_rows": 60,
+      "test_group_count": 275,
+      "test_overlap": 0
+    }
+  },
+  "constrained_screen": {
+    "0.5": {
+      "both_hit": 381,
+      "components": 333,
+      "delta": 0.0024509803921568627,
+      "descriptive_interval": [
+        -0.007556675062972292,
+        0.013921113689095127
+      ],
+      "direct_hits": 383,
+      "direct_max_shortfall": 0.04252087744319416,
+      "direct_median_shortfall": 0.016100311080624652,
+      "direct_selected": 407,
+      "direct_violations": 7,
+      "oracle_feasible": 408,
+      "reciprocal_hits": 384
+    },
+    "0.75": {
+      "both_hit": 276,
+      "components": 297,
+      "delta": 0.024930747922437674,
+      "descriptive_interval": [
+        -0.008333333333333333,
+        0.057692307692307696
+      ],
+      "direct_hits": 289,
+      "direct_max_shortfall": 0.11685675078938318,
+      "direct_median_shortfall": 0.01618771317203943,
+      "direct_selected": 354,
+      "direct_violations": 28,
+      "oracle_feasible": 361,
+      "reciprocal_hits": 298
+    },
+    "0.9": {
+      "both_hit": 92,
+      "components": 140,
+      "delta": 0.07643312101910828,
+      "descriptive_interval": [
+        0.006172839506172839,
+        0.1509433962264151
+      ],
+      "direct_hits": 102,
+      "direct_max_shortfall": 0.07590440217506533,
+      "direct_median_shortfall": 0.013369868555124398,
+      "direct_selected": 136,
+      "direct_violations": 12,
+      "oracle_feasible": 157,
+      "reciprocal_hits": 114
+    }
+  },
+  "independent_checks": {
+    "archive": {
+      "files": 73,
+      "bytes": 741302534,
+      "record_md5_matches": 11
+    },
+    "pure": {
+      "n": 125752,
+      "solutes": 1627,
+      "solvents": 217,
+      "papers": 1842,
+      "systems": 13447,
+      "article_systems": 14553,
+      "components": 1266
+    },
+    "P1": {
+      "curve": {
+        "n": 3956,
+        "mae": 0.05756808003113496,
+        "median": 0.03473726121025283,
+        "max": 1.3467371273368243
+      },
+      "direct_T_mae": 0.05704081222948283,
+      "control": 0.3210502061503905,
+      "groups": 350,
+      "coverage": 0.8885714285714286,
+      "radius": 0.2826947729858372,
+      "panels": 411,
+      "top1_hits": [
+        321,
+        321
+      ],
+      "nonplaceholder_positive": 403,
+      "winner_conflicts": 350,
+      "at_75": {
+        "two_point": {
+          "feasible": 361,
+          "selected": 364,
+          "violations": 50,
+          "hit": 298,
+          "missed": 5
+        },
+        "bound": {
+          "feasible": 361,
+          "selected": 224,
+          "violations": 0,
+          "hit": 92,
+          "missed": 137
+        }
+      },
+      "qc": {
+        "checks": 608,
+        "large": 491,
+        "low": 104,
+        "wide": 108
+      }
+    },
+    "P1c": {
+      "curve": {
+        "n": 3951,
+        "mae": 0.057633874606422886,
+        "median": 0.03480347985096217,
+        "max": 1.3467371273368243
+      },
+      "direct_T_mae": 0.057106511977087014,
+      "control": 0.32136006915627313,
+      "groups": 350,
+      "coverage": 0.8885714285714286,
+      "radius": 0.2826947729858372,
+      "panels": 411,
+      "top1_hits": [
+        321,
+        321
+      ],
+      "nonplaceholder_positive": 408,
+      "winner_conflicts": 355,
+      "at_75": {
+        "two_point": {
+          "feasible": 361,
+          "selected": 364,
+          "violations": 50,
+          "hit": 298,
+          "missed": 5
+        },
+        "bound": {
+          "feasible": 361,
+          "selected": 224,
+          "violations": 0,
+          "hit": 92,
+          "missed": 137
+        }
+      },
+      "qc": {
+        "checks": 618,
+        "large": 492,
+        "low": 104,
+        "wide": 108
+      }
+    },
+    "P2C": {
+      "overlap_test_cal_train": {
+        "solutes": [
+          0,
+          0,
+          0
+        ],
+        "papers": [
+          0,
+          0,
+          0
+        ],
+        "std_keys": [
+          0,
+          0,
+          1
+        ],
+        "systems": [
+          0,
+          0,
+          0
+        ]
+      },
+      "test_groups": 275,
+      "radius": 2.8247101711852487,
+      "coverage": 0.9345454545454546,
+      "rf": {
+        "n": 25280,
+        "mae": 0.7271734168134446,
+        "median": 0.6159462125981164,
+        "max": 7.333802349758109
+      },
+      "baseline": 0.9080265305888767,
+      "strict_rf": 0.7465535190105816,
+      "strict_median": 0.9108034003735724
+    },
+    "P2B": {
+      "joint": {
+        "n": 25435,
+        "mae": 0.8207044069672758,
+        "median": 0.674012030111899,
+        "max": 7.194089687704785
+      },
+      "unphysical": 238
+    },
+    "mix": {
+      "n": 175166,
+      "endpoints": 28870,
+      "endpoint_overlap": 20062,
+      "solutes": 810,
+      "dois": 1115,
+      "systems": 2984,
+      "mask_fold_errors": 0,
+      "mass": {
+        "n": 7088,
+        "mae": 0.23374198574058316,
+        "baseline": 0.364790090271396,
+        "enhanced": 223,
+        "correct": 35
+      },
+      "mole": {
+        "n": 8310,
+        "mae": 0.21929591407494547,
+        "baseline": 0.33005737583299605,
+        "enhanced": 872,
+        "correct": 4
+      }
+    },
+    "decision": {
+      "points": {
+        "Pure-solvent prediction": 34.0,
+        "Binary-mixture prediction": 23.0,
+        "Temperature-dependent curves": 49.0,
+        "Cooling solvent screening": 41.0,
+        "Thermodynamic property API": 21.0,
+        "Customer-specific calibration": 25.0,
+        "Experimental recommendation": 27.0,
+        "Solvent replacement": 16.0
+      },
+      "winners": {
+        "Temperature-dependent curves": 64
+      }
+    },
+    "commercial": {
+      "stress": {
+        "roi": -0.8510948905109489,
+        "max_fee": -34.0,
+        "full_break_even": null,
+        "max_sites": 4,
+        "min_fee": 60826.666666666664,
+        "max_new": 1,
+        "first_year_net_after_build": -159720.0,
+        "first_year_net_including_build": -335720.0
+      },
+      "reference": {
+        "roi": -0.20622568093385218,
+        "max_fee": 7310.0,
+        "full_break_even": 25,
+        "max_sites": 14,
+        "min_fee": 18112.97619047619,
+        "max_new": 5,
+        "first_year_net_after_build": -132550.0,
+        "first_year_net_including_build": -308550.0
+      },
+      "favorable": {
+        "roi": 0.3682092555331993,
+        "max_fee": 26350.0,
+        "full_break_even": 10,
+        "max_sites": 22,
+        "min_fee": 11710.30303030303,
+        "max_new": 8,
+        "first_year_net_after_build": -2560.0,
+        "first_year_net_including_build": -178560.0
+      }
+    },
+    "alias_sensitivity": {
+      "shared_keys": [
+        "QGBSISYHAICWAH-UHFFFAOYSA-N"
+      ],
+      "calibration_rows_affected": 60,
+      "train_rows_affected": 95,
+      "dropped_calibration_components": 1,
+      "remaining_groups": 250,
+      "new_radius": 2.8247101711852487
+    },
+    "thermo": {
+      "n": 59680,
+      "max_ln_ideal_err": 1.1102230246251565E-16,
+      "max_ln_gamma_err": 8.881784197001252E-16
+    }
+  },
+  "economics_usd": {
+    "ab_priority_roster": 12,
+    "abc_candidates": 16,
+    "currency": "USD",
+    "scenarios": [
+      {
+        "annual_margin_at_capacity": -219306.66666666666,
+        "capacity": 4,
+        "case": "stress",
+        "fee": 6000.0,
+        "full_cost_sites": null,
+        "max_fee_for_roi25": -34.0,
+        "min_solo_fee": 60826.666666666664,
+        "operating_sites": null,
+        "roi": -0.8510948905109489
+      },
+      {
+        "annual_margin_at_capacity": -85581.66666666666,
+        "capacity": 14,
+        "case": "reference",
+        "fee": 12000.0,
+        "full_cost_sites": 25,
+        "max_fee_for_roi25": 7310.0,
+        "min_solo_fee": 18112.97619047619,
+        "operating_sites": 18,
+        "roi": -0.20622568093385218
+      },
+      {
+        "annual_margin_at_capacity": 270373.3333333334,
+        "capacity": 22,
+        "case": "favorable",
+        "fee": 24000.0,
+        "full_cost_sites": 10,
+        "max_fee_for_roi25": 26350.0,
+        "min_solo_fee": 11710.30303030303,
+        "operating_sites": 7,
+        "roi": 0.3682092555331993
+      }
+    ],
+    "status": "hypotheses only",
+    "tiers": [
+      5,
+      7,
+      4,
+      3
+    ]
+  },
+  "limitations": [
+    "../BLOCKERS.md",
+    "audit_response.md",
+    "phase_2_handoff.md"
+  ]
+}

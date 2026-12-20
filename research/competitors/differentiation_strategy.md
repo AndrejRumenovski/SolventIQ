@@ -1,0 +1,18 @@
+# A falsifiable reason to buy
+
+**Proposed first use.** A development scientist at a smaller solid-state group needs to reconcile measured warm and middle points, preserve the solid label, and choose which cold checks to run next. Import only approved records locally. Show the original data and provenance, flag unresolved concentrations, phases and conflicting duplicates, and abstain when basic physical requirements fail. Preserve customer-provided restrictions before comparing equilibrium recovery and solvent consumption. Return an auditable measurement request with a reason and a table that can be imported back into the group's process.
+
+## Why the claim remains open
+
+- In [P1c](../../experiments/transfer/identified/results.json), 411 matched panels yielded identical aggregate top-one results despite a large reduction in cold concentration error. [Component resampling](../../experiments/transfer/identified/stress.json) shows six gains, six losses and an interval spanning zero. Better curve fit has not demonstrated a better shortlist.
+- [C1 balances](../crystallization/results.json) show different winners for maximum potential and minimum solvent charge in 355 of 408 eligible panels. That supports explicitly measuring both objectives. It says nothing about how often a customer would pay to do this.
+- [DWSIM](competitor_profiles/01.md) already calculates equilibrium recovery and fits measured data. [COSMOtherm](competitor_profiles/03.md) already reports a form of uncertainty. The proposed advantage is fewer hours and unnecessary experiments at customer-defined performance, a result still unmeasured.
+
+## Matched pilot design for a future authorized study
+
+1. Identify the laboratory's actual incumbent and eligible projects before export. Freeze acceptable solvent lists, phase and purity constraints, minimum viable recovery, maximum solvent mass per product, cost weights, test budget and loss for omitting a good option. Separate retrospective design projects from later blinded projects by customer, solute family, campaign and time. Keep related temperature sweeps together.
+2. Give every arm identical measured anchors and permitted metadata. Include the current worksheet or portal, a simple inverse-temperature rule and, where already licensed, measured NRTL in DWSIM or the site's Dynochem or COSMO workflow. If an incumbent requires extra fusion data, compare both equal-input and full-workflow conditions. Charge the measured preparation time and any additional experiments. Report missing predictions and abstentions in each denominator.
+3. Blind the remaining assays. Request cold points sequentially under the agreed budget. Evaluate time to reviewed shortlist, number of assays and repeated assays, material used, fraction of viable candidates retained, feasible best-candidate omissions, equilibrium regret, interval widths and simultaneous project coverage. Treat a rejected project as a separate workflow outcome. Count a mandatory human review in elapsed time.
+4. With the lab, predefine minimum economic gain and noninferiority margins. Use paired project differences with intervals resampled by independent campaign. An apparent saving fails if omission risk breaches the agreed limit, if restrictions are violated, or if review and assay burden erase the benefit. Continue only after blinded external replication, commercial rights review and documented willingness to pay. No numerical threshold here substitutes for customer tolerances.
+
+Hardware purchase, process yield or safety validation, automatic solvent approval, and customer contact are outside this desk study. Preserve results even if the existing worksheet wins.

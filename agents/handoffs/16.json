@@ -1,0 +1,64 @@
+{
+  "id": "16",
+  "responsibilities": "Customer discovery and economics",
+  "status": "completed_with_limits",
+  "completed": [
+    "Screened public technical, service and cost records for 19 organizations",
+    "Rust model, 120 sensitivity cases, tests and deterministic replay",
+    "Interview and blinded pilot plans"
+  ],
+  "sources": [
+    "https://ardena.com/services/solid-state/solid-state-research-quote/",
+    "https://ardena.com/team/giovanna-brancatelli/",
+    "https://www.holodiag.com/about/",
+    "https://www.processium.com/en/expertise/crystallization-processes/",
+    "https://www.processium.com/en/contact/",
+    "https://www.tarosdiscovery.com/chemical-services/process-development/",
+    "https://www.tarosdiscovery.com/contact-us/",
+    "https://www.crystalpharmatech.com/resources/case-study-crystallization-process-particle-size-bulk-density",
+    "https://www.crystalpharmatech.com/about/our-people",
+    "https://www.cambrex.com/locations/edinburgh-uk/",
+    "https://www.carbogen-amcis.com/crystallization",
+    "https://pharmaceuticals.seqens.com/wp-content/uploads/sites/2/2023/09/FLYER-POLY.-SCREENING-SERVICES.pdf#page=1",
+    "https://www.eurofins.com/en-us/biopharma-services/cdmo/small-molecules/solid-state-rd/screening-services/",
+    "https://www.lonza.com/advanced-synthesis/small-molecules/drug-substance/solid-form-services",
+    "https://www.patheon.com/us/en/insights-resources/webinars/how-well-should-you-understand-your-crystallization-process-and-solid-state-properties.html",
+    "https://www.evonik.com/en/company/businesslines/hc/drug-substance/particle-engineering.html",
+    "https://pubmed.ncbi.nlm.nih.gov/30905703/",
+    "https://pubs.acs.org/doi/10.1021/acs.cgd.5c01655",
+    "https://impact.ref.ac.uk/casestudies/CaseStudy.aspx?Id=42302",
+    "https://www.basf.com/global/en/who-we-are/innovation/our-RnD/Laboratory-Physical-Properties",
+    "https://www.dow.com/documents/327/327-00001-01-dow-oxygenated-solvents-selection-guide.pdf",
+    "https://crystecpharma.com/case-study/polymorph-study/",
+    "https://www.cmac.ac.uk/industry-engagement",
+    "https://www.scale-up.com/Dynochem",
+    "https://www.cyclodex.com/contract-research",
+    "https://uwm.edu/chemistry/research/research-services/chemistry-fee-schedule/",
+    "https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm",
+    "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+    "https://www.crystallizationsystems.com/about-us/",
+    "https://www.hansen-solubility.com/buy-HSPiP-software.php",
+    "https://dwsim.org/help/main/63-results.html",
+    "https://www.crystallizationsystems.com/products/crystal16/"
+  ],
+  "files": [
+    "research/market",
+    "crates/cli/src/bin/economics.rs",
+    "agents/handoffs/16.json"
+  ],
+  "findings": [
+    "Public workflow signals exist, no verified purchase demand.",
+    "Reference full-cost break-even 25 sites vs solo capacity 14. Buyer ROI −20.62%. Only favorable service and volume clears joint sensitivity gates."
+  ],
+  "unresolved": [
+    "Verified customer volume, cost of industrial crystallization studies, permissions, willingness to pay and renewal economics unavailable"
+  ],
+  "dependencies": [
+    "Public technical evidence",
+    "Commercial assumptions to test",
+    "P1c and C1 balances"
+  ],
+  "next_actions": [
+    "Do not contact anyone without explicit approval. Test volume and budget first."
+  ]
+}

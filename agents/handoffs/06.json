@@ -1,0 +1,68 @@
+{
+  "id": "06",
+  "responsibilities": "Thermodynamic theory, models and parameters",
+  "status": "completed_with_limits",
+  "completed": [
+    "Reviewed primary NRTL, UNIQUAC, UNIFAC, PC-SAFT, COSMO, solubility parameter and temperature papers",
+    "Reproduced synthetic instability counterexample in independent Rust",
+    "Reviewed all 12 models and documented equations, physical gates, independent tests, parameter requirements and commercial-use caveats",
+    "Verified stability replay and 12 matching model keys in both CSVs"
+  ],
+  "sources": [
+    "https://doi.org/10.1002/aic.690140124",
+    "https://doi.org/10.1002/aic.690210115",
+    "https://doi.org/10.1002/aic.690210607",
+    "https://doi.org/10.1002/cphc.201700408",
+    "https://doi.org/10.1002/jps.2600821001",
+    "https://doi.org/10.1016/0378-3812(82)85001-2",
+    "https://doi.org/10.1016/j.ejps.2008.10.009",
+    "https://doi.org/10.1021/acs.molpharmaceut.2c00573",
+    "https://doi.org/10.1021/ie0003887",
+    "https://doi.org/10.1021/ie011014w",
+    "https://doi.org/10.3390/molecules26113091",
+    "https://github.com/feos-org/feos",
+    "https://goldbook.iupac.org/terms/view/15329/html",
+    "https://goldbook.iupac.org/terms/view/C01032",
+    "https://thermo.readthedocs.io/_modules/thermo/uniquac.html",
+    "https://thermo.readthedocs.io/thermo.unifac.html",
+    "https://trc.nist.gov/TDE/Help/TDE103b_v4_0/VLE-DataSets-ConsistencyTests/QualityFactor.htm",
+    "https://trc.nist.gov/TDE/TDE_Help/NRTL-AC-Model.htm",
+    "https://trc.nist.gov/TDE/TDE_Help/eos-PC-SAFT.htm",
+    "https://unifac.ddbst.com/files/unifac/Matrices/2025%20Published%20Parameters.pdf",
+    "https://www.hansen-solubility.com/HSPiP/datasets.php",
+    "https://www.nist.gov/publications/benchmark-open-source-implementation-cosmo-sac",
+    "https://www.scm.com/doc/COSMO-RS/COSMO-RS_and_COSMO-SAC_parameters.html",
+    "https://www.scm.com/doc/COSMO-RS/Calculation_of_properties.html",
+    "https://www.scm.com/faq/",
+    "https://zenodo.org/records/18660057",
+    "https://zenodo.org/records/22648301"
+  ],
+  "files": [
+    "research/thermodynamics/stability.rs",
+    "research/thermodynamics/stability.csv",
+    "research/thermodynamics/thermodynamics_review.md",
+    "research/thermodynamics/thermodynamic_equations.md",
+    "research/thermodynamics/model_comparison.csv",
+    "research/thermodynamics/parameter_requirements.csv",
+    "research/thermodynamics/references.json"
+  ],
+  "findings": [
+    "Three SLE roots in a synthetic regular solution with an unstable middle root",
+    "Ideal SLE gives no solvent ranking",
+    "Commercial profile and interaction permissions are distinct from software licenses"
+  ],
+  "unresolved": [
+    "No general stability solver or authority to deploy external parameter libraries",
+    "Published outcomes are cross-study context only"
+  ],
+  "dependencies": [
+    "A07 numerical checks",
+    "A08 quality masks",
+    "A11 mixture study",
+    "lead P1"
+  ],
+  "next_actions": [
+    "Obtain matched liquid and form-specific data",
+    "Validate stability and calibrated activity predictions on blinded experiments"
+  ]
+}

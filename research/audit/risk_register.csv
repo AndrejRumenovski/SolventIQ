@@ -1,0 +1,13 @@
+risk,impact,current_signal,owner,required_evidence,decision
+Unseen chemistry or phase,critical,"Most pure rows lack named form. P3 has 57 high-x cases.",scientific lead,"Form, equilibration and stability confirmed by authorized owner",block decision automation
+Wrong solvent screening objective,high,"355/408 panels disagree by objective",process scientist,"Site objectives and explicit permitted list",restrict to retrospective analysis
+Infeasible process,critical,"50/364 illustrative threshold failures",process engineer,"Independent reruns with hard restrictions and verified assay bounds",no operational approvals
+Alias or publication leakage,high,"One train/calibration standard key alias. Correlated source families.",data steward,"Curated alias map, disclosure of all conditioning and disjoint prospective campaigns",rebuild before final fit
+Miscalibration,high,"86.1% P3 article coverage and ±2.825 log RF intervals",statistician,"Independent prospective simultaneous coverage at useful width",no automatic rejection
+Composition optimization,high,"Only 4/872 mole-basis enhancements recovered",model owner,"Independent sweeps, endpoint holds and validated optimum finding",defer
+Commercial rights,critical,"Source licensing and notices unresolved",qualified counsel,"Written authorization and patent claim review by territory",no redistribution
+Proprietary data exposure,critical,"No qualified customer ingestion boundary",security owner,"Local custody, logs, retention, access control and incident tests",no customer files
+Weak demand,critical,"No customer commitments or audited labor savings",founder,"Owner interviews and timed study explicitly authorized",defer launch
+Solo capacity and cash,critical,"Modelled full-cost need 25 sites against capacity 14",founder,"Repeatable delivery cost, conversion evidence and runway sensitivity",no commitments
+Competitor substitution,high,"Incumbents already offer reference fitting and hot/cold ranking",founder,"Blinded equal-input worksheet and incumbent head-to-head",test differentiator
+Reproduction drift,medium,"Original seed and generator variants unavailable",scientific lead,"Versioned inputs and signed holdouts separate from selection",report reconstruction

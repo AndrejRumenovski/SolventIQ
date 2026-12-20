@@ -1,0 +1,42 @@
+{
+  "id": "13",
+  "responsibilities": "Constrained screening and optimization",
+  "status": "completed_with_limits",
+  "completed": [
+    "O1 frozen before selection or scoring",
+    "Rust objective, Pareto, hard gates and tests",
+    "O1 411 panels and three recovery floors",
+    "O1b component sensitivity",
+    "O1c matched direct-temperature control",
+    "Three tests, strict Clippy, hash replay and full ranking report"
+  ],
+  "sources": [
+    "https://www.sciencedirect.com/science/article/abs/pii/S0263876222006931",
+    "https://pubs.acs.org/acsodf/article/5/2/1068/536207/Reproducible-Crystallization-of-Sodium-Dodecyl",
+    "https://doi.org/10.1021/acs.oprd.0c00516",
+    "https://papers.nips.cc/paper_files/paper/2020/file/6fec24eac8f18ed793f5eaad3dd7977c-Paper.pdf",
+    "https://doi.org/10.1039/C9SC01844A",
+    "https://zenodo.org/records/22648301"
+  ],
+  "files": [
+    "crates/optimization",
+    "research/optimization"
+  ],
+  "findings": [
+    "75% floor has 361 feasible panels. Reciprocal 298 hits with 50/364 violations. Direct T 289 hits and 28/354 violations. Difference includes zero.",
+    "No site release."
+  ],
+  "unresolved": [
+    "Absent qualified safety and process policies, cost, heat and environmental evidence",
+    "Recovery targets are hypothetical",
+    "No independent prospective screening advantage"
+  ],
+  "dependencies": [
+    "P1c transfer",
+    "A12 balances",
+    "A05 identity"
+  ],
+  "next_actions": [
+    "Blind a matched direct-temperature worksheet comparison with site-specific criteria only after authorization."
+  ]
+}

@@ -1,0 +1,9 @@
+product,weighted_100,minimum_weight_stress,maximum_weight_stress,ties_or_wins_of_64,unique_wins_of_64,lowest_one_point,highest_one_point
+Binary-mixture prediction,23.0,16.428571428571427,30.0,0,0,18.0,28.0
+Cooling solvent screening,41.0,28.125,50.95238095238095,0,0,36.0,46.0
+Customer-specific calibration,25.0,17.857142857142858,32.10526315789474,0,0,20.0,30.0
+Experimental recommendation,27.0,19.285714285714285,33.80952380952381,0,0,22.0,32.0
+Pure-solvent prediction,34.0,23.157894736842106,44.705882352941174,0,0,29.0,39.0
+Solvent replacement,16.0,11.428571428571429,18.46153846153846,0,0,11.0,21.0
+Temperature-dependent curves,49.0,31.05263157894737,65.23809523809524,64,64,44.0,54.0
+Thermodynamic property API,21.0,15.0,27.333333333333332,0,0,16.0,26.0

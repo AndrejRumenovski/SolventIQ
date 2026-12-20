@@ -1,0 +1,52 @@
+{
+  "highest": {
+    "failures": 492,
+    "mean_failures_detected": 68.0,
+    "mean_panel_mae": 0.021145713941342705,
+    "panels": 411,
+    "per_replay": 618,
+    "recall": 0.13821138211382114,
+    "regret": 0.005205352257310223,
+    "top1": 0.754257907542579
+  },
+  "lowest": {
+    "failures": 492,
+    "mean_failures_detected": 104.0,
+    "mean_panel_mae": 0.01986234611447478,
+    "panels": 411,
+    "per_replay": 618,
+    "recall": 0.21138211382113822,
+    "regret": 0.004964370022510992,
+    "top1": 0.7834549878345499
+  },
+  "none": {
+    "failures": 492,
+    "mean_failures_detected": 0.0,
+    "mean_panel_mae": 0.02511617491570803,
+    "panels": 411,
+    "per_replay": 0,
+    "recall": 0.0,
+    "regret": 0.0048967816339553485,
+    "top1": 0.781021897810219
+  },
+  "uniform": {
+    "failures": 492,
+    "mean_failures_detected": 84.1484375,
+    "mean_panel_mae": 0.0205076458165128,
+    "panels": 411,
+    "per_replay": 618,
+    "recall": 0.17103340955284552,
+    "regret": 0.0048865388356849546,
+    "top1": 0.7738937043795621
+  },
+  "widest": {
+    "failures": 492,
+    "mean_failures_detected": 108.0,
+    "mean_panel_mae": 0.01974228891186058,
+    "panels": 411,
+    "per_replay": 618,
+    "recall": 0.21951219512195122,
+    "regret": 0.00507395851852687,
+    "top1": 0.7785888077858881
+  }
+}

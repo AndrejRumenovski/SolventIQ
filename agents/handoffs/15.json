@@ -1,0 +1,84 @@
+{
+  "id": "15",
+  "responsibilities": "Competitor intelligence and falsifiable differentiation",
+  "status": "completed_with_limits",
+  "completed": [
+    "Reviewed primary documentation and pricing for 18 commercial, research, service and in-house alternatives",
+    "Compared vendor evidence with P1c and C1 and specified a future matched pilot"
+  ],
+  "sources": [
+    "https://dwsim.org/help/main/60-overview.html",
+    "https://dwsim.org/help/main/63-results.html",
+    "https://dwsim.org/help/main/67-fitting-nrtl-to-the-measured-points.html",
+    "https://dwsim.org/help/main/61-how-the-solubility-is-calculated.html",
+    "https://dwsim.org/help/main/161-automation.html",
+    "https://www.3ds.com/products/biovia/cosmo-rs/cosmoquick",
+    "https://www.3ds.com/fileadmin/PRODUCTS-SERVICES/BIOVIA/PDF/BIOVIA-cosmoquick-datasheet.pdf",
+    "https://www.3ds.com/products/biovia/cosmo-rs/cosmotherm",
+    "https://www.3ds.com/support/documentation/t81-2026-notification-regarding-biovia-cosmotherm-2027",
+    "https://www.3ds.com/assets/invest/2025-04/biovia-cosmotherm-ds.pdf",
+    "https://www.scm.com/amsterdam-modeling-suite/cosmo-rs/",
+    "https://www.scm.com/doc.2026/Tutorials/COSMO-RS/COSMO-RS_overview_properties.html",
+    "https://www.scm.com/doc/COSMO-RS/pyCRS_Overview.html",
+    "https://www.scm.com/pricing-and-licensing/",
+    "https://www.scm.com/wp-content/uploads/pdfs/2014/COSMO-RS.pdf",
+    "https://hansen-solubility.com/HSPiP/",
+    "https://www.hansen-solubility.com/buy-HSPiP-software.php",
+    "https://askcos.mit.edu/guide/3-Advanced-Usage/3.5-Utilities.html",
+    "https://askcos.mit.edu/solprop?tab=solscreen",
+    "https://github.com/fhvermei/SolProp_ML",
+    "https://doi.org/10.1021/jacs.2c01768",
+    "https://github.com/JacksonBurns/fastsolv",
+    "https://www.nature.com/articles/s41467-025-62717-7",
+    "https://solutions.aspentech.com/en/products/engineering/batch-modeling-in-aspen-plus",
+    "https://www.aspentech.com/en/resources/on-demand-webinars/deliver-consistent-quality-of-solids-using-crystallization-modeling",
+    "https://home.aspentech.com/-/media/aspentech/home/resources/faq-documents/pdfs/fy19/q1/at-04178-faq-batch-process-improvement-jp.pdf?sc_lang=ru",
+    "https://solutions.aspentech.com/-/media/aspentech/home/resources/case-study/pdfs/fy20/q3/at-05625-japan-pharma-cs-2020-0210.pdf?sc_lang=en",
+    "https://www.scale-up.com/dynochem",
+    "https://www.mt.com/us/en/home/products/L1_AutochemProducts/scale-up-systems/dynochem.html",
+    "https://www.mt.com/gb/en/home/applications/L1_AutoChem_Applications/L2_Crystallization.html",
+    "https://sushelp.scale-up.com/help/overview.aspx",
+    "https://sushelp.scale-up.com/help/DCfunctions.html",
+    "https://www.crystallizationsystems.com/products/crystal16/",
+    "https://www.crystallizationsystems.com/applications/solubility/",
+    "https://pubs.acs.org/doi/10.1021/acs.oprd.9b00275",
+    "https://www.siemens.com/en-us/products/gproms/formulated-products/",
+    "https://www.schrodinger.com/materials-science/solutions/pharmaceutical-formulations-delivery/",
+    "https://www.schrodinger.com/materials-science/learn/white-papers/pharmaceutical-formulation/",
+    "https://www.schrodinger.com/wp-content/uploads/2022/05/25_326_Pharmaceutical-Formulation_Application-Note_Mkt_R4-2_Digital.pdf",
+    "https://www.compulartech.com/applicationareas/pharma",
+    "https://citrine.io/solution/ai/",
+    "https://github.com/CitrineInformatics/citrine-python",
+    "https://citrine.io/media-post/citrine-informatics-and-perstorp-partner-to-accelerate-alkyd-emulsion-innovation-using-ai/",
+    "https://revvitysignals.com/solutions/chemicals-and-materials",
+    "https://revvitysignals.com/case-study/successfully-implementing-trilogy-notebook-material-libraries-and-inventory",
+    "https://pubmed.ncbi.nlm.nih.gov/30905703/",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0022354919301595",
+    "https://approcess.com/services/solvent-selection",
+    "https://ardena.com/services/solid-state/solid-state-research-quote/"
+  ],
+  "files": [
+    "research/competitors/competitor_matrix.csv",
+    "research/competitors/competitor_profiles/",
+    "research/competitors/competitive_positioning.md",
+    "research/competitors/differentiation_strategy.md"
+  ],
+  "findings": [
+    "DWSIM Premium+ covers cooling, antisolvent, measured deviations and NRTL fitting",
+    "BIOVIA COSMOtherm 2027 has ML-assisted uncertainty estimates, ASKCOS and COSMOquick use sparse references",
+    "HSPiP lists USD 1650 for one copy with free lifetime updates and support",
+    "Screening data quality and decision utility merit a matched audit, no advantage demonstrated"
+  ],
+  "unresolved": [
+    "No licensed product comparisons, procurement validation or customer interviews",
+    "Unknown features and contract prices require confirmation before commercial proposals"
+  ],
+  "dependencies": [
+    "P1c matched ranking and stress",
+    "C1 solvent consumption balances",
+    "A16 commercial prospects"
+  ],
+  "next_actions": [
+    "After approval, compare actual occupied analyst time and number of assays at equal shortlist retention to the current workflow. Include a measured DWSIM/NRTL arm if available."
+  ]
+}

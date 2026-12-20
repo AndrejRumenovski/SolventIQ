@@ -5,3 +5,8 @@ edition.workspace = true
 publish.workspace = true
 
 [dependencies]
+solventiq-crystallization = { path = "../crystallization" }
+anyhow.workspace = true
+csv.workspace = true
+serde_json.workspace = true
+serde.workspace = true

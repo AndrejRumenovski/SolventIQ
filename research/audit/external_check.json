@@ -1,0 +1,46 @@
+{
+  "sha256": "231161b5e443dc1ae0e5da8429d86a88474cb722016e5b790817bb31c58d7ec2",
+  "counts": {
+    "JSON": 11923,
+    "XML": 11923,
+    "blocks": 122481,
+    "rows": 2690357,
+    "inchikeys": 8517
+  },
+  "standard_solutes": 1736,
+  "methods": {
+    "Chromatography": 156,
+    "other": 447,
+    "Index of refraction calibration data": 6,
+    "Phase equilibration": 55,
+    "Density calibration data": 1
+  },
+  "all": {
+    "series": 665,
+    "papers": 151,
+    "solutes": 190,
+    "directed_systems": 652,
+    "systems_present_in_primary_or_component_pairs": 133,
+    "mae": 0.07351856809365795,
+    "baseline": 0.31556253704107984,
+    "mae_macro_paper": 0.08001711985817896,
+    "max": 1.222980708718506,
+    "coverage": 0.8609271523178808,
+    "direct_T_mae": 0.06607078141949521,
+    "x_hot_ge_half": 57
+  },
+  "unseen": {
+    "series": 344,
+    "papers": 76,
+    "solutes": 100,
+    "directed_systems": 340,
+    "systems_present_in_primary_or_component_pairs": 0,
+    "mae": 0.065163262083714,
+    "baseline": 0.28612399777283753,
+    "mae_macro_paper": 0.07597871887991932,
+    "max": 0.716029622924545,
+    "coverage": 0.868421052631579,
+    "direct_T_mae": 0.06024111042318073,
+    "x_hot_ge_half": 17
+  }
+}

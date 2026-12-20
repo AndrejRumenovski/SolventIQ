@@ -1,0 +1,8 @@
+# Preserve original result bytes for SHA-256 replay on other platforms.
+*.csv -text whitespace=cr-at-eol
+*.tsv -text whitespace=cr-at-eol
+*.json -text
+*.sha256 text eol=lf
+*.sh text eol=lf
+*.rs text eol=lf
+*.pdf binary

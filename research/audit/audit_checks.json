@@ -1,0 +1,230 @@
+{
+  "archive": {
+    "files": 73,
+    "bytes": 741302534,
+    "record_md5_matches": 11
+  },
+  "pure": {
+    "n": 125752,
+    "solutes": 1627,
+    "solvents": 217,
+    "papers": 1842,
+    "systems": 13447,
+    "article_systems": 14553,
+    "components": 1266
+  },
+  "P1": {
+    "curve": {
+      "n": 3956,
+      "mae": 0.05756808003113496,
+      "median": 0.03473726121025283,
+      "max": 1.3467371273368243
+    },
+    "direct_T_mae": 0.05704081222948283,
+    "control": 0.3210502061503905,
+    "groups": 350,
+    "coverage": 0.8885714285714286,
+    "radius": 0.2826947729858372,
+    "panels": 411,
+    "top1_hits": [
+      321,
+      321
+    ],
+    "nonplaceholder_positive": 403,
+    "winner_conflicts": 350,
+    "at_75": {
+      "two_point": {
+        "feasible": 361,
+        "selected": 364,
+        "violations": 50,
+        "hit": 298,
+        "missed": 5
+      },
+      "bound": {
+        "feasible": 361,
+        "selected": 224,
+        "violations": 0,
+        "hit": 92,
+        "missed": 137
+      }
+    },
+    "qc": {
+      "checks": 608,
+      "large": 491,
+      "low": 104,
+      "wide": 108
+    }
+  },
+  "P1c": {
+    "curve": {
+      "n": 3951,
+      "mae": 0.057633874606422886,
+      "median": 0.03480347985096217,
+      "max": 1.3467371273368243
+    },
+    "direct_T_mae": 0.057106511977087014,
+    "control": 0.32136006915627313,
+    "groups": 350,
+    "coverage": 0.8885714285714286,
+    "radius": 0.2826947729858372,
+    "panels": 411,
+    "top1_hits": [
+      321,
+      321
+    ],
+    "nonplaceholder_positive": 408,
+    "winner_conflicts": 355,
+    "at_75": {
+      "two_point": {
+        "feasible": 361,
+        "selected": 364,
+        "violations": 50,
+        "hit": 298,
+        "missed": 5
+      },
+      "bound": {
+        "feasible": 361,
+        "selected": 224,
+        "violations": 0,
+        "hit": 92,
+        "missed": 137
+      }
+    },
+    "qc": {
+      "checks": 618,
+      "large": 492,
+      "low": 104,
+      "wide": 108
+    }
+  },
+  "P2C": {
+    "overlap_test_cal_train": {
+      "solutes": [
+        0,
+        0,
+        0
+      ],
+      "papers": [
+        0,
+        0,
+        0
+      ],
+      "std_keys": [
+        0,
+        0,
+        1
+      ],
+      "systems": [
+        0,
+        0,
+        0
+      ]
+    },
+    "test_groups": 275,
+    "radius": 2.8247101711852487,
+    "coverage": 0.9345454545454546,
+    "rf": {
+      "n": 25280,
+      "mae": 0.7271734168134446,
+      "median": 0.6159462125981164,
+      "max": 7.333802349758109
+    },
+    "baseline": 0.9080265305888767,
+    "strict_rf": 0.7465535190105816,
+    "strict_median": 0.9108034003735724
+  },
+  "P2B": {
+    "joint": {
+      "n": 25435,
+      "mae": 0.8207044069672758,
+      "median": 0.674012030111899,
+      "max": 7.194089687704785
+    },
+    "unphysical": 238
+  },
+  "mix": {
+    "n": 175166,
+    "endpoints": 28870,
+    "endpoint_overlap": 20062,
+    "solutes": 810,
+    "dois": 1115,
+    "systems": 2984,
+    "mask_fold_errors": 0,
+    "mass": {
+      "n": 7088,
+      "mae": 0.23374198574058316,
+      "baseline": 0.364790090271396,
+      "enhanced": 223,
+      "correct": 35
+    },
+    "mole": {
+      "n": 8310,
+      "mae": 0.21929591407494547,
+      "baseline": 0.33005737583299605,
+      "enhanced": 872,
+      "correct": 4
+    }
+  },
+  "decision": {
+    "points": {
+      "Pure-solvent prediction": 34.0,
+      "Binary-mixture prediction": 23.0,
+      "Temperature-dependent curves": 49.0,
+      "Cooling solvent screening": 41.0,
+      "Thermodynamic property API": 21.0,
+      "Customer-specific calibration": 25.0,
+      "Experimental recommendation": 27.0,
+      "Solvent replacement": 16.0
+    },
+    "winners": {
+      "Temperature-dependent curves": 64
+    }
+  },
+  "commercial": {
+    "stress": {
+      "roi": -0.8510948905109489,
+      "max_fee": -34.0,
+      "full_break_even": null,
+      "max_sites": 4,
+      "min_fee": 60826.666666666664,
+      "max_new": 1,
+      "first_year_net_after_build": -159720.0,
+      "first_year_net_including_build": -335720.0
+    },
+    "reference": {
+      "roi": -0.20622568093385218,
+      "max_fee": 7310.0,
+      "full_break_even": 25,
+      "max_sites": 14,
+      "min_fee": 18112.97619047619,
+      "max_new": 5,
+      "first_year_net_after_build": -132550.0,
+      "first_year_net_including_build": -308550.0
+    },
+    "favorable": {
+      "roi": 0.3682092555331993,
+      "max_fee": 26350.0,
+      "full_break_even": 10,
+      "max_sites": 22,
+      "min_fee": 11710.30303030303,
+      "max_new": 8,
+      "first_year_net_after_build": -2560.0,
+      "first_year_net_including_build": -178560.0
+    }
+  },
+  "alias_sensitivity": {
+    "shared_keys": [
+      "QGBSISYHAICWAH-UHFFFAOYSA-N"
+    ],
+    "calibration_rows_affected": 60,
+    "train_rows_affected": 95,
+    "dropped_calibration_components": 1,
+    "remaining_groups": 250,
+    "new_radius": 2.8247101711852487
+  },
+  "thermo": {
+    "n": 59680,
+    "max_ln_ideal_err": 1.1102230246251565e-16,
+    "max_ln_gamma_err": 8.881784197001252e-16
+  }
+}

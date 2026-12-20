@@ -6,3 +6,10 @@
 - Retain P1 as an as-filed test. Use the identified-solvent sensitivity P1c for decision support. Mark it as post hoc. A05 found that five different names use the hyphen sentinel. No structural claim for these rows.
 - Hold out the NIST, SolProp and Fusion Cycle compilations from model training. Overlap by DOI or historical sources materially limits claims of external validation.
 - Keep P2 split graph (pure data) distinct from multisource quality grouping (pure plus binary). The latter protects against cross-corpus leaks for future joint training.
+
+- Use a local-only archive of original bytes. Segregate reuse questions for ThermoML, ACS supplements, SolProp checkpoints and parameters. Do not execute opaque downloaded checkpoint files.
+- P1c identified curves and the A08 strict mask answer different questions. Preserve denominators, physical assumptions and known alias limits. Retain the original tests alongside exploratory alternatives.
+- Require two separate objective functions. Recovery and solvent mass per unit product diverged on 355/408 panels. A nominal concentration advantage does not establish a better solvent. Never promote a candidate without external constraints.
+- Do not advance the forest, mixture residual or uncertainty targeting rule to production. The upper bound did not guarantee feasibility, interval widths were large and most enhancements went undetected.
+- Rank conditional curve generation first for research only (49/100). Keep ratings fixed for the stated sensitivity analysis. Require an equal-input direct-T worksheet after the audit. Its external error was lower than the inverse-T rule. No evidence establishes a proprietary prediction advantage.
+- Stop product investment. The reference site price and provider cost cannot be reconciled at assumed capacity. The most defensible next evidence would be a local data-review pilot after rights clearance and explicit permission. See reports/audit_response.md.

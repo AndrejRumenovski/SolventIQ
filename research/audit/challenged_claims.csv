@@ -1,0 +1,14 @@
+id,claim,status,evidence,impact
+01,Primary counts establish independent trials,rejected,"125752 pure rows but 13447 systems and 1266 connected components. 20062 nonplaceholder mixture endpoints match primary observations.",Keep datasets separate
+02,All external articles imply unseen systems,rejected,"133 of 665 XML series match a pure system or primary mixture solute/component pair.",Use distinct paper and solute labels
+03,Reciprocal temperature is uniquely valuable,rejected,"Direct T MAE 0.05711 vs 0.05763 internally and 0.06607 vs 0.07352 in XML.",No proprietary curve edge
+04,More accurate concentration always selects a better solvent,rejected,"321/411 hits for both P1c rules. Recovery and charge conflict on 355/408 panels.",Require agreed objective and tradeoff
+05,Minimum charge at a floor is an assured optimum,rejected,"At 75% minimum recovery 50 of 364 point selections violate the floor. Bound misses 137 feasible panels.",No operational use
+06,The uncertainty rule is a validated active learning method,rejected,"618 checks find 108 versus 104 large errors and fail to show lower regret.",Benchmark first against simple checks
+07,Molecular transfer is leakage free,qualified,"No joint test solute or article overlap. One standard key shared by train and calibration. Radius unchanged on removal.",Resolve aliases before split
+08,Blind prediction is ready for deployment,rejected,"Forest MAE 0.727 but radius 2.825 and worst individual miss 7.334. Strict 28-solute subset.",Independent campaign holdout required
+09,Mixture model can identify superior compositions,rejected,"35 of 223 mass and 4 of 872 mole enhancements recovered. Both endpoints supplied.",Do not optimize from residual model
+10,Derived activity coefficients independently verify predictions,rejected,"Recomputing the same equation verifies arithmetic only.",No use as inputs for same target
+11,The eight-option score demonstrates demand,rejected,"Winner scores 49/100. All alternatives have zero demand evidence.",Use solely for research prioritization
+12,Positive recurring scenario means profitable launch,rejected,"Favorable case eight first-year new sites cannot cover annual fixed costs even before build costs.",Require measured funnel and cost data
+13,Repository access confers downstream rights,rejected,"NIST and upstream rights differ. Two ACS supplements have noncommercial terms.",Per-file rights review

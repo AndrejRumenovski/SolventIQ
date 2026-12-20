@@ -1,0 +1,7188 @@
+{
+  "base": [
+    25.0,
+    20.0,
+    20.0,
+    15.0,
+    10.0,
+    10.0
+  ],
+  "criteria": [
+    "data",
+    "science",
+    "demand",
+    "differentiation",
+    "revenue",
+    "solo"
+  ],
+  "scenarios": [
+    {
+      "best_other": 49.0,
+      "mask": 0,
+      "product": "Binary-mixture prediction",
+      "score": 23.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.333333333333336,
+      "mask": 1,
+      "product": "Binary-mixture prediction",
+      "score": 28.666666666666668,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.857142857142854,
+      "mask": 2,
+      "product": "Binary-mixture prediction",
+      "score": 22.142857142857142,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 63.68421052631579,
+      "mask": 3,
+      "product": "Binary-mixture prediction",
+      "score": 26.842105263157894,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 35.0,
+      "mask": 4,
+      "product": "Binary-mixture prediction",
+      "score": 16.428571428571427,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.8421052631579,
+      "mask": 5,
+      "product": "Binary-mixture prediction",
+      "score": 22.63157894736842,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 45.0,
+      "mask": 6,
+      "product": "Binary-mixture prediction",
+      "score": 17.22222222222222,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.608695652173914,
+      "mask": 7,
+      "product": "Binary-mixture prediction",
+      "score": 22.17391304347826,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.30769230769231,
+      "mask": 8,
+      "product": "Binary-mixture prediction",
+      "score": 22.307692307692307,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.77777777777778,
+      "mask": 9,
+      "product": "Binary-mixture prediction",
+      "score": 27.22222222222222,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 51.1764705882353,
+      "mask": 10,
+      "product": "Binary-mixture prediction",
+      "score": 21.764705882352942,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.72727272727273,
+      "mask": 11,
+      "product": "Binary-mixture prediction",
+      "score": 25.90909090909091,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 32.35294117647059,
+      "mask": 12,
+      "product": "Binary-mixture prediction",
+      "score": 17.058823529411764,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 43.18181818181818,
+      "mask": 13,
+      "product": "Binary-mixture prediction",
+      "score": 22.272727272727273,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.42857142857143,
+      "mask": 14,
+      "product": "Binary-mixture prediction",
+      "score": 17.61904761904762,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 48.84615384615385,
+      "mask": 15,
+      "product": "Binary-mixture prediction",
+      "score": 21.923076923076923,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.166666666666664,
+      "mask": 16,
+      "product": "Binary-mixture prediction",
+      "score": 22.5,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.705882352941174,
+      "mask": 17,
+      "product": "Binary-mixture prediction",
+      "score": 27.647058823529413,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 53.125,
+      "mask": 18,
+      "product": "Binary-mixture prediction",
+      "score": 21.875,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.523809523809526,
+      "mask": 19,
+      "product": "Binary-mixture prediction",
+      "score": 26.19047619047619,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 33.125,
+      "mask": 20,
+      "product": "Binary-mixture prediction",
+      "score": 16.875,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.285714285714285,
+      "mask": 21,
+      "product": "Binary-mixture prediction",
+      "score": 22.38095238095238,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.5,
+      "mask": 22,
+      "product": "Binary-mixture prediction",
+      "score": 17.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 23,
+      "product": "Binary-mixture prediction",
+      "score": 22.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.333333333333336,
+      "mask": 24,
+      "product": "Binary-mixture prediction",
+      "score": 22.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 49.5,
+      "mask": 25,
+      "product": "Binary-mixture prediction",
+      "score": 26.5,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 47.89473684210526,
+      "mask": 26,
+      "product": "Binary-mixture prediction",
+      "score": 21.57894736842105,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.583333333333336,
+      "mask": 27,
+      "product": "Binary-mixture prediction",
+      "score": 25.416666666666668,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 31.05263157894737,
+      "mask": 28,
+      "product": "Binary-mixture prediction",
+      "score": 17.36842105263158,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.25,
+      "mask": 29,
+      "product": "Binary-mixture prediction",
+      "score": 22.083333333333332,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.56521739130435,
+      "mask": 30,
+      "product": "Binary-mixture prediction",
+      "score": 17.82608695652174,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.785714285714285,
+      "mask": 31,
+      "product": "Binary-mixture prediction",
+      "score": 21.785714285714285,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.166666666666664,
+      "mask": 32,
+      "product": "Binary-mixture prediction",
+      "score": 25.833333333333332,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.76470588235294,
+      "mask": 33,
+      "product": "Binary-mixture prediction",
+      "score": 30.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 60.625,
+      "mask": 34,
+      "product": "Binary-mixture prediction",
+      "score": 24.375,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 65.23809523809524,
+      "mask": 35,
+      "product": "Binary-mixture prediction",
+      "score": 28.095238095238095,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 40.625,
+      "mask": 36,
+      "product": "Binary-mixture prediction",
+      "score": 19.375,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 37,
+      "product": "Binary-mixture prediction",
+      "score": 24.285714285714285,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 48.5,
+      "mask": 38,
+      "product": "Binary-mixture prediction",
+      "score": 19.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.8,
+      "mask": 39,
+      "product": "Binary-mixture prediction",
+      "score": 23.6,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.333333333333336,
+      "mask": 40,
+      "product": "Binary-mixture prediction",
+      "score": 24.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 55.5,
+      "mask": 41,
+      "product": "Binary-mixture prediction",
+      "score": 28.5,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.21052631578947,
+      "mask": 42,
+      "product": "Binary-mixture prediction",
+      "score": 23.68421052631579,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 59.583333333333336,
+      "mask": 43,
+      "product": "Binary-mixture prediction",
+      "score": 27.083333333333332,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 37.36842105263158,
+      "mask": 44,
+      "product": "Binary-mixture prediction",
+      "score": 19.473684210526315,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 46.25,
+      "mask": 45,
+      "product": "Binary-mixture prediction",
+      "score": 23.75,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.78260869565217,
+      "mask": 46,
+      "product": "Binary-mixture prediction",
+      "score": 19.565217391304348,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 51.07142857142857,
+      "mask": 47,
+      "product": "Binary-mixture prediction",
+      "score": 23.214285714285715,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.285714285714285,
+      "mask": 48,
+      "product": "Binary-mixture prediction",
+      "score": 25.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 57.36842105263158,
+      "mask": 49,
+      "product": "Binary-mixture prediction",
+      "score": 28.94736842105263,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.111111111111114,
+      "mask": 50,
+      "product": "Binary-mixture prediction",
+      "score": 23.88888888888889,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.30434782608695,
+      "mask": 51,
+      "product": "Binary-mixture prediction",
+      "score": 27.391304347826086,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 38.333333333333336,
+      "mask": 52,
+      "product": "Binary-mixture prediction",
+      "score": 19.444444444444443,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.391304347826086,
+      "mask": 53,
+      "product": "Binary-mixture prediction",
+      "score": 23.91304347826087,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 45.90909090909091,
+      "mask": 54,
+      "product": "Binary-mixture prediction",
+      "score": 19.545454545454547,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.22222222222222,
+      "mask": 55,
+      "product": "Binary-mixture prediction",
+      "score": 23.333333333333332,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.11764705882353,
+      "mask": 56,
+      "product": "Binary-mixture prediction",
+      "score": 24.11764705882353,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.27272727272727,
+      "mask": 57,
+      "product": "Binary-mixture prediction",
+      "score": 27.727272727272727,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.95238095238095,
+      "mask": 58,
+      "product": "Binary-mixture prediction",
+      "score": 23.333333333333332,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.53846153846154,
+      "mask": 59,
+      "product": "Binary-mixture prediction",
+      "score": 26.53846153846154,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 35.714285714285715,
+      "mask": 60,
+      "product": "Binary-mixture prediction",
+      "score": 19.523809523809526,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.23076923076923,
+      "mask": 61,
+      "product": "Binary-mixture prediction",
+      "score": 23.46153846153846,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 42.8,
+      "mask": 62,
+      "product": "Binary-mixture prediction",
+      "score": 19.6,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 63,
+      "product": "Binary-mixture prediction",
+      "score": 23.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 0,
+      "product": "Cooling solvent screening",
+      "score": 41.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.333333333333336,
+      "mask": 1,
+      "product": "Cooling solvent screening",
+      "score": 47.333333333333336,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.857142857142854,
+      "mask": 2,
+      "product": "Cooling solvent screening",
+      "score": 46.42857142857143,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 63.68421052631579,
+      "mask": 3,
+      "product": "Cooling solvent screening",
+      "score": 50.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 35.0,
+      "mask": 4,
+      "product": "Cooling solvent screening",
+      "score": 29.285714285714285,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.8421052631579,
+      "mask": 5,
+      "product": "Cooling solvent screening",
+      "score": 37.36842105263158,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 45.0,
+      "mask": 6,
+      "product": "Cooling solvent screening",
+      "score": 36.111111111111114,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.608695652173914,
+      "mask": 7,
+      "product": "Cooling solvent screening",
+      "score": 41.30434782608695,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.30769230769231,
+      "mask": 8,
+      "product": "Cooling solvent screening",
+      "score": 40.76923076923077,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.77777777777778,
+      "mask": 9,
+      "product": "Cooling solvent screening",
+      "score": 46.111111111111114,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 51.1764705882353,
+      "mask": 10,
+      "product": "Cooling solvent screening",
+      "score": 45.294117647058826,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.72727272727273,
+      "mask": 11,
+      "product": "Cooling solvent screening",
+      "score": 48.63636363636363,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 32.35294117647059,
+      "mask": 12,
+      "product": "Cooling solvent screening",
+      "score": 31.176470588235293,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 43.18181818181818,
+      "mask": 13,
+      "product": "Cooling solvent screening",
+      "score": 37.72727272727273,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.42857142857143,
+      "mask": 14,
+      "product": "Cooling solvent screening",
+      "score": 36.666666666666664,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 48.84615384615385,
+      "mask": 15,
+      "product": "Cooling solvent screening",
+      "score": 41.15384615384615,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.166666666666664,
+      "mask": 16,
+      "product": "Cooling solvent screening",
+      "score": 37.5,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.705882352941174,
+      "mask": 17,
+      "product": "Cooling solvent screening",
+      "score": 44.11764705882353,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 53.125,
+      "mask": 18,
+      "product": "Cooling solvent screening",
+      "score": 43.125,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.523809523809526,
+      "mask": 19,
+      "product": "Cooling solvent screening",
+      "score": 47.142857142857146,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 33.125,
+      "mask": 20,
+      "product": "Cooling solvent screening",
+      "score": 28.125,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.285714285714285,
+      "mask": 21,
+      "product": "Cooling solvent screening",
+      "score": 35.714285714285715,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.5,
+      "mask": 22,
+      "product": "Cooling solvent screening",
+      "score": 34.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 23,
+      "product": "Cooling solvent screening",
+      "score": 39.6,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.333333333333336,
+      "mask": 24,
+      "product": "Cooling solvent screening",
+      "score": 38.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 49.5,
+      "mask": 25,
+      "product": "Cooling solvent screening",
+      "score": 43.5,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 47.89473684210526,
+      "mask": 26,
+      "product": "Cooling solvent screening",
+      "score": 42.63157894736842,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.583333333333336,
+      "mask": 27,
+      "product": "Cooling solvent screening",
+      "score": 46.25,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 31.05263157894737,
+      "mask": 28,
+      "product": "Cooling solvent screening",
+      "score": 30.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.25,
+      "mask": 29,
+      "product": "Cooling solvent screening",
+      "score": 36.25,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.56521739130435,
+      "mask": 30,
+      "product": "Cooling solvent screening",
+      "score": 35.21739130434783,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.785714285714285,
+      "mask": 31,
+      "product": "Cooling solvent screening",
+      "score": 39.642857142857146,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.166666666666664,
+      "mask": 32,
+      "product": "Cooling solvent screening",
+      "score": 44.166666666666664,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.76470588235294,
+      "mask": 33,
+      "product": "Cooling solvent screening",
+      "score": 48.8235294117647,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 60.625,
+      "mask": 34,
+      "product": "Cooling solvent screening",
+      "score": 48.125,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 65.23809523809524,
+      "mask": 35,
+      "product": "Cooling solvent screening",
+      "score": 50.95238095238095,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 40.625,
+      "mask": 36,
+      "product": "Cooling solvent screening",
+      "score": 33.125,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 37,
+      "product": "Cooling solvent screening",
+      "score": 39.523809523809526,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 48.5,
+      "mask": 38,
+      "product": "Cooling solvent screening",
+      "score": 38.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.8,
+      "mask": 39,
+      "product": "Cooling solvent screening",
+      "score": 42.8,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.333333333333336,
+      "mask": 40,
+      "product": "Cooling solvent screening",
+      "score": 43.333333333333336,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 55.5,
+      "mask": 41,
+      "product": "Cooling solvent screening",
+      "score": 47.5,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.21052631578947,
+      "mask": 42,
+      "product": "Cooling solvent screening",
+      "score": 46.8421052631579,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 59.583333333333336,
+      "mask": 43,
+      "product": "Cooling solvent screening",
+      "score": 49.583333333333336,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 37.36842105263158,
+      "mask": 44,
+      "product": "Cooling solvent screening",
+      "score": 34.21052631578947,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 46.25,
+      "mask": 45,
+      "product": "Cooling solvent screening",
+      "score": 39.583333333333336,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.78260869565217,
+      "mask": 46,
+      "product": "Cooling solvent screening",
+      "score": 38.69565217391305,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 51.07142857142857,
+      "mask": 47,
+      "product": "Cooling solvent screening",
+      "score": 42.5,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.285714285714285,
+      "mask": 48,
+      "product": "Cooling solvent screening",
+      "score": 40.714285714285715,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 57.36842105263158,
+      "mask": 49,
+      "product": "Cooling solvent screening",
+      "score": 45.78947368421053,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.111111111111114,
+      "mask": 50,
+      "product": "Cooling solvent screening",
+      "score": 45.0,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.30434782608695,
+      "mask": 51,
+      "product": "Cooling solvent screening",
+      "score": 48.26086956521739,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 38.333333333333336,
+      "mask": 52,
+      "product": "Cooling solvent screening",
+      "score": 31.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.391304347826086,
+      "mask": 53,
+      "product": "Cooling solvent screening",
+      "score": 37.82608695652174,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 45.90909090909091,
+      "mask": 54,
+      "product": "Cooling solvent screening",
+      "score": 36.81818181818182,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.22222222222222,
+      "mask": 55,
+      "product": "Cooling solvent screening",
+      "score": 41.111111111111114,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.11764705882353,
+      "mask": 56,
+      "product": "Cooling solvent screening",
+      "score": 40.588235294117645,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.27272727272727,
+      "mask": 57,
+      "product": "Cooling solvent screening",
+      "score": 45.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.95238095238095,
+      "mask": 58,
+      "product": "Cooling solvent screening",
+      "score": 44.285714285714285,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.53846153846154,
+      "mask": 59,
+      "product": "Cooling solvent screening",
+      "score": 47.30769230769231,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 35.714285714285715,
+      "mask": 60,
+      "product": "Cooling solvent screening",
+      "score": 32.857142857142854,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.23076923076923,
+      "mask": 61,
+      "product": "Cooling solvent screening",
+      "score": 38.07692307692308,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 42.8,
+      "mask": 62,
+      "product": "Cooling solvent screening",
+      "score": 37.2,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 63,
+      "product": "Cooling solvent screening",
+      "score": 41.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 0,
+      "product": "Customer-specific calibration",
+      "score": 25.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.333333333333336,
+      "mask": 1,
+      "product": "Customer-specific calibration",
+      "score": 23.333333333333332,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.857142857142854,
+      "mask": 2,
+      "product": "Customer-specific calibration",
+      "score": 29.285714285714285,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 63.68421052631579,
+      "mask": 3,
+      "product": "Customer-specific calibration",
+      "score": 26.842105263157894,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 35.0,
+      "mask": 4,
+      "product": "Customer-specific calibration",
+      "score": 17.857142857142858,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.8421052631579,
+      "mask": 5,
+      "product": "Customer-specific calibration",
+      "score": 18.42105263157895,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 45.0,
+      "mask": 6,
+      "product": "Customer-specific calibration",
+      "score": 22.77777777777778,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.608695652173914,
+      "mask": 7,
+      "product": "Customer-specific calibration",
+      "score": 22.17391304347826,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.30769230769231,
+      "mask": 8,
+      "product": "Customer-specific calibration",
+      "score": 28.46153846153846,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.77777777777778,
+      "mask": 9,
+      "product": "Customer-specific calibration",
+      "score": 26.11111111111111,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 51.1764705882353,
+      "mask": 10,
+      "product": "Customer-specific calibration",
+      "score": 31.176470588235293,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.72727272727273,
+      "mask": 11,
+      "product": "Customer-specific calibration",
+      "score": 28.636363636363637,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 32.35294117647059,
+      "mask": 12,
+      "product": "Customer-specific calibration",
+      "score": 21.764705882352942,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 43.18181818181818,
+      "mask": 13,
+      "product": "Customer-specific calibration",
+      "score": 21.363636363636363,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.42857142857143,
+      "mask": 14,
+      "product": "Customer-specific calibration",
+      "score": 25.238095238095237,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 48.84615384615385,
+      "mask": 15,
+      "product": "Customer-specific calibration",
+      "score": 24.23076923076923,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.166666666666664,
+      "mask": 16,
+      "product": "Customer-specific calibration",
+      "score": 24.166666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.705882352941174,
+      "mask": 17,
+      "product": "Customer-specific calibration",
+      "score": 22.941176470588236,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 53.125,
+      "mask": 18,
+      "product": "Customer-specific calibration",
+      "score": 28.125,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.523809523809526,
+      "mask": 19,
+      "product": "Customer-specific calibration",
+      "score": 26.19047619047619,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 33.125,
+      "mask": 20,
+      "product": "Customer-specific calibration",
+      "score": 18.125,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.285714285714285,
+      "mask": 21,
+      "product": "Customer-specific calibration",
+      "score": 18.571428571428573,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.5,
+      "mask": 22,
+      "product": "Customer-specific calibration",
+      "score": 22.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 23,
+      "product": "Customer-specific calibration",
+      "score": 22.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.333333333333336,
+      "mask": 24,
+      "product": "Customer-specific calibration",
+      "score": 27.333333333333332,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 49.5,
+      "mask": 25,
+      "product": "Customer-specific calibration",
+      "score": 25.5,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 47.89473684210526,
+      "mask": 26,
+      "product": "Customer-specific calibration",
+      "score": 30.0,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.583333333333336,
+      "mask": 27,
+      "product": "Customer-specific calibration",
+      "score": 27.916666666666668,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 31.05263157894737,
+      "mask": 28,
+      "product": "Customer-specific calibration",
+      "score": 21.57894736842105,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.25,
+      "mask": 29,
+      "product": "Customer-specific calibration",
+      "score": 21.25,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.56521739130435,
+      "mask": 30,
+      "product": "Customer-specific calibration",
+      "score": 24.782608695652176,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.785714285714285,
+      "mask": 31,
+      "product": "Customer-specific calibration",
+      "score": 23.928571428571427,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.166666666666664,
+      "mask": 32,
+      "product": "Customer-specific calibration",
+      "score": 27.5,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.76470588235294,
+      "mask": 33,
+      "product": "Customer-specific calibration",
+      "score": 25.294117647058822,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 60.625,
+      "mask": 34,
+      "product": "Customer-specific calibration",
+      "score": 30.625,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 65.23809523809524,
+      "mask": 35,
+      "product": "Customer-specific calibration",
+      "score": 28.095238095238095,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 40.625,
+      "mask": 36,
+      "product": "Customer-specific calibration",
+      "score": 20.625,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 37,
+      "product": "Customer-specific calibration",
+      "score": 20.476190476190474,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 48.5,
+      "mask": 38,
+      "product": "Customer-specific calibration",
+      "score": 24.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.8,
+      "mask": 39,
+      "product": "Customer-specific calibration",
+      "score": 23.6,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.333333333333336,
+      "mask": 40,
+      "product": "Customer-specific calibration",
+      "score": 30.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 55.5,
+      "mask": 41,
+      "product": "Customer-specific calibration",
+      "score": 27.5,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.21052631578947,
+      "mask": 42,
+      "product": "Customer-specific calibration",
+      "score": 32.10526315789474,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 59.583333333333336,
+      "mask": 43,
+      "product": "Customer-specific calibration",
+      "score": 29.583333333333332,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 37.36842105263158,
+      "mask": 44,
+      "product": "Customer-specific calibration",
+      "score": 23.68421052631579,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 46.25,
+      "mask": 45,
+      "product": "Customer-specific calibration",
+      "score": 22.916666666666668,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.78260869565217,
+      "mask": 46,
+      "product": "Customer-specific calibration",
+      "score": 26.52173913043478,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 51.07142857142857,
+      "mask": 47,
+      "product": "Customer-specific calibration",
+      "score": 25.357142857142858,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.285714285714285,
+      "mask": 48,
+      "product": "Customer-specific calibration",
+      "score": 26.428571428571427,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 57.36842105263158,
+      "mask": 49,
+      "product": "Customer-specific calibration",
+      "score": 24.736842105263158,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.111111111111114,
+      "mask": 50,
+      "product": "Customer-specific calibration",
+      "score": 29.444444444444443,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.30434782608695,
+      "mask": 51,
+      "product": "Customer-specific calibration",
+      "score": 27.391304347826086,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 38.333333333333336,
+      "mask": 52,
+      "product": "Customer-specific calibration",
+      "score": 20.555555555555557,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.391304347826086,
+      "mask": 53,
+      "product": "Customer-specific calibration",
+      "score": 20.434782608695652,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 45.90909090909091,
+      "mask": 54,
+      "product": "Customer-specific calibration",
+      "score": 24.09090909090909,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.22222222222222,
+      "mask": 55,
+      "product": "Customer-specific calibration",
+      "score": 23.333333333333332,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.11764705882353,
+      "mask": 56,
+      "product": "Customer-specific calibration",
+      "score": 28.823529411764707,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.27272727272727,
+      "mask": 57,
+      "product": "Customer-specific calibration",
+      "score": 26.818181818181817,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.95238095238095,
+      "mask": 58,
+      "product": "Customer-specific calibration",
+      "score": 30.952380952380953,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.53846153846154,
+      "mask": 59,
+      "product": "Customer-specific calibration",
+      "score": 28.846153846153847,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 35.714285714285715,
+      "mask": 60,
+      "product": "Customer-specific calibration",
+      "score": 23.333333333333332,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.23076923076923,
+      "mask": 61,
+      "product": "Customer-specific calibration",
+      "score": 22.692307692307693,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 42.8,
+      "mask": 62,
+      "product": "Customer-specific calibration",
+      "score": 26.0,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 63,
+      "product": "Customer-specific calibration",
+      "score": 25.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 0,
+      "product": "Experimental recommendation",
+      "score": 27.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.333333333333336,
+      "mask": 1,
+      "product": "Experimental recommendation",
+      "score": 31.333333333333332,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.857142857142854,
+      "mask": 2,
+      "product": "Experimental recommendation",
+      "score": 30.714285714285715,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 63.68421052631579,
+      "mask": 3,
+      "product": "Experimental recommendation",
+      "score": 33.1578947368421,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 35.0,
+      "mask": 4,
+      "product": "Experimental recommendation",
+      "score": 19.285714285714285,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.8421052631579,
+      "mask": 5,
+      "product": "Experimental recommendation",
+      "score": 24.736842105263158,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 45.0,
+      "mask": 6,
+      "product": "Experimental recommendation",
+      "score": 23.88888888888889,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.608695652173914,
+      "mask": 7,
+      "product": "Experimental recommendation",
+      "score": 27.391304347826086,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.30769230769231,
+      "mask": 8,
+      "product": "Experimental recommendation",
+      "score": 25.384615384615383,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.77777777777778,
+      "mask": 9,
+      "product": "Experimental recommendation",
+      "score": 29.444444444444443,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 51.1764705882353,
+      "mask": 10,
+      "product": "Experimental recommendation",
+      "score": 28.823529411764707,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.72727272727273,
+      "mask": 11,
+      "product": "Experimental recommendation",
+      "score": 31.363636363636363,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 32.35294117647059,
+      "mask": 12,
+      "product": "Experimental recommendation",
+      "score": 19.41176470588235,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 43.18181818181818,
+      "mask": 13,
+      "product": "Experimental recommendation",
+      "score": 24.09090909090909,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.42857142857143,
+      "mask": 14,
+      "product": "Experimental recommendation",
+      "score": 23.333333333333332,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 48.84615384615385,
+      "mask": 15,
+      "product": "Experimental recommendation",
+      "score": 26.53846153846154,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.166666666666664,
+      "mask": 16,
+      "product": "Experimental recommendation",
+      "score": 25.833333333333332,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.705882352941174,
+      "mask": 17,
+      "product": "Experimental recommendation",
+      "score": 30.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 53.125,
+      "mask": 18,
+      "product": "Experimental recommendation",
+      "score": 29.375,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.523809523809526,
+      "mask": 19,
+      "product": "Experimental recommendation",
+      "score": 31.904761904761905,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 33.125,
+      "mask": 20,
+      "product": "Experimental recommendation",
+      "score": 19.375,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.285714285714285,
+      "mask": 21,
+      "product": "Experimental recommendation",
+      "score": 24.285714285714285,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.5,
+      "mask": 22,
+      "product": "Experimental recommendation",
+      "score": 23.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 23,
+      "product": "Experimental recommendation",
+      "score": 26.8,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.333333333333336,
+      "mask": 24,
+      "product": "Experimental recommendation",
+      "score": 24.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 49.5,
+      "mask": 25,
+      "product": "Experimental recommendation",
+      "score": 28.5,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 47.89473684210526,
+      "mask": 26,
+      "product": "Experimental recommendation",
+      "score": 27.894736842105264,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.583333333333336,
+      "mask": 27,
+      "product": "Experimental recommendation",
+      "score": 30.416666666666668,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 31.05263157894737,
+      "mask": 28,
+      "product": "Experimental recommendation",
+      "score": 19.473684210526315,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.25,
+      "mask": 29,
+      "product": "Experimental recommendation",
+      "score": 23.75,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.56521739130435,
+      "mask": 30,
+      "product": "Experimental recommendation",
+      "score": 23.043478260869566,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.785714285714285,
+      "mask": 31,
+      "product": "Experimental recommendation",
+      "score": 26.071428571428573,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.166666666666664,
+      "mask": 32,
+      "product": "Experimental recommendation",
+      "score": 29.166666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.76470588235294,
+      "mask": 33,
+      "product": "Experimental recommendation",
+      "score": 32.35294117647059,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 60.625,
+      "mask": 34,
+      "product": "Experimental recommendation",
+      "score": 31.875,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 65.23809523809524,
+      "mask": 35,
+      "product": "Experimental recommendation",
+      "score": 33.80952380952381,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 40.625,
+      "mask": 36,
+      "product": "Experimental recommendation",
+      "score": 21.875,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 37,
+      "product": "Experimental recommendation",
+      "score": 26.19047619047619,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 48.5,
+      "mask": 38,
+      "product": "Experimental recommendation",
+      "score": 25.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.8,
+      "mask": 39,
+      "product": "Experimental recommendation",
+      "score": 28.4,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.333333333333336,
+      "mask": 40,
+      "product": "Experimental recommendation",
+      "score": 27.333333333333332,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 55.5,
+      "mask": 41,
+      "product": "Experimental recommendation",
+      "score": 30.5,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.21052631578947,
+      "mask": 42,
+      "product": "Experimental recommendation",
+      "score": 30.0,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 59.583333333333336,
+      "mask": 43,
+      "product": "Experimental recommendation",
+      "score": 32.083333333333336,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 37.36842105263158,
+      "mask": 44,
+      "product": "Experimental recommendation",
+      "score": 21.57894736842105,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 46.25,
+      "mask": 45,
+      "product": "Experimental recommendation",
+      "score": 25.416666666666668,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.78260869565217,
+      "mask": 46,
+      "product": "Experimental recommendation",
+      "score": 24.782608695652176,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 51.07142857142857,
+      "mask": 47,
+      "product": "Experimental recommendation",
+      "score": 27.5,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.285714285714285,
+      "mask": 48,
+      "product": "Experimental recommendation",
+      "score": 27.857142857142858,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 57.36842105263158,
+      "mask": 49,
+      "product": "Experimental recommendation",
+      "score": 31.05263157894737,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.111111111111114,
+      "mask": 50,
+      "product": "Experimental recommendation",
+      "score": 30.555555555555557,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.30434782608695,
+      "mask": 51,
+      "product": "Experimental recommendation",
+      "score": 32.608695652173914,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 38.333333333333336,
+      "mask": 52,
+      "product": "Experimental recommendation",
+      "score": 21.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.391304347826086,
+      "mask": 53,
+      "product": "Experimental recommendation",
+      "score": 25.652173913043477,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 45.90909090909091,
+      "mask": 54,
+      "product": "Experimental recommendation",
+      "score": 25.0,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.22222222222222,
+      "mask": 55,
+      "product": "Experimental recommendation",
+      "score": 27.77777777777778,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.11764705882353,
+      "mask": 56,
+      "product": "Experimental recommendation",
+      "score": 26.470588235294116,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.27272727272727,
+      "mask": 57,
+      "product": "Experimental recommendation",
+      "score": 29.545454545454547,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.95238095238095,
+      "mask": 58,
+      "product": "Experimental recommendation",
+      "score": 29.047619047619047,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.53846153846154,
+      "mask": 59,
+      "product": "Experimental recommendation",
+      "score": 31.153846153846153,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 35.714285714285715,
+      "mask": 60,
+      "product": "Experimental recommendation",
+      "score": 21.428571428571427,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.23076923076923,
+      "mask": 61,
+      "product": "Experimental recommendation",
+      "score": 25.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 42.8,
+      "mask": 62,
+      "product": "Experimental recommendation",
+      "score": 24.4,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 63,
+      "product": "Experimental recommendation",
+      "score": 27.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 0,
+      "product": "Pure-solvent prediction",
+      "score": 34.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.333333333333336,
+      "mask": 1,
+      "product": "Pure-solvent prediction",
+      "score": 42.666666666666664,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.857142857142854,
+      "mask": 2,
+      "product": "Pure-solvent prediction",
+      "score": 35.714285714285715,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 63.68421052631579,
+      "mask": 3,
+      "product": "Pure-solvent prediction",
+      "score": 42.10526315789474,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 35.0,
+      "mask": 4,
+      "product": "Pure-solvent prediction",
+      "score": 24.285714285714285,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.8421052631579,
+      "mask": 5,
+      "product": "Pure-solvent prediction",
+      "score": 33.68421052631579,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 45.0,
+      "mask": 6,
+      "product": "Pure-solvent prediction",
+      "score": 27.77777777777778,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.608695652173914,
+      "mask": 7,
+      "product": "Pure-solvent prediction",
+      "score": 34.78260869565217,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.30769230769231,
+      "mask": 8,
+      "product": "Pure-solvent prediction",
+      "score": 30.76923076923077,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.77777777777778,
+      "mask": 9,
+      "product": "Pure-solvent prediction",
+      "score": 38.888888888888886,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 51.1764705882353,
+      "mask": 10,
+      "product": "Pure-solvent prediction",
+      "score": 32.94117647058823,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.72727272727273,
+      "mask": 11,
+      "product": "Pure-solvent prediction",
+      "score": 39.09090909090909,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 32.35294117647059,
+      "mask": 12,
+      "product": "Pure-solvent prediction",
+      "score": 23.529411764705884,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 43.18181818181818,
+      "mask": 13,
+      "product": "Pure-solvent prediction",
+      "score": 31.818181818181817,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.42857142857143,
+      "mask": 14,
+      "product": "Pure-solvent prediction",
+      "score": 26.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 48.84615384615385,
+      "mask": 15,
+      "product": "Pure-solvent prediction",
+      "score": 33.07692307692308,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.166666666666664,
+      "mask": 16,
+      "product": "Pure-solvent prediction",
+      "score": 31.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.705882352941174,
+      "mask": 17,
+      "product": "Pure-solvent prediction",
+      "score": 40.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 53.125,
+      "mask": 18,
+      "product": "Pure-solvent prediction",
+      "score": 33.75,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.523809523809526,
+      "mask": 19,
+      "product": "Pure-solvent prediction",
+      "score": 40.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 33.125,
+      "mask": 20,
+      "product": "Pure-solvent prediction",
+      "score": 23.75,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.285714285714285,
+      "mask": 21,
+      "product": "Pure-solvent prediction",
+      "score": 32.38095238095238,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.5,
+      "mask": 22,
+      "product": "Pure-solvent prediction",
+      "score": 27.0,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 23,
+      "product": "Pure-solvent prediction",
+      "score": 33.6,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.333333333333336,
+      "mask": 24,
+      "product": "Pure-solvent prediction",
+      "score": 29.333333333333332,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 49.5,
+      "mask": 25,
+      "product": "Pure-solvent prediction",
+      "score": 37.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 47.89473684210526,
+      "mask": 26,
+      "product": "Pure-solvent prediction",
+      "score": 31.57894736842105,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.583333333333336,
+      "mask": 27,
+      "product": "Pure-solvent prediction",
+      "score": 37.5,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 31.05263157894737,
+      "mask": 28,
+      "product": "Pure-solvent prediction",
+      "score": 23.157894736842106,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.25,
+      "mask": 29,
+      "product": "Pure-solvent prediction",
+      "score": 30.833333333333332,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.56521739130435,
+      "mask": 30,
+      "product": "Pure-solvent prediction",
+      "score": 26.08695652173913,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.785714285714285,
+      "mask": 31,
+      "product": "Pure-solvent prediction",
+      "score": 32.142857142857146,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.166666666666664,
+      "mask": 32,
+      "product": "Pure-solvent prediction",
+      "score": 38.333333333333336,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.76470588235294,
+      "mask": 33,
+      "product": "Pure-solvent prediction",
+      "score": 44.705882352941174,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 60.625,
+      "mask": 34,
+      "product": "Pure-solvent prediction",
+      "score": 38.75,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 65.23809523809524,
+      "mask": 35,
+      "product": "Pure-solvent prediction",
+      "score": 43.80952380952381,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 40.625,
+      "mask": 36,
+      "product": "Pure-solvent prediction",
+      "score": 28.75,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 37,
+      "product": "Pure-solvent prediction",
+      "score": 36.19047619047619,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 48.5,
+      "mask": 38,
+      "product": "Pure-solvent prediction",
+      "score": 31.0,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.8,
+      "mask": 39,
+      "product": "Pure-solvent prediction",
+      "score": 36.8,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.333333333333336,
+      "mask": 40,
+      "product": "Pure-solvent prediction",
+      "score": 34.666666666666664,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 55.5,
+      "mask": 41,
+      "product": "Pure-solvent prediction",
+      "score": 41.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.21052631578947,
+      "mask": 42,
+      "product": "Pure-solvent prediction",
+      "score": 35.78947368421053,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 59.583333333333336,
+      "mask": 43,
+      "product": "Pure-solvent prediction",
+      "score": 40.833333333333336,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 37.36842105263158,
+      "mask": 44,
+      "product": "Pure-solvent prediction",
+      "score": 27.36842105263158,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 46.25,
+      "mask": 45,
+      "product": "Pure-solvent prediction",
+      "score": 34.166666666666664,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.78260869565217,
+      "mask": 46,
+      "product": "Pure-solvent prediction",
+      "score": 29.565217391304348,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 51.07142857142857,
+      "mask": 47,
+      "product": "Pure-solvent prediction",
+      "score": 35.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.285714285714285,
+      "mask": 48,
+      "product": "Pure-solvent prediction",
+      "score": 35.714285714285715,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 57.36842105263158,
+      "mask": 49,
+      "product": "Pure-solvent prediction",
+      "score": 42.10526315789474,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.111111111111114,
+      "mask": 50,
+      "product": "Pure-solvent prediction",
+      "score": 36.666666666666664,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.30434782608695,
+      "mask": 51,
+      "product": "Pure-solvent prediction",
+      "score": 41.73913043478261,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 38.333333333333336,
+      "mask": 52,
+      "product": "Pure-solvent prediction",
+      "score": 27.77777777777778,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.391304347826086,
+      "mask": 53,
+      "product": "Pure-solvent prediction",
+      "score": 34.78260869565217,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 45.90909090909091,
+      "mask": 54,
+      "product": "Pure-solvent prediction",
+      "score": 30.0,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.22222222222222,
+      "mask": 55,
+      "product": "Pure-solvent prediction",
+      "score": 35.55555555555556,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.11764705882353,
+      "mask": 56,
+      "product": "Pure-solvent prediction",
+      "score": 32.94117647058823,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.27272727272727,
+      "mask": 57,
+      "product": "Pure-solvent prediction",
+      "score": 39.09090909090909,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.95238095238095,
+      "mask": 58,
+      "product": "Pure-solvent prediction",
+      "score": 34.285714285714285,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.53846153846154,
+      "mask": 59,
+      "product": "Pure-solvent prediction",
+      "score": 39.23076923076923,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 35.714285714285715,
+      "mask": 60,
+      "product": "Pure-solvent prediction",
+      "score": 26.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.23076923076923,
+      "mask": 61,
+      "product": "Pure-solvent prediction",
+      "score": 33.07692307692308,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 42.8,
+      "mask": 62,
+      "product": "Pure-solvent prediction",
+      "score": 28.8,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 63,
+      "product": "Pure-solvent prediction",
+      "score": 34.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 0,
+      "product": "Solvent replacement",
+      "score": 16.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.333333333333336,
+      "mask": 1,
+      "product": "Solvent replacement",
+      "score": 17.333333333333332,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.857142857142854,
+      "mask": 2,
+      "product": "Solvent replacement",
+      "score": 17.142857142857142,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 63.68421052631579,
+      "mask": 3,
+      "product": "Solvent replacement",
+      "score": 17.894736842105264,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 35.0,
+      "mask": 4,
+      "product": "Solvent replacement",
+      "score": 11.428571428571429,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.8421052631579,
+      "mask": 5,
+      "product": "Solvent replacement",
+      "score": 13.68421052631579,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 45.0,
+      "mask": 6,
+      "product": "Solvent replacement",
+      "score": 13.333333333333334,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.608695652173914,
+      "mask": 7,
+      "product": "Solvent replacement",
+      "score": 14.782608695652174,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.30769230769231,
+      "mask": 8,
+      "product": "Solvent replacement",
+      "score": 16.923076923076923,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.77777777777778,
+      "mask": 9,
+      "product": "Solvent replacement",
+      "score": 17.77777777777778,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 51.1764705882353,
+      "mask": 10,
+      "product": "Solvent replacement",
+      "score": 17.647058823529413,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.72727272727273,
+      "mask": 11,
+      "product": "Solvent replacement",
+      "score": 18.181818181818183,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 32.35294117647059,
+      "mask": 12,
+      "product": "Solvent replacement",
+      "score": 12.941176470588236,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 43.18181818181818,
+      "mask": 13,
+      "product": "Solvent replacement",
+      "score": 14.545454545454545,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.42857142857143,
+      "mask": 14,
+      "product": "Solvent replacement",
+      "score": 14.285714285714286,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 48.84615384615385,
+      "mask": 15,
+      "product": "Solvent replacement",
+      "score": 15.384615384615385,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.166666666666664,
+      "mask": 16,
+      "product": "Solvent replacement",
+      "score": 16.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.705882352941174,
+      "mask": 17,
+      "product": "Solvent replacement",
+      "score": 17.647058823529413,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 53.125,
+      "mask": 18,
+      "product": "Solvent replacement",
+      "score": 17.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.523809523809526,
+      "mask": 19,
+      "product": "Solvent replacement",
+      "score": 18.095238095238095,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 33.125,
+      "mask": 20,
+      "product": "Solvent replacement",
+      "score": 12.5,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.285714285714285,
+      "mask": 21,
+      "product": "Solvent replacement",
+      "score": 14.285714285714286,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.5,
+      "mask": 22,
+      "product": "Solvent replacement",
+      "score": 14.0,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 23,
+      "product": "Solvent replacement",
+      "score": 15.2,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.333333333333336,
+      "mask": 24,
+      "product": "Solvent replacement",
+      "score": 17.333333333333332,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 49.5,
+      "mask": 25,
+      "product": "Solvent replacement",
+      "score": 18.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 47.89473684210526,
+      "mask": 26,
+      "product": "Solvent replacement",
+      "score": 17.894736842105264,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.583333333333336,
+      "mask": 27,
+      "product": "Solvent replacement",
+      "score": 18.333333333333332,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 31.05263157894737,
+      "mask": 28,
+      "product": "Solvent replacement",
+      "score": 13.68421052631579,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.25,
+      "mask": 29,
+      "product": "Solvent replacement",
+      "score": 15.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.56521739130435,
+      "mask": 30,
+      "product": "Solvent replacement",
+      "score": 14.782608695652174,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.785714285714285,
+      "mask": 31,
+      "product": "Solvent replacement",
+      "score": 15.714285714285714,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.166666666666664,
+      "mask": 32,
+      "product": "Solvent replacement",
+      "score": 16.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.76470588235294,
+      "mask": 33,
+      "product": "Solvent replacement",
+      "score": 17.647058823529413,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 60.625,
+      "mask": 34,
+      "product": "Solvent replacement",
+      "score": 17.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 65.23809523809524,
+      "mask": 35,
+      "product": "Solvent replacement",
+      "score": 18.095238095238095,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 40.625,
+      "mask": 36,
+      "product": "Solvent replacement",
+      "score": 12.5,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 37,
+      "product": "Solvent replacement",
+      "score": 14.285714285714286,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 48.5,
+      "mask": 38,
+      "product": "Solvent replacement",
+      "score": 14.0,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.8,
+      "mask": 39,
+      "product": "Solvent replacement",
+      "score": 15.2,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.333333333333336,
+      "mask": 40,
+      "product": "Solvent replacement",
+      "score": 17.333333333333332,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 55.5,
+      "mask": 41,
+      "product": "Solvent replacement",
+      "score": 18.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.21052631578947,
+      "mask": 42,
+      "product": "Solvent replacement",
+      "score": 17.894736842105264,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 59.583333333333336,
+      "mask": 43,
+      "product": "Solvent replacement",
+      "score": 18.333333333333332,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 37.36842105263158,
+      "mask": 44,
+      "product": "Solvent replacement",
+      "score": 13.68421052631579,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 46.25,
+      "mask": 45,
+      "product": "Solvent replacement",
+      "score": 15.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.78260869565217,
+      "mask": 46,
+      "product": "Solvent replacement",
+      "score": 14.782608695652174,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 51.07142857142857,
+      "mask": 47,
+      "product": "Solvent replacement",
+      "score": 15.714285714285714,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.285714285714285,
+      "mask": 48,
+      "product": "Solvent replacement",
+      "score": 17.142857142857142,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 57.36842105263158,
+      "mask": 49,
+      "product": "Solvent replacement",
+      "score": 17.894736842105264,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.111111111111114,
+      "mask": 50,
+      "product": "Solvent replacement",
+      "score": 17.77777777777778,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.30434782608695,
+      "mask": 51,
+      "product": "Solvent replacement",
+      "score": 18.26086956521739,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 38.333333333333336,
+      "mask": 52,
+      "product": "Solvent replacement",
+      "score": 13.333333333333334,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.391304347826086,
+      "mask": 53,
+      "product": "Solvent replacement",
+      "score": 14.782608695652174,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 45.90909090909091,
+      "mask": 54,
+      "product": "Solvent replacement",
+      "score": 14.545454545454545,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.22222222222222,
+      "mask": 55,
+      "product": "Solvent replacement",
+      "score": 15.555555555555555,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.11764705882353,
+      "mask": 56,
+      "product": "Solvent replacement",
+      "score": 17.647058823529413,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.27272727272727,
+      "mask": 57,
+      "product": "Solvent replacement",
+      "score": 18.181818181818183,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.95238095238095,
+      "mask": 58,
+      "product": "Solvent replacement",
+      "score": 18.095238095238095,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.53846153846154,
+      "mask": 59,
+      "product": "Solvent replacement",
+      "score": 18.46153846153846,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 35.714285714285715,
+      "mask": 60,
+      "product": "Solvent replacement",
+      "score": 14.285714285714286,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.23076923076923,
+      "mask": 61,
+      "product": "Solvent replacement",
+      "score": 15.384615384615385,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 42.8,
+      "mask": 62,
+      "product": "Solvent replacement",
+      "score": 15.2,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 63,
+      "product": "Solvent replacement",
+      "score": 16.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 41.0,
+      "mask": 0,
+      "product": "Temperature-dependent curves",
+      "score": 49.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 47.333333333333336,
+      "mask": 1,
+      "product": "Temperature-dependent curves",
+      "score": 59.333333333333336,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.42857142857143,
+      "mask": 2,
+      "product": "Temperature-dependent curves",
+      "score": 57.857142857142854,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 3,
+      "product": "Temperature-dependent curves",
+      "score": 63.68421052631579,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 29.285714285714285,
+      "mask": 4,
+      "product": "Temperature-dependent curves",
+      "score": 35.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 37.36842105263158,
+      "mask": 5,
+      "product": "Temperature-dependent curves",
+      "score": 46.8421052631579,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 36.111111111111114,
+      "mask": 6,
+      "product": "Temperature-dependent curves",
+      "score": 45.0,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.30434782608695,
+      "mask": 7,
+      "product": "Temperature-dependent curves",
+      "score": 52.608695652173914,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 40.76923076923077,
+      "mask": 8,
+      "product": "Temperature-dependent curves",
+      "score": 42.30769230769231,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.111111111111114,
+      "mask": 9,
+      "product": "Temperature-dependent curves",
+      "score": 52.77777777777778,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 45.294117647058826,
+      "mask": 10,
+      "product": "Temperature-dependent curves",
+      "score": 51.1764705882353,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 48.63636363636363,
+      "mask": 11,
+      "product": "Temperature-dependent curves",
+      "score": 57.72727272727273,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 31.176470588235293,
+      "mask": 12,
+      "product": "Temperature-dependent curves",
+      "score": 32.35294117647059,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 37.72727272727273,
+      "mask": 13,
+      "product": "Temperature-dependent curves",
+      "score": 43.18181818181818,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 36.666666666666664,
+      "mask": 14,
+      "product": "Temperature-dependent curves",
+      "score": 41.42857142857143,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.15384615384615,
+      "mask": 15,
+      "product": "Temperature-dependent curves",
+      "score": 48.84615384615385,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 37.5,
+      "mask": 16,
+      "product": "Temperature-dependent curves",
+      "score": 44.166666666666664,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.11764705882353,
+      "mask": 17,
+      "product": "Temperature-dependent curves",
+      "score": 54.705882352941174,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 43.125,
+      "mask": 18,
+      "product": "Temperature-dependent curves",
+      "score": 53.125,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 47.142857142857146,
+      "mask": 19,
+      "product": "Temperature-dependent curves",
+      "score": 59.523809523809526,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 28.125,
+      "mask": 20,
+      "product": "Temperature-dependent curves",
+      "score": 33.125,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 35.714285714285715,
+      "mask": 21,
+      "product": "Temperature-dependent curves",
+      "score": 44.285714285714285,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 34.5,
+      "mask": 22,
+      "product": "Temperature-dependent curves",
+      "score": 42.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.6,
+      "mask": 23,
+      "product": "Temperature-dependent curves",
+      "score": 50.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 38.0,
+      "mask": 24,
+      "product": "Temperature-dependent curves",
+      "score": 39.333333333333336,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 43.5,
+      "mask": 25,
+      "product": "Temperature-dependent curves",
+      "score": 49.5,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.63157894736842,
+      "mask": 26,
+      "product": "Temperature-dependent curves",
+      "score": 47.89473684210526,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.25,
+      "mask": 27,
+      "product": "Temperature-dependent curves",
+      "score": 54.583333333333336,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 30.0,
+      "mask": 28,
+      "product": "Temperature-dependent curves",
+      "score": 31.05263157894737,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 36.25,
+      "mask": 29,
+      "product": "Temperature-dependent curves",
+      "score": 41.25,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 35.21739130434783,
+      "mask": 30,
+      "product": "Temperature-dependent curves",
+      "score": 39.56521739130435,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.642857142857146,
+      "mask": 31,
+      "product": "Temperature-dependent curves",
+      "score": 46.785714285714285,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.166666666666664,
+      "mask": 32,
+      "product": "Temperature-dependent curves",
+      "score": 54.166666666666664,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 48.8235294117647,
+      "mask": 33,
+      "product": "Temperature-dependent curves",
+      "score": 61.76470588235294,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 48.125,
+      "mask": 34,
+      "product": "Temperature-dependent curves",
+      "score": 60.625,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.95238095238095,
+      "mask": 35,
+      "product": "Temperature-dependent curves",
+      "score": 65.23809523809524,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 33.125,
+      "mask": 36,
+      "product": "Temperature-dependent curves",
+      "score": 40.625,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 39.523809523809526,
+      "mask": 37,
+      "product": "Temperature-dependent curves",
+      "score": 50.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 38.5,
+      "mask": 38,
+      "product": "Temperature-dependent curves",
+      "score": 48.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 42.8,
+      "mask": 39,
+      "product": "Temperature-dependent curves",
+      "score": 54.8,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 43.333333333333336,
+      "mask": 40,
+      "product": "Temperature-dependent curves",
+      "score": 47.333333333333336,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.5,
+      "mask": 41,
+      "product": "Temperature-dependent curves",
+      "score": 55.5,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 46.8421052631579,
+      "mask": 42,
+      "product": "Temperature-dependent curves",
+      "score": 54.21052631578947,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.583333333333336,
+      "mask": 43,
+      "product": "Temperature-dependent curves",
+      "score": 59.583333333333336,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 34.21052631578947,
+      "mask": 44,
+      "product": "Temperature-dependent curves",
+      "score": 37.36842105263158,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 39.583333333333336,
+      "mask": 45,
+      "product": "Temperature-dependent curves",
+      "score": 46.25,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 38.69565217391305,
+      "mask": 46,
+      "product": "Temperature-dependent curves",
+      "score": 44.78260869565217,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 42.5,
+      "mask": 47,
+      "product": "Temperature-dependent curves",
+      "score": 51.07142857142857,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 40.714285714285715,
+      "mask": 48,
+      "product": "Temperature-dependent curves",
+      "score": 49.285714285714285,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 45.78947368421053,
+      "mask": 49,
+      "product": "Temperature-dependent curves",
+      "score": 57.36842105263158,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 45.0,
+      "mask": 50,
+      "product": "Temperature-dependent curves",
+      "score": 56.111111111111114,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 48.26086956521739,
+      "mask": 51,
+      "product": "Temperature-dependent curves",
+      "score": 61.30434782608695,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 31.666666666666668,
+      "mask": 52,
+      "product": "Temperature-dependent curves",
+      "score": 38.333333333333336,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 37.82608695652174,
+      "mask": 53,
+      "product": "Temperature-dependent curves",
+      "score": 47.391304347826086,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 36.81818181818182,
+      "mask": 54,
+      "product": "Temperature-dependent curves",
+      "score": 45.90909090909091,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 41.111111111111114,
+      "mask": 55,
+      "product": "Temperature-dependent curves",
+      "score": 52.22222222222222,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 40.588235294117645,
+      "mask": 56,
+      "product": "Temperature-dependent curves",
+      "score": 44.11764705882353,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 45.0,
+      "mask": 57,
+      "product": "Temperature-dependent curves",
+      "score": 52.27272727272727,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.285714285714285,
+      "mask": 58,
+      "product": "Temperature-dependent curves",
+      "score": 50.95238095238095,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.30769230769231,
+      "mask": 59,
+      "product": "Temperature-dependent curves",
+      "score": 56.53846153846154,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 32.857142857142854,
+      "mask": 60,
+      "product": "Temperature-dependent curves",
+      "score": 35.714285714285715,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 38.07692307692308,
+      "mask": 61,
+      "product": "Temperature-dependent curves",
+      "score": 44.23076923076923,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 37.2,
+      "mask": 62,
+      "product": "Temperature-dependent curves",
+      "score": 42.8,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 41.0,
+      "mask": 63,
+      "product": "Temperature-dependent curves",
+      "score": 49.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 0,
+      "product": "Thermodynamic property API",
+      "score": 21.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.333333333333336,
+      "mask": 1,
+      "product": "Thermodynamic property API",
+      "score": 27.333333333333332,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.857142857142854,
+      "mask": 2,
+      "product": "Thermodynamic property API",
+      "score": 20.714285714285715,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 63.68421052631579,
+      "mask": 3,
+      "product": "Thermodynamic property API",
+      "score": 25.789473684210527,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 35.0,
+      "mask": 4,
+      "product": "Thermodynamic property API",
+      "score": 15.0,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.8421052631579,
+      "mask": 5,
+      "product": "Thermodynamic property API",
+      "score": 21.57894736842105,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 45.0,
+      "mask": 6,
+      "product": "Thermodynamic property API",
+      "score": 16.11111111111111,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.608695652173914,
+      "mask": 7,
+      "product": "Thermodynamic property API",
+      "score": 21.304347826086957,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.30769230769231,
+      "mask": 8,
+      "product": "Thermodynamic property API",
+      "score": 20.76923076923077,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 52.77777777777778,
+      "mask": 9,
+      "product": "Thermodynamic property API",
+      "score": 26.11111111111111,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 51.1764705882353,
+      "mask": 10,
+      "product": "Thermodynamic property API",
+      "score": 20.58823529411765,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 57.72727272727273,
+      "mask": 11,
+      "product": "Thermodynamic property API",
+      "score": 25.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 32.35294117647059,
+      "mask": 12,
+      "product": "Thermodynamic property API",
+      "score": 15.882352941176471,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 43.18181818181818,
+      "mask": 13,
+      "product": "Thermodynamic property API",
+      "score": 21.363636363636363,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.42857142857143,
+      "mask": 14,
+      "product": "Thermodynamic property API",
+      "score": 16.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 48.84615384615385,
+      "mask": 15,
+      "product": "Thermodynamic property API",
+      "score": 21.153846153846153,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.166666666666664,
+      "mask": 16,
+      "product": "Thermodynamic property API",
+      "score": 20.833333333333332,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.705882352941174,
+      "mask": 17,
+      "product": "Thermodynamic property API",
+      "score": 26.470588235294116,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 53.125,
+      "mask": 18,
+      "product": "Thermodynamic property API",
+      "score": 20.625,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 59.523809523809526,
+      "mask": 19,
+      "product": "Thermodynamic property API",
+      "score": 25.238095238095237,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 33.125,
+      "mask": 20,
+      "product": "Thermodynamic property API",
+      "score": 15.625,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 44.285714285714285,
+      "mask": 21,
+      "product": "Thermodynamic property API",
+      "score": 21.428571428571427,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 42.5,
+      "mask": 22,
+      "product": "Thermodynamic property API",
+      "score": 16.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 23,
+      "product": "Thermodynamic property API",
+      "score": 21.2,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.333333333333336,
+      "mask": 24,
+      "product": "Thermodynamic property API",
+      "score": 20.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 49.5,
+      "mask": 25,
+      "product": "Thermodynamic property API",
+      "score": 25.5,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 47.89473684210526,
+      "mask": 26,
+      "product": "Thermodynamic property API",
+      "score": 20.526315789473685,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.583333333333336,
+      "mask": 27,
+      "product": "Thermodynamic property API",
+      "score": 24.583333333333332,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 31.05263157894737,
+      "mask": 28,
+      "product": "Thermodynamic property API",
+      "score": 16.31578947368421,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 41.25,
+      "mask": 29,
+      "product": "Thermodynamic property API",
+      "score": 21.25,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 39.56521739130435,
+      "mask": 30,
+      "product": "Thermodynamic property API",
+      "score": 16.956521739130434,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 46.785714285714285,
+      "mask": 31,
+      "product": "Thermodynamic property API",
+      "score": 21.071428571428573,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "best_other": 54.166666666666664,
+      "mask": 32,
+      "product": "Thermodynamic property API",
+      "score": 20.833333333333332,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.76470588235294,
+      "mask": 33,
+      "product": "Thermodynamic property API",
+      "score": 26.470588235294116,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 60.625,
+      "mask": 34,
+      "product": "Thermodynamic property API",
+      "score": 20.625,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 65.23809523809524,
+      "mask": 35,
+      "product": "Thermodynamic property API",
+      "score": 25.238095238095237,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 40.625,
+      "mask": 36,
+      "product": "Thermodynamic property API",
+      "score": 15.625,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.0,
+      "mask": 37,
+      "product": "Thermodynamic property API",
+      "score": 21.428571428571427,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 48.5,
+      "mask": 38,
+      "product": "Thermodynamic property API",
+      "score": 16.5,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.8,
+      "mask": 39,
+      "product": "Thermodynamic property API",
+      "score": 21.2,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.333333333333336,
+      "mask": 40,
+      "product": "Thermodynamic property API",
+      "score": 20.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 55.5,
+      "mask": 41,
+      "product": "Thermodynamic property API",
+      "score": 25.5,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 54.21052631578947,
+      "mask": 42,
+      "product": "Thermodynamic property API",
+      "score": 20.526315789473685,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 59.583333333333336,
+      "mask": 43,
+      "product": "Thermodynamic property API",
+      "score": 24.583333333333332,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 37.36842105263158,
+      "mask": 44,
+      "product": "Thermodynamic property API",
+      "score": 16.31578947368421,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 46.25,
+      "mask": 45,
+      "product": "Thermodynamic property API",
+      "score": 21.25,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.78260869565217,
+      "mask": 46,
+      "product": "Thermodynamic property API",
+      "score": 16.956521739130434,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 51.07142857142857,
+      "mask": 47,
+      "product": "Thermodynamic property API",
+      "score": 21.071428571428573,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        5.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.285714285714285,
+      "mask": 48,
+      "product": "Thermodynamic property API",
+      "score": 20.714285714285715,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 57.36842105263158,
+      "mask": 49,
+      "product": "Thermodynamic property API",
+      "score": 25.789473684210527,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.111111111111114,
+      "mask": 50,
+      "product": "Thermodynamic property API",
+      "score": 20.555555555555557,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 61.30434782608695,
+      "mask": 51,
+      "product": "Thermodynamic property API",
+      "score": 24.782608695652176,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 38.333333333333336,
+      "mask": 52,
+      "product": "Thermodynamic property API",
+      "score": 16.11111111111111,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 47.391304347826086,
+      "mask": 53,
+      "product": "Thermodynamic property API",
+      "score": 21.304347826086957,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 45.90909090909091,
+      "mask": 54,
+      "product": "Thermodynamic property API",
+      "score": 16.818181818181817,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.22222222222222,
+      "mask": 55,
+      "product": "Thermodynamic property API",
+      "score": 21.11111111111111,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        7.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.11764705882353,
+      "mask": 56,
+      "product": "Thermodynamic property API",
+      "score": 20.58823529411765,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 52.27272727272727,
+      "mask": 57,
+      "product": "Thermodynamic property API",
+      "score": 25.0,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 50.95238095238095,
+      "mask": 58,
+      "product": "Thermodynamic property API",
+      "score": 20.476190476190474,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 56.53846153846154,
+      "mask": 59,
+      "product": "Thermodynamic property API",
+      "score": 24.23076923076923,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        10.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 35.714285714285715,
+      "mask": 60,
+      "product": "Thermodynamic property API",
+      "score": 16.666666666666668,
+      "weights_before_normalization": [
+        12.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 44.23076923076923,
+      "mask": 61,
+      "product": "Thermodynamic property API",
+      "score": 21.153846153846153,
+      "weights_before_normalization": [
+        37.5,
+        10.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 42.8,
+      "mask": 62,
+      "product": "Thermodynamic property API",
+      "score": 17.2,
+      "weights_before_normalization": [
+        12.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "best_other": 49.0,
+      "mask": 63,
+      "product": "Thermodynamic property API",
+      "score": 21.0,
+      "weights_before_normalization": [
+        37.5,
+        30.0,
+        30.0,
+        22.5,
+        15.0,
+        15.0
+      ]
+    }
+  ]
+}
