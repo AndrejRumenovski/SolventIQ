@@ -1,0 +1,39 @@
+{
+  "footnote_flags": 13,
+  "legacy_name_temperature_value_candidates": 12,
+  "mixtures": {
+    "PMC12156870_table2_mole": {
+      "endpoint": 0.23406442012724527,
+      "one_excess": 0.028008909845063792,
+      "one_segment": 0.07687069454574287,
+      "queries": 27,
+      "sweeps": 9
+    },
+    "PMC12156870_table3_mole": {
+      "endpoint": 0.38697467999690505,
+      "one_excess": 0.057190826051352124,
+      "one_segment": 0.12852143421107007,
+      "queries": 27,
+      "sweeps": 9
+    },
+    "PMC12430001_table1_mass": {
+      "endpoint": 0.00360944824418833,
+      "one_excess": 0.0038693074211939267,
+      "one_segment": 0.003810695105952581,
+      "queries": 162,
+      "sweeps": 9
+    },
+    "PMC13801867_table1_mass": {
+      "endpoint": 0.20323033440915478,
+      "one_excess": 0.03596963929910727,
+      "one_segment": 0.06048922786168999,
+      "queries": 64,
+      "sweeps": 8
+    }
+  },
+  "pure_cold_direct": 0.06876892682250905,
+  "pure_cold_inverse": 0.09473392170845285,
+  "repeated_endpoint_conditions": 36,
+  "table_cells": 439,
+  "unique_conditions": 403
+}

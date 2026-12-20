@@ -1,0 +1,26 @@
+graph
+load 0.697
+atoms fit 4.0554, reload and predict 0.0118
+message fit 4.5489, reload and predict 0.0142
+product fit 5.7262, reload and predict 0.0155
+volume fit 6.1144, reload and predict 0.0166
+graph,21.32,78.99,11.24,423%,230432
+model
+load 0.696
+ridge: fit 0.052, predict 0.006
+tanh: fit 0.555, predict 0.143
+rf: fit 1.167, predict 0.039
+boost: fit 10.266, predict 0.219
+model,41.38,42.11,1.01,104%,933124
+few
+load 0.683
+few,2.93,2.66,0.21,98%,227380
+mix
+load 0.699
+mix,4.19,4.00,0.17,99%,227268
+temperature
+load 0.702
+temperature,1.55,0.70,0.12,53%,227484
+decision
+load 0.704
+decision,1.00,0.86,0.11,97%,227460

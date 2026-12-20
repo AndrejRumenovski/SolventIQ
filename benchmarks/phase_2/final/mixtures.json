@@ -1,0 +1,970 @@
+{
+  "mass_detector": {
+    "composition_mae": 0.057702091402014155,
+    "false_positive_rate": 0.024075752996877205,
+    "fp": 239,
+    "grid_regret_logx": 0.03888740973482971,
+    "invalid_before_bound": 0,
+    "maxima_correct": 831,
+    "papers": 75,
+    "positive": 617,
+    "precision": 0.3452054794520548,
+    "recall": 0.20421393841166938,
+    "recovery_mae": 0.12898775666589038,
+    "regression": {
+      "component90": {
+        "groups": 0.8536585365853658,
+        "mean_width": 2.1501262245653447,
+        "radius": 1.0750631122824896,
+        "rows": 0.9821699544764795
+      },
+      "groups": 41,
+      "invalid": 0,
+      "macro": 0.24656852526267894,
+      "mae": 0.24978816424577074,
+      "medae": 0.1778564981515216,
+      "n": 10544,
+      "rmse": 0.35266865510632794,
+      "row90": {
+        "groups": 0.5609756097560976,
+        "mean_width": 1.013888261238945,
+        "radius": 0.506944130619347,
+        "rows": 0.8810698027314112
+      },
+      "scaled90": {
+        "groups": 0.8536585365853658,
+        "mean_width": 2.5744501041608316,
+        "radius": 1.4595047110754582,
+        "rows": 0.987670713201821
+      },
+      "worst_group": 0.6520344833486674
+    },
+    "solutes": 53,
+    "sweeps": 1291,
+    "tp": 126
+  },
+  "mass_forest": {
+    "composition_mae": 0.057702091402014155,
+    "false_positive_rate": 0.042308854638863705,
+    "fp": 420,
+    "grid_regret_logx": 0.03888740973482971,
+    "invalid_before_bound": 0,
+    "maxima_correct": 831,
+    "papers": 75,
+    "positive": 617,
+    "precision": 0.3258426966292135,
+    "recall": 0.32901134521880065,
+    "recovery_mae": 0.12898775666589038,
+    "regression": {
+      "component90": {
+        "groups": 0.8536585365853658,
+        "mean_width": 2.1501262245653447,
+        "radius": 1.0750631122824896,
+        "rows": 0.9821699544764795
+      },
+      "groups": 41,
+      "invalid": 0,
+      "macro": 0.24656852526267894,
+      "mae": 0.24978816424577074,
+      "medae": 0.1778564981515216,
+      "n": 10544,
+      "rmse": 0.35266865510632794,
+      "row90": {
+        "groups": 0.5609756097560976,
+        "mean_width": 1.013888261238945,
+        "radius": 0.506944130619347,
+        "rows": 0.8810698027314112
+      },
+      "scaled90": {
+        "groups": 0.8536585365853658,
+        "mean_width": 2.5744501041608316,
+        "radius": 1.4595047110754582,
+        "rows": 0.987670713201821
+      },
+      "worst_group": 0.6520344833486674
+    },
+    "solutes": 53,
+    "sweeps": 1291,
+    "tp": 203
+  },
+  "mass_linear_log": {
+    "composition_mae": 0.0386064291247095,
+    "false_positive_rate": 0.0,
+    "fp": 0,
+    "grid_regret_logx": 0.031030296699203548,
+    "invalid_before_bound": 0,
+    "maxima_correct": 1085,
+    "papers": 75,
+    "positive": 617,
+    "precision": null,
+    "recall": 0.0,
+    "recovery_mae": 0.2286892443617261,
+    "regression": {
+      "component90": {
+        "groups": 0.926829268292683,
+        "mean_width": 2.928585574743921,
+        "radius": 1.4642927873719866,
+        "rows": 0.9856790591805766
+      },
+      "groups": 41,
+      "invalid": 0,
+      "macro": 0.32823535373889384,
+      "mae": 0.3651034178114559,
+      "medae": 0.2603920263777165,
+      "n": 10544,
+      "rmse": 0.5067391479593635,
+      "row90": {
+        "groups": 0.7073170731707317,
+        "mean_width": 1.8486820592991897,
+        "radius": 0.9243410296497592,
+        "rows": 0.9188163884673748
+      },
+      "scaled90": {
+        "groups": 0.9024390243902439,
+        "mean_width": 4.101479533394075,
+        "radius": 2.325206727329292,
+        "rows": 0.9931714719271624
+      },
+      "worst_group": 1.0390883622761182
+    },
+    "solutes": 53,
+    "sweeps": 1291,
+    "tp": 0
+  },
+  "mass_linear_x": {
+    "composition_mae": 0.0386064291247095,
+    "false_positive_rate": 0.0,
+    "fp": 0,
+    "grid_regret_logx": 0.031030296699203548,
+    "invalid_before_bound": 0,
+    "maxima_correct": 1085,
+    "papers": 75,
+    "positive": 617,
+    "precision": null,
+    "recall": 0.0,
+    "recovery_mae": 0.20732213212736292,
+    "regression": {
+      "component90": {
+        "groups": 0.9512195121951219,
+        "mean_width": 6.688876567196507,
+        "radius": 3.3444382835978885,
+        "rows": 0.9997154779969651
+      },
+      "groups": 41,
+      "invalid": 0,
+      "macro": 0.46441890563066607,
+      "mae": 0.39491142640335203,
+      "medae": 0.24444242185935838,
+      "n": 10544,
+      "rmse": 0.6170397771397719,
+      "row90": {
+        "groups": 0.5609756097560976,
+        "mean_width": 2.19557501120283,
+        "radius": 1.0977875056013229,
+        "rows": 0.9244119878603946
+      },
+      "scaled90": {
+        "groups": 0.9512195121951219,
+        "mean_width": 11.567299700291212,
+        "radius": 6.557722124701742,
+        "rows": 0.9997154779969651
+      },
+      "worst_group": 2.0204309627396952
+    },
+    "solutes": 53,
+    "sweeps": 1291,
+    "tp": 0
+  },
+  "mass_one_blind": {
+    "composition_mae": 0.056993312597200835,
+    "false_positive_rate": 0.04615030498331223,
+    "fp": 401,
+    "grid_regret_logx": 0.0385179804670537,
+    "invalid_before_bound": 0,
+    "maxima_correct": 831,
+    "papers": 74,
+    "positive": 564,
+    "precision": 0.29401408450704225,
+    "recall": 0.29609929078014185,
+    "recovery_mae": 0.12540435024556715,
+    "regression": {
+      "component90": {
+        "groups": 0.85,
+        "mean_width": 2.1501262245653074,
+        "radius": 1.0750631122824896,
+        "rows": 0.98011455744083
+      },
+      "groups": 40,
+      "invalid": 0,
+      "macro": 0.2382720084114444,
+      "mae": 0.24578636940261236,
+      "medae": 0.17079270526039325,
+      "n": 9253,
+      "rmse": 0.35134773458972834,
+      "row90": {
+        "groups": 0.525,
+        "mean_width": 0.9870372423193228,
+        "radius": 0.4935186211597271,
+        "rows": 0.8804711985302064
+      },
+      "scaled90": {
+        "groups": 0.85,
+        "mean_width": 2.4727783961437226,
+        "radius": 1.4595047110754582,
+        "rows": 0.9859505025397168
+      },
+      "worst_group": 0.6310047496397402
+    },
+    "solutes": 52,
+    "sweeps": 1286,
+    "tp": 167
+  },
+  "mass_one_constant_excess": {
+    "composition_mae": 0.03252776049766723,
+    "false_positive_rate": 0.026240073656347104,
+    "fp": 228,
+    "grid_regret_logx": 0.01635180020906308,
+    "invalid_before_bound": 0,
+    "maxima_correct": 1005,
+    "papers": 74,
+    "positive": 564,
+    "precision": 0.569811320754717,
+    "recall": 0.5354609929078015,
+    "recovery_mae": 0.06860100802728898,
+    "regression": {
+      "component90": {
+        "groups": 0.925,
+        "mean_width": 1.9038717781639702,
+        "radius": 0.9519358890820193,
+        "rows": 0.9928671782124716
+      },
+      "groups": 40,
+      "invalid": 0,
+      "macro": 0.11123402459626386,
+      "mae": 0.1149418061421221,
+      "medae": 0.06696517700159754,
+      "n": 9253,
+      "rmse": 0.1952383894038771,
+      "row90": {
+        "groups": 0.44999999999999996,
+        "mean_width": 0.5312790469261199,
+        "radius": 0.26563952346308506,
+        "rows": 0.9097589970820275
+      },
+      "scaled90": {
+        "groups": 0.9,
+        "mean_width": 2.584895677373331,
+        "radius": 1.5256795451822434,
+        "rows": 0.9937317626715659
+      },
+      "worst_group": 0.4333162465520235
+    },
+    "solutes": 52,
+    "sweeps": 1286,
+    "tp": 302
+  },
+  "mass_one_gp": {
+    "composition_mae": 0.03304541213063763,
+    "false_positive_rate": 0.020370583496374727,
+    "fp": 177,
+    "grid_regret_logx": 0.016362223707471937,
+    "invalid_before_bound": 0,
+    "maxima_correct": 995,
+    "papers": 74,
+    "positive": 564,
+    "precision": 0.5693430656934306,
+    "recall": 0.4148936170212766,
+    "recovery_mae": 0.06432206745996062,
+    "regression": {
+      "component90": {
+        "groups": 0.925,
+        "mean_width": 1.6679677959964465,
+        "radius": 0.8339838979982233,
+        "rows": 0.9901653517778017
+      },
+      "groups": 40,
+      "invalid": 0,
+      "macro": 0.10666449296309058,
+      "mae": 0.11214594923841709,
+      "medae": 0.0675831396269495,
+      "n": 9253,
+      "rmse": 0.19131217695824554,
+      "row90": {
+        "groups": 0.35,
+        "mean_width": 0.43157685675632507,
+        "radius": 0.2157884283781799,
+        "rows": 0.8799308332432725
+      },
+      "scaled90": {
+        "groups": 0.9,
+        "mean_width": 2.43414859220505,
+        "radius": 1.436704293163268,
+        "rows": 0.9925429590403112
+      },
+      "worst_group": 0.44419262069641
+    },
+    "solutes": 52,
+    "sweeps": 1286,
+    "tp": 234
+  },
+  "mass_one_linear_segment": {
+    "composition_mae": 0.024759642301710728,
+    "false_positive_rate": 0.0012659684658763955,
+    "fp": 11,
+    "grid_regret_logx": 0.020301999260921744,
+    "invalid_before_bound": 0,
+    "maxima_correct": 1099,
+    "papers": 74,
+    "positive": 564,
+    "precision": 0.8804347826086957,
+    "recall": 0.14361702127659576,
+    "recovery_mae": 0.08068374903544874,
+    "regression": {
+      "component90": {
+        "groups": 0.925,
+        "mean_width": 2.1430467986355293,
+        "radius": 1.0715233993175914,
+        "rows": 0.9914622284664433
+      },
+      "groups": 40,
+      "invalid": 0,
+      "macro": 0.13239202454033452,
+      "mae": 0.14248201133215227,
+      "medae": 0.06093811428655549,
+      "n": 9253,
+      "rmse": 0.25393708699712997,
+      "row90": {
+        "groups": 0.475,
+        "mean_width": 0.7315946961000287,
+        "radius": 0.36579734805004227,
+        "rows": 0.8977628877120933
+      },
+      "scaled90": {
+        "groups": 0.9,
+        "mean_width": 3.2652737862367394,
+        "radius": 1.9272582134312892,
+        "rows": 0.9941640549011131
+      },
+      "worst_group": 0.4351849317503592
+    },
+    "solutes": 52,
+    "sweeps": 1286,
+    "tp": 81
+  },
+  "mass_one_rk_gp": {
+    "composition_mae": 0.022672317262830498,
+    "false_positive_rate": 0.012314420531706756,
+    "fp": 107,
+    "grid_regret_logx": 0.008330360955642368,
+    "invalid_before_bound": 0,
+    "maxima_correct": 1091,
+    "papers": 74,
+    "positive": 564,
+    "precision": 0.6717791411042945,
+    "recall": 0.3882978723404255,
+    "recovery_mae": 0.05000151590279517,
+    "regression": {
+      "component90": {
+        "groups": 0.925,
+        "mean_width": 1.5125981715974792,
+        "radius": 0.7562990857988874,
+        "rows": 0.9936236896141792
+      },
+      "groups": 40,
+      "invalid": 0,
+      "macro": 0.0983045527036501,
+      "mae": 0.09402852143066945,
+      "medae": 0.05683077366809197,
+      "n": 9253,
+      "rmse": 0.15794653555907678,
+      "row90": {
+        "groups": 0.32499999999999996,
+        "mean_width": 0.36436787613079635,
+        "radius": 0.18218393806537048,
+        "rows": 0.8757159840051875
+      },
+      "scaled90": {
+        "groups": 0.9,
+        "mean_width": 2.09723064745799,
+        "radius": 1.2378456617666276,
+        "rows": 0.9938398357289527
+      },
+      "worst_group": 0.38794092335822156
+    },
+    "solutes": 52,
+    "sweeps": 1286,
+    "tp": 219
+  },
+  "mass_phase1": {
+    "composition_mae": 0.04755584817970568,
+    "false_positive_rate": 0.00020147073637554144,
+    "fp": 2,
+    "grid_regret_logx": 0.03176117838198244,
+    "invalid_before_bound": 0,
+    "maxima_correct": 938,
+    "papers": 75,
+    "positive": 617,
+    "precision": 0.0,
+    "recall": 0.0,
+    "recovery_mae": 0.12066925480103054,
+    "regression": {
+      "component90": {
+        "groups": 0.8780487804878049,
+        "mean_width": 1.995641277702483,
+        "radius": 0.9978206388510449,
+        "rows": 0.9844461305007587
+      },
+      "groups": 41,
+      "invalid": 0,
+      "macro": 0.22072420941358664,
+      "mae": 0.21504625633908542,
+      "medae": 0.13937865563112356,
+      "n": 10544,
+      "rmse": 0.3150140985594013,
+      "row90": {
+        "groups": 0.5365853658536586,
+        "mean_width": 0.9844789848843065,
+        "radius": 0.4922394924421938,
+        "rows": 0.9015553869499241
+      },
+      "scaled90": {
+        "groups": 0.8536585365853658,
+        "mean_width": 2.6390433697847926,
+        "radius": 1.4961238614445371,
+        "rows": 0.9904210925644916
+      },
+      "worst_group": 1.0622297202938848
+    },
+    "solutes": 53,
+    "sweeps": 1291,
+    "tp": 0
+  },
+  "mass_rk": {
+    "composition_mae": 0.04659163439194438,
+    "false_positive_rate": 0.004633826936637453,
+    "fp": 46,
+    "grid_regret_logx": 0.027717215589945325,
+    "invalid_before_bound": 0,
+    "maxima_correct": 954,
+    "papers": 75,
+    "positive": 617,
+    "precision": 0.43209876543209874,
+    "recall": 0.05672609400324149,
+    "recovery_mae": 0.11836347126480139,
+    "regression": {
+      "component90": {
+        "groups": 0.8048780487804879,
+        "mean_width": 1.6754035687319933,
+        "radius": 0.8377017843660246,
+        "rows": 0.978850531107739
+      },
+      "groups": 41,
+      "invalid": 0,
+      "macro": 0.21897250460660272,
+      "mae": 0.20385929443456755,
+      "medae": 0.13419606326346578,
+      "n": 10544,
+      "rmse": 0.2978597894793494,
+      "row90": {
+        "groups": 0.5121951219512195,
+        "mean_width": 0.9012404234870955,
+        "radius": 0.45062021174347766,
+        "rows": 0.8947268588770865
+      },
+      "scaled90": {
+        "groups": 0.8292682926829268,
+        "mean_width": 2.5632315152522436,
+        "radius": 1.4531446797284753,
+        "rows": 0.9915591805766313
+      },
+      "worst_group": 1.0457688519103365
+    },
+    "solutes": 53,
+    "sweeps": 1291,
+    "tp": 35
+  },
+  "mole_detector": {
+    "composition_mae": 0.11232294197031031,
+    "false_positive_rate": 0.03186925434116445,
+    "fp": 156,
+    "grid_regret_logx": 0.08696842317938386,
+    "invalid_before_bound": 0,
+    "maxima_correct": 308,
+    "papers": 52,
+    "positive": 564,
+    "precision": 0.2571428571428571,
+    "recall": 0.09574468085106383,
+    "recovery_mae": 0.1355552280494315,
+    "regression": {
+      "component90": {
+        "groups": 0.8888888888888888,
+        "mean_width": 1.9845654299716826,
+        "radius": 0.9922827149858975,
+        "rows": 0.9851621176039568
+      },
+      "groups": 36,
+      "invalid": 0,
+      "macro": 0.2000278065259018,
+      "mae": 0.21558327769867863,
+      "medae": 0.14911537191140378,
+      "n": 5459,
+      "rmse": 0.3097092139750341,
+      "row90": {
+        "groups": 0.6388888888888888,
+        "mean_width": 0.9792941406343423,
+        "radius": 0.4896470703171989,
+        "rows": 0.8972339256274043
+      },
+      "scaled90": {
+        "groups": 0.8888888888888888,
+        "mean_width": 2.520545235914502,
+        "radius": 1.433923389701725,
+        "rows": 0.9968858765341637
+      },
+      "worst_group": 0.7878655952953643
+    },
+    "solutes": 53,
+    "sweeps": 741,
+    "tp": 54
+  },
+  "mole_forest": {
+    "composition_mae": 0.11232294197031031,
+    "false_positive_rate": 0.10663942798774259,
+    "fp": 522,
+    "grid_regret_logx": 0.08696842317938386,
+    "invalid_before_bound": 0,
+    "maxima_correct": 308,
+    "papers": 52,
+    "positive": 564,
+    "precision": 0.4047890535917902,
+    "recall": 0.6294326241134752,
+    "recovery_mae": 0.1355552280494315,
+    "regression": {
+      "component90": {
+        "groups": 0.8888888888888888,
+        "mean_width": 1.9845654299716826,
+        "radius": 0.9922827149858975,
+        "rows": 0.9851621176039568
+      },
+      "groups": 36,
+      "invalid": 0,
+      "macro": 0.2000278065259018,
+      "mae": 0.21558327769867863,
+      "medae": 0.14911537191140378,
+      "n": 5459,
+      "rmse": 0.3097092139750341,
+      "row90": {
+        "groups": 0.6388888888888888,
+        "mean_width": 0.9792941406343423,
+        "radius": 0.4896470703171989,
+        "rows": 0.8972339256274043
+      },
+      "scaled90": {
+        "groups": 0.8888888888888888,
+        "mean_width": 2.520545235914502,
+        "radius": 1.433923389701725,
+        "rows": 0.9968858765341637
+      },
+      "worst_group": 0.7878655952953643
+    },
+    "solutes": 53,
+    "sweeps": 741,
+    "tp": 355
+  },
+  "mole_linear_log": {
+    "composition_mae": 0.09116356275303655,
+    "false_positive_rate": 0.0,
+    "fp": 0,
+    "grid_regret_logx": 0.056118487595962614,
+    "invalid_before_bound": 0,
+    "maxima_correct": 534,
+    "papers": 52,
+    "positive": 564,
+    "precision": null,
+    "recall": 0.0,
+    "recovery_mae": 0.199253773718271,
+    "regression": {
+      "component90": {
+        "groups": 0.9722222222222222,
+        "mean_width": 3.567193504846349,
+        "radius": 1.7835967524231817,
+        "rows": 0.999267265066862
+      },
+      "groups": 36,
+      "invalid": 0,
+      "macro": 0.33776347813976304,
+      "mae": 0.3064561787252706,
+      "medae": 0.21561315787282398,
+      "n": 5459,
+      "rmse": 0.42878583212388344,
+      "row90": {
+        "groups": 0.5833333333333333,
+        "mean_width": 1.390379957311535,
+        "radius": 0.695189978655673,
+        "rows": 0.8943029858948526
+      },
+      "scaled90": {
+        "groups": 0.9444444444444444,
+        "mean_width": 3.827430066449833,
+        "radius": 2.1774024986854923,
+        "rows": 0.9989008976002931
+      },
+      "worst_group": 1.5418558362332395
+    },
+    "solutes": 53,
+    "sweeps": 741,
+    "tp": 0
+  },
+  "mole_linear_x": {
+    "composition_mae": 0.09116356275303655,
+    "false_positive_rate": 0.0,
+    "fp": 0,
+    "grid_regret_logx": 0.056118487595962614,
+    "invalid_before_bound": 0,
+    "maxima_correct": 534,
+    "papers": 52,
+    "positive": 564,
+    "precision": null,
+    "recall": 0.0,
+    "recovery_mae": 0.23986500534321128,
+    "regression": {
+      "component90": {
+        "groups": 1.0,
+        "mean_width": 4.84629043559114,
+        "radius": 2.4231452177957284,
+        "rows": 1.0
+      },
+      "groups": 36,
+      "invalid": 0,
+      "macro": 0.2361636214766279,
+      "mae": 0.26496077562907916,
+      "medae": 0.1645286572253477,
+      "n": 5459,
+      "rmse": 0.41131313214945503,
+      "row90": {
+        "groups": 0.6388888888888888,
+        "mean_width": 1.1895001068760571,
+        "radius": 0.5947500534380714,
+        "rows": 0.8853269829639128
+      },
+      "scaled90": {
+        "groups": 0.9722222222222222,
+        "mean_width": 8.65896972159169,
+        "radius": 4.926037048489904,
+        "rows": 0.9998168162667155
+      },
+      "worst_group": 0.9483676168637404
+    },
+    "solutes": 53,
+    "sweeps": 741,
+    "tp": 0
+  },
+  "mole_one_blind": {
+    "composition_mae": 0.10243054054054046,
+    "false_positive_rate": 0.10956644674835062,
+    "fp": 465,
+    "grid_regret_logx": 0.08424166260057894,
+    "invalid_before_bound": 0,
+    "maxima_correct": 327,
+    "papers": 52,
+    "positive": 474,
+    "precision": 0.38247011952191234,
+    "recall": 0.6075949367088608,
+    "recovery_mae": 0.1294161711805711,
+    "regression": {
+      "component90": {
+        "groups": 0.8888888888888888,
+        "mean_width": 1.984565429971703,
+        "radius": 0.9922827149858975,
+        "rows": 0.9883425180161085
+      },
+      "groups": 36,
+      "invalid": 0,
+      "macro": 0.19846045546059868,
+      "mae": 0.2078393215972095,
+      "medae": 0.1437131862683539,
+      "n": 4718,
+      "rmse": 0.29831524368369805,
+      "row90": {
+        "groups": 0.6388888888888888,
+        "mean_width": 0.9444534627958563,
+        "radius": 0.47222673139791027,
+        "rows": 0.897202204323866
+      },
+      "scaled90": {
+        "groups": 0.8888888888888888,
+        "mean_width": 2.4021987924535577,
+        "radius": 1.433923389701725,
+        "rows": 0.996608732513777
+      },
+      "worst_group": 0.9017343702704277
+    },
+    "solutes": 53,
+    "sweeps": 740,
+    "tp": 288
+  },
+  "mole_one_constant_excess": {
+    "composition_mae": 0.03803945945945946,
+    "false_positive_rate": 0.012959472196041471,
+    "fp": 55,
+    "grid_regret_logx": 0.017165477016808883,
+    "invalid_before_bound": 0,
+    "maxima_correct": 544,
+    "papers": 52,
+    "positive": 474,
+    "precision": 0.8812095032397408,
+    "recall": 0.8607594936708861,
+    "recovery_mae": 0.05729841287252764,
+    "regression": {
+      "component90": {
+        "groups": 0.8333333333333334,
+        "mean_width": 1.3911737135549764,
+        "radius": 0.6955868567775116,
+        "rows": 0.9944891903348877
+      },
+      "groups": 36,
+      "invalid": 0,
+      "macro": 0.1020230204848061,
+      "mae": 0.0868457997421573,
+      "medae": 0.04098813780810928,
+      "n": 4718,
+      "rmse": 0.14929406141122326,
+      "row90": {
+        "groups": 0.5555555555555556,
+        "mean_width": 0.3957052660873606,
+        "radius": 0.19785263304367606,
+        "rows": 0.8804578211106401
+      },
+      "scaled90": {
+        "groups": 0.8611111111111112,
+        "mean_width": 2.224816601911675,
+        "radius": 1.3280401993789803,
+        "rows": 0.9974565493853328
+      },
+      "worst_group": 0.8621327768830376
+    },
+    "solutes": 53,
+    "sweeps": 740,
+    "tp": 408
+  },
+  "mole_one_gp": {
+    "composition_mae": 0.049362297297297374,
+    "false_positive_rate": 0.028510838831291234,
+    "fp": 121,
+    "grid_regret_logx": 0.018639113402638557,
+    "invalid_before_bound": 0,
+    "maxima_correct": 480,
+    "papers": 52,
+    "positive": 474,
+    "precision": 0.7681992337164751,
+    "recall": 0.8459915611814346,
+    "recovery_mae": 0.0591926860363736,
+    "regression": {
+      "component90": {
+        "groups": 0.8333333333333334,
+        "mean_width": 1.1782424204177908,
+        "radius": 0.5891212102089289,
+        "rows": 0.993429419245443
+      },
+      "groups": 36,
+      "invalid": 0,
+      "macro": 0.10186912211760062,
+      "mae": 0.09003823196533509,
+      "medae": 0.051785557467283416,
+      "n": 4718,
+      "rmse": 0.141257867181112,
+      "row90": {
+        "groups": 0.41666666666666663,
+        "mean_width": 0.3698083190994848,
+        "radius": 0.18490415954972816,
+        "rows": 0.8601102161933023
+      },
+      "scaled90": {
+        "groups": 0.8888888888888888,
+        "mean_width": 1.8578742428523527,
+        "radius": 1.1090045254869667,
+        "rows": 0.9963967782958881
+      },
+      "worst_group": 0.7356269048164228
+    },
+    "solutes": 53,
+    "sweeps": 740,
+    "tp": 401
+  },
+  "mole_one_linear_segment": {
+    "composition_mae": 0.03464810810810809,
+    "false_positive_rate": 0.000706880301602262,
+    "fp": 3,
+    "grid_regret_logx": 0.011041539986374324,
+    "invalid_before_bound": 0,
+    "maxima_correct": 607,
+    "papers": 52,
+    "positive": 474,
+    "precision": 0.9880478087649402,
+    "recall": 0.5232067510548524,
+    "recovery_mae": 0.06481387069603284,
+    "regression": {
+      "component90": {
+        "groups": 0.8888888888888888,
+        "mean_width": 1.8744857092290212,
+        "radius": 0.9372428546145368,
+        "rows": 0.9953370072064434
+      },
+      "groups": 36,
+      "invalid": 0,
+      "macro": 0.14061381907888956,
+      "mae": 0.11226642616067713,
+      "medae": 0.05783416359396554,
+      "n": 4718,
+      "rmse": 0.1965830914522678,
+      "row90": {
+        "groups": 0.5555555555555556,
+        "mean_width": 0.542917474930757,
+        "radius": 0.27145873746537497,
+        "rows": 0.8995337007206443
+      },
+      "scaled90": {
+        "groups": 0.8611111111111112,
+        "mean_width": 2.3243406148845596,
+        "radius": 1.3874481927919464,
+        "rows": 0.9940652818991098
+      },
+      "worst_group": 1.0948620483226825
+    },
+    "solutes": 53,
+    "sweeps": 740,
+    "tp": 248
+  },
+  "mole_one_rk_gp": {
+    "composition_mae": 0.051805810810810926,
+    "false_positive_rate": 0.014844486333647502,
+    "fp": 63,
+    "grid_regret_logx": 0.015769013548116592,
+    "invalid_before_bound": 0,
+    "maxima_correct": 504,
+    "papers": 52,
+    "positive": 474,
+    "precision": 0.8558352402745996,
+    "recall": 0.7890295358649789,
+    "recovery_mae": 0.06192302294526014,
+    "regression": {
+      "component90": {
+        "groups": 0.8888888888888888,
+        "mean_width": 1.2505733081589112,
+        "radius": 0.6252866540795003,
+        "rows": 0.9974565493853328
+      },
+      "groups": 36,
+      "invalid": 0,
+      "macro": 0.10194210819673498,
+      "mae": 0.09081610421544867,
+      "medae": 0.05853031417240817,
+      "n": 4718,
+      "rmse": 0.134512538814598,
+      "row90": {
+        "groups": 0.4444444444444444,
+        "mean_width": 0.37489111148470744,
+        "radius": 0.18744555574236088,
+        "rows": 0.8781263247138618
+      },
+      "scaled90": {
+        "groups": 0.9166666666666666,
+        "mean_width": 1.8600854302827112,
+        "radius": 1.1103244301449133,
+        "rows": 0.9976685036032217
+      },
+      "worst_group": 0.5412521216356503
+    },
+    "solutes": 53,
+    "sweeps": 740,
+    "tp": 374
+  },
+  "mole_phase1": {
+    "composition_mae": 0.08674170040485828,
+    "false_positive_rate": 0.017977528089887642,
+    "fp": 88,
+    "grid_regret_logx": 0.047395260505750776,
+    "invalid_before_bound": 0,
+    "maxima_correct": 423,
+    "papers": 52,
+    "positive": 564,
+    "precision": 0.1111111111111111,
+    "recall": 0.01950354609929078,
+    "recovery_mae": 0.12512391215581106,
+    "regression": {
+      "component90": {
+        "groups": 0.9444444444444444,
+        "mean_width": 2.152683744841256,
+        "radius": 1.0763418724205698,
+        "rows": 0.9952372229346034
+      },
+      "groups": 36,
+      "invalid": 0,
+      "macro": 0.20136939800115006,
+      "mae": 0.19099465937962218,
+      "medae": 0.12727381087257195,
+      "n": 5459,
+      "rmse": 0.2737328939824146,
+      "row90": {
+        "groups": 0.5,
+        "mean_width": 0.840432689501035,
+        "radius": 0.42021634475053027,
+        "rows": 0.8864260853636197
+      },
+      "scaled90": {
+        "groups": 0.9722222222222222,
+        "mean_width": 2.5090226112969667,
+        "radius": 1.4273682361919302,
+        "rows": 0.9979849789338707
+      },
+      "worst_group": 0.878088175088374
+    },
+    "solutes": 53,
+    "sweeps": 741,
+    "tp": 11
+  },
+  "mole_rk": {
+    "composition_mae": 0.09814008097165998,
+    "false_positive_rate": 0.0508682328907048,
+    "fp": 249,
+    "grid_regret_logx": 0.06240204206350913,
+    "invalid_before_bound": 0,
+    "maxima_correct": 423,
+    "papers": 52,
+    "positive": 564,
+    "precision": 0.13240418118466898,
+    "recall": 0.0673758865248227,
+    "recovery_mae": 0.12839429571131822,
+    "regression": {
+      "component90": {
+        "groups": 0.8888888888888888,
+        "mean_width": 2.039658954433803,
+        "radius": 1.0198294772168537,
+        "rows": 0.9934053856017586
+      },
+      "groups": 36,
+      "invalid": 0,
+      "macro": 0.20107641025224662,
+      "mae": 0.2032763532840894,
+      "medae": 0.14026673662626465,
+      "n": 5459,
+      "rmse": 0.2904927893827806,
+      "row90": {
+        "groups": 0.5277777777777778,
+        "mean_width": 0.8441539509254486,
+        "radius": 0.4220769754627298,
+        "rows": 0.8747023264334127
+      },
+      "scaled90": {
+        "groups": 0.9444444444444444,
+        "mean_width": 2.5426382399796768,
+        "radius": 1.4464919700336258,
+        "rows": 0.9985345301337242
+      },
+      "worst_group": 0.8598646658065493
+    },
+    "solutes": 53,
+    "sweeps": 741,
+    "tp": 38
+  }
+}

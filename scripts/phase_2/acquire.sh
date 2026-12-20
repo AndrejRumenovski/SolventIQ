@@ -16,11 +16,11 @@ fetch() {
  fi
  echo "$md  $dst"|md5sum -c -
 }
-for id in 20816635 21813316 10804252 22206951 20672192;do
+for id in 20816635 21813316 10804252 22206951 20672192 13943074 6984601;do
  meta=$base/$id.json
  if [[ ! -f $meta ]];then curl -fsSL --retry 2 https://zenodo.org/api/records/$id -o "$meta.part";mv "$meta.part" "$meta";fi
  jq -e ".id==$id" "$meta" >/dev/null
- if ! jq -e '.metadata.access_right=="open" and .metadata.license.id=="cc-by-4.0"' "$meta" >/dev/null;then echo "metadata only $id";continue;fi
+ if ! jq -e '.metadata.access_right=="open" and (.metadata.license.id=="cc-by-4.0" or (.id==13943074 and .metadata.license.id=="mit-license"))' "$meta" >/dev/null;then echo "metadata only $id";continue;fi
  mkdir -p "$base/$id"
  while IFS=$'\t' read -r f url md n;do
  [[ $f =~ ^[a-zA-Z0-9._-]+$ && $url == "https://zenodo.org/api/records/$id/files/$f/content" ]]
