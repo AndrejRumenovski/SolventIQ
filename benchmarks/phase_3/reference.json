@@ -1,0 +1,30 @@
+{
+  "adverse_005_log_failures": 13,
+  "alternate_ci": [
+    -0.02679510274292334,
+    -0.005434544935384409
+  ],
+  "groups": 1295,
+  "max_gp_delta": 0,
+  "mix": 175166,
+  "mixture_arms": 40,
+  "overlap": {
+    "mixture_10.3390/molecules31111855": 0,
+    "mixture_10.3390/pharmaceutics18060657": 0,
+    "mixture_daptomycin": 0,
+    "mixture_meropenem": 120,
+    "pure_10.3390/molecules31111855": 0,
+    "pure_10.3390/pharmaceutics18060657": 0,
+    "pure_daptomycin": 0,
+    "pure_meropenem": 6
+  },
+  "panel_sets": 7673,
+  "planning": {
+    "error_diff": 120,
+    "hit_diff": 670
+  },
+  "pure": 125752,
+  "raw_pdf_13257483": 298,
+  "raw_pdf_13304980": 64,
+  "reconstructed_choices": 3318
+}

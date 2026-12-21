@@ -1,0 +1,10 @@
+Equilibrium comparison in input order. Gross charge in kg/kg product.
+ID       Evidence                                Recovery      Gross   Notes
+A        MEASURED                                  80.81%      2.802   user bounds only
+B        INTERPOLATED                              81.67%      8.956   confirm 280 K, no joint interval
+C        EXTRAPOLATED                                   -          -   confirm 280 K, no joint interval
+D        INSUFFICIENT EVIDENCE                          -          -   confirm 280 K, no joint interval
+E        EXCLUDED BY USER RESTRICTION                   -          -   NOT_PERMITTED
+F        UNRESOLVED SCIENTIFIC ASSUMPTION               -          -   MISSING_EVIDENCE
+G        INVALID SCIENTIFIC INPUT                       -          -   REVIEW_SOURCE, CONFLICT
+Review written. Read all diagnostic codes. No automatic selections.

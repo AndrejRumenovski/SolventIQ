@@ -18,7 +18,7 @@ for f in research reports data/raw benchmarks/phase_2 benchmarks/frozen_protocol
 ln -s "$phase2" data/processed/phase_2
 grep -v '  Cargo.lock$' "$root/benchmarks/phase_3/freeze.sha256"|sha256sum --quiet -c -
 for f in 13304980:ph 13257483:mo;do unzip -p data/raw/phase_3/"${f#*:}"*zip | pdftotext -layout - "data/processed/phase_3/${f%:*}.txt";done
-for task in source forest rank mix decision;do
+for task in source forest rank mix decision diagnostics;do
  /usr/bin/time -f "$task,%e,%U,%S,%M" "$CARGO_TARGET_DIR/release/solventiq-study" "$task"
 done
 sha256sum --quiet -c "$root/benchmarks/phase_3/results.sha256"

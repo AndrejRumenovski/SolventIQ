@@ -14,6 +14,7 @@ use std::{
 mod data;
 use data::*;
 mod decision;
+mod diagnostics;
 mod forest;
 mod mix;
 mod rank;
@@ -75,6 +76,9 @@ struct Error {
     scale: f64,
 }
 fn bands(v: &[Error]) -> V {
+    calibrated(v, 2.)
+}
+fn calibrated(v: &[Error], width: f64) -> V {
     let mut max = Map::<_, f64>::new();
     for p in v.iter().filter(|r| r.cal) {
         let x = max.entry(p.g).or_default();
@@ -91,7 +95,7 @@ fn bands(v: &[Error]) -> V {
         x.0 += usize::from(p.e <= q * p.scale);
         x.1 += 1;
         w.push(2. * q * p.scale);
-        if q * p.scale <= 1. {
+        if 2. * q * p.scale <= width {
             yes.push(p.e)
         } else {
             no.push(p.e)
@@ -110,6 +114,7 @@ fn main() -> Result<()> {
     match task.as_str() {
         "source" => source::run(),
         "decision" => decision::run(),
+        "diagnostics" => diagnostics::run(),
         "mix" => mix::run(),
         "rank" => rank::run(&load("final")?),
         "forest" => {

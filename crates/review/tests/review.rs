@@ -155,3 +155,21 @@ fn binary_refuses_overwrite() {
     std::fs::remove_file(path).unwrap();
     std::fs::remove_dir(dir).unwrap();
 }
+#[test]
+fn optional_console_summary() {
+    let dir = std::env::temp_dir().join(format!("solventiq-table-{}", std::process::id()));
+    let result = Command::new(env!("CARGO_BIN_EXE_solventiq-review"))
+        .args([
+            "../../experiments/phase_3/demo/config.json",
+            "../../experiments/phase_3/demo/measurements.csv",
+        ])
+        .arg(&dir)
+        .arg("--table")
+        .output()
+        .unwrap();
+    assert!(result.status.success());
+    let s = String::from_utf8(result.stdout).unwrap();
+    assert!(s.contains("80.81%") && s.contains("CONFLICT") && s.contains("confirm 280 K"));
+    assert!(!s.contains("SIM01"));
+    std::fs::remove_file(dir).unwrap();
+}
