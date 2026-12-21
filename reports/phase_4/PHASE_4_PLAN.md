@@ -1,0 +1,2 @@
+# Smallest paid problem to test
+A scientist must turn one pure-solvent temperature screen into a reviewable comparison and explain omissions. Hold source rows, exclusions, calculation and report together across restarts. First reproduce the previous release, then implement a native vertical slice, stress it on synthetic and frozen historical data, compare incumbents, review actual screens, audit independently in a second code path and decide whether to solicit a sponsor. No change to prediction gates or model training.

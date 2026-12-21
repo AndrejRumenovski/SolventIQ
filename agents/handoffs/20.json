@@ -1,0 +1,38 @@
+{
+  "id": 20,
+  "responsibilities": [
+    "Sole Phase 4 lead, desktop, science, qualification and documentation"
+  ],
+  "completed": [
+    "Reviewed repository and predecessor reports and isolated the development branch"
+  ],
+  "sources": [
+    "https://docs.rs/eframe/0.32.3/eframe/",
+    "https://docs.rs/iced/latest/iced/",
+    "https://docs.rs/calamine/latest/calamine/"
+  ],
+  "files": [
+    "workbench/",
+    "reports/phase_4/",
+    "learning/phase_4/",
+    "benchmarks/phase_4/",
+    "commercial/phase_4/",
+    "experiments/phase_4/",
+    "research/phase_4/",
+    "scripts/phase_4/"
+  ],
+  "findings": [
+    "Reviewed repository and predecessor reports and isolated the development branch"
+  ],
+  "unresolved": [
+    "Independent truth, site deployment, counsel, measured effort and sponsor"
+  ],
+  "dependencies": [
+    "f71a623",
+    "Local staging for historical replays"
+  ],
+  "status": "Baseline running",
+  "next_actions": [
+    "verify historical hashes and choose the GUI"
+  ]
+}
