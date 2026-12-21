@@ -19,3 +19,7 @@ Can decision sets remain useful when concentration intervals are too wide? On th
 ## EF6 secondary physical diagnostic
 
 The archived 20672192 refit has compatible COSMO3 exchange coefficients. Before solving, freeze both published Hsieh defaults and the deposited refit on exact singleton surface matches with the same DSC gate. Compare ideal vs infinite-dilution log x approximation and count invalid x on historical fold zero, keeping development and calibration separate. Also evaluate equilibrium mismatch at measured x as a distinct diagnostic. Use no fitting, no default missing species, no dispersion extension and no acceptance decision. Missing or unphysical cases are abstentions. Compare the ideal baseline on the same accepted subset.
+
+## Follow-up to EF6
+
+After 24 refit and 20 default dilution failures, test explicit composition in the same equilibrium equation for both coefficients on all 1,317 matched historical cases. Log10 bracket [−14, log10(1−1e−12)], no hidden initialization. Refuse missing bracket, failed segment convergence or residual >1e−8. Compare to ideal and locked joint DSC learner on identical valid rows, bootstrap linked differences and retain all failures. Root multiplicity, stability and coefficient exposure remain unqualified. This is an exposed diagnostic.

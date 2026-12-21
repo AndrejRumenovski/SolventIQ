@@ -29,6 +29,7 @@ pub fn ingest(d: &Data) -> Result<()> {
         }
     }
     let mut sigma = Map::new();
+    let mut full = Map::new();
     let mut tar = tar::Archive::new(flate2::read::GzDecoder::new(fs::File::open(format!(
         "{SIG}/sigma_profiles_main_raw.tar.gz"
     ))?));
@@ -52,6 +53,7 @@ pub fn ingest(d: &Data) -> Result<()> {
         let mut x = vec![a, v, a / v];
         x.resize(12, 0.);
         let mut bins = 0;
+        let mut profile = vec![a, v];
         for (i, line) in l
             .filter(|line| !line.starts_with('#') && !line.trim().is_empty())
             .enumerate()
@@ -62,6 +64,7 @@ pub fn ingest(d: &Data) -> Result<()> {
             ensure!((z + 25. - (i % 51) as f64).abs() < 1e-7 && w >= 0.);
             bins += 1;
             sum += w;
+            profile.push(w);
             x[3 + i / 51] += w;
             x[6] += w * z.abs();
             x[7] += w * z * z;
@@ -73,6 +76,8 @@ pub fn ingest(d: &Data) -> Result<()> {
         ensure!(bins == 153 && a > 0. && v > 0.);
         max = max.max((sum - 1.).abs());
         if (sum - 1.).abs() < 1e-4 {
+            profile[2..].iter_mut().for_each(|v| *v /= sum);
+            full.insert(key.clone(), profile);
             ensure!(sigma.insert(key, x).is_none());
         }
     }
@@ -83,6 +88,7 @@ pub fn ingest(d: &Data) -> Result<()> {
         sigma.len(),
         max
     );
+    fs::write(format!("{TRACE}/profiles.json"), serde_json::to_vec(&full)?)?;
     fs::write(format!("{TRACE}/sigma.json"), serde_json::to_vec(&sigma)?)?;
     Ok(())
 }

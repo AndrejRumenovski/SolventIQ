@@ -1,3 +1,4 @@
+mod cosmo;
 mod eval;
 mod intake;
 mod menu;
@@ -190,6 +191,7 @@ fn main() -> Result<()> {
     let d = load("dev")?;
     match stage.as_str() {
         "intake" => intake::ingest(&d),
+        "cosmo" => cosmo::run(&d),
         "dev" | "final" => net::run(&d, stage == "dev"),
         "evaluate" => eval::run(&d),
         "mix" => mix::run(),

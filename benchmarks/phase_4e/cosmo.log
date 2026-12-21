@@ -1,0 +1,51 @@
+   Compiling solventiq-ef v0.4.2 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/experiments/phase_4e)
+    Finished `release` profile [optimized] target(s) in 1.08s
+     Running unittests src/bin/ambient.rs (target/4bcd-clean/release/deps/ambient-1ea94a940a55b38f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/performance.rs (target/4bcd-clean/release/deps/performance-ac42e0f40c38bfab)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/sets.rs (target/4bcd-clean/release/deps/sets-127cf95da6f79c54)
+
+running 1 test
+test keep_first_tied_leader ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_ef-ca4179d3f3725be6)
+
+running 4 tests
+test cosmo::tests::analytic_two_surfaces ... ok
+test data::tests::doi ... ok
+test net::tests::gradient ... ok
+test data::tests::mobile_hydrogen ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/verify.rs (target/4bcd-clean/release/deps/verify-9f7573d42f2d9fe8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling solventiq-ef v0.4.2 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/experiments/phase_4e)
+    Finished `release` profile [optimized] target(s) in 4.57s
+"data/raw/phase_4e/Kaskiewicz_JCG_Paper_Deposited_Data.xlsx" Some((0, 0)) (100, 30)
+"data/raw/phase_4e/Polythermal_experimental_data_methyl_stearate_crystallisation.xlsx" Some((1, 1)) (78, 6)
+BNN union 1979 blocks, 304 in eligible pure
+112-61-8 field 9 CAS 0 DOI 0
+112-61-8 field 14 CAS 0 DOI 0
+112-95-8 field 9 CAS 17 DOI 0
+112-95-8 field 14 CAS 0 DOI 0
+150-13-0 field 9 CAS 116 DOI 0
+150-13-0 field 14 CAS 0 DOI 0
+Sigma matches 1158 unique keys 851 loaded 676 max area discrepancy 0.000006080733321311982
+2.99 seconds elapsed 227180 KiB peak
+3.27 seconds elapsed 227444 KiB peak
