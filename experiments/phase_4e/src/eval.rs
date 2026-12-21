@@ -352,6 +352,20 @@ fn external(d: &Data, p: &Predictions) -> Result<()> {
     let mut w = csv::Writer::from_path(format!("{OUT}/external.csv"))?;
     w.write_record("scope,arm,rows,groups,mae,rmse,macro,worst,invalid,mae_delta_fast,lo,hi,panels,panel_groups,hit,regret,hit_delta_fast,hit_lo,hit_hi".split(','))?;
     let src = rows(PURE)?;
+    let mut ex = csv::Writer::from_path(format!("{OUT}/conditioned.csv"))?;
+    ex.write_record(
+        "scope,model,n_panels,groups,mae,hit,regret,mae_delta,lo,hi,hit_delta,hit_lo,hit_hi"
+            .split(','),
+    )?;
+    let mut shot = Map::<usize, Vec<usize>>::new();
+    for r in csv::Reader::from_path("data/processed/phase_3/panels.csv")?.records() {
+        let r = r?;
+        if &r[0] == "3" && &r[2] == "1" && &r[3] == "gp" && &r[5] == "false" {
+            let a = shot.entry(r[1].parse()?).or_insert(vec![r[7].parse()?]);
+            ensure!(a[0] == r[7].parse::<usize>()?);
+            a.push(r[6].parse()?);
+        }
+    }
     for outside in [false, true] {
         let mask = fast
             .keys()
@@ -363,6 +377,61 @@ fn external(d: &Data, p: &Predictions) -> Result<()> {
             })
             .collect::<Set<_>>();
         ensure!(mask.len() == if outside { 10111 } else { 21037 });
+        let mut comp = Map::new();
+        for name in ["fast", "extended", "plain", "contrast", "rank"] {
+            let mut er = vec![];
+            let mut hits = vec![];
+            let mut regrets = vec![];
+            let mut diff = vec![];
+            let mut dh = vec![];
+            for (id, ids) in shot
+                .iter()
+                .filter(|(_, x)| x.iter().all(|i| mask.contains(i)))
+            {
+                ensure!(ids.len() == 4);
+                let members = ids[1..]
+                    .iter()
+                    .chain(&ids[..1])
+                    .map(|i| Member {
+                        solvent_id: &d.mol[db[i].b].raw,
+                        solvent: d.feat(db[i].b),
+                        baseline_log10: if name == "fast" {
+                            fast[i].min(-1e-10)
+                        } else {
+                            p[name][i].0
+                        },
+                    })
+                    .collect::<Vec<_>>();
+                let mut model = Panel::new(&members, 3)?;
+                model.observe(3, db[&ids[0]].y)?;
+                let y = ids[1..].iter().map(|i| db[i].y).collect::<Vec<_>>();
+                let z = (0..3)
+                    .map(|i| Ok(model.estimate(i)?.gp.min(-1e-10)))
+                    .collect::<Result<Vec<_>>>()?;
+                let a = ranks(&y, &z);
+                let e = y.iter().zip(z).map(|(u, v)| (u - v).abs()).sum::<f64>() / 3.;
+                let g = db[id].group;
+                if name == "fast" {
+                    comp.insert(id, (e, a[0]));
+                }
+                diff.push((g, e - comp[id].0, 1.));
+                dh.push((g, a[0] - comp[id].1, 1.));
+                er.push(e);
+                hits.push(a[0]);
+                regrets.push(a[4]);
+            }
+            ex.serialize((
+                if outside { "outside_v1" } else { "matched" },
+                name,
+                er.len(),
+                diff.iter().map(|v| v.0).collect::<Set<_>>().len(),
+                avg(&er),
+                avg(&hits),
+                avg(&regrets),
+                ci(&diff),
+                ci(&dh),
+            ))?;
+        }
         for name in [
             "fast",
             "alt_mapping",
