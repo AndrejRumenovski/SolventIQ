@@ -42,3 +42,6 @@ Separate common offsets from solvent ordering. Keep prior evidence retrospective
 
 ### EF2
 Lock mean of three seeded fits at epoch 20. Test DSC and surface inputs only on matching subsets.
+
+### EF3
+No ML promotion. Half margin clears two point values across different scenarios but fails adverse retention. Separate sensitivity from robust guarantees.

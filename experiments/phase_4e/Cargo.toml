@@ -21,3 +21,4 @@ solventiq-review={path="../../crates/review"}
 calamine="0.40"
 tar="0.4"
 flate2="1"
+solventiq-mixtures={path="../../crates/mixtures"}

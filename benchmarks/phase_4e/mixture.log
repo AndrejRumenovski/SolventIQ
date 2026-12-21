@@ -1,0 +1,7 @@
+   Compiling solventiq-mixtures v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/crates/mixtures)
+   Compiling solventiq-ef v0.4.2 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/experiments/phase_4e)
+    Finished `release` profile [optimized] target(s) in 4.53s
+final-binary-981 train=42638 groups=203 inputs=113 weights=3681 batch=30487 fit_s=1.437240 infer_s=0.032855 reload_s=0.000239 bytes=79676 sha256=614554e8783480a2f8305e8eadf7cc8d4ef64a0ccfa32f2fa3b98952b9557a6f
+final-binary-192 train=42638 groups=203 inputs=113 weights=3681 batch=30487 fit_s=1.446799 infer_s=0.032956 reload_s=0.000228 bytes=79707 sha256=a17089ad02e4a88aec3c2b98266d27a980b68dd22168f5c2886927de729aec09
+final-binary-7391 train=42638 groups=203 inputs=113 weights=3681 batch=30487 fit_s=1.461583 infer_s=0.033620 reload_s=0.000229 bytes=79524 sha256=9acf2b81c849818a6cf2cad1e77ae332ae31fd0e2768b2baabe8bbc324c7929f
+3.42 seconds elapsed 527184 KiB peak

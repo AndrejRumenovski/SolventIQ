@@ -9,3 +9,4 @@ D6,source binary parameters,insufficient coverage,benchmarks/phase_4bcd/feos_ref
 D7,Mendeley numerical download,HTTP 403,reports/phase_4bcd/DATA_ACQUISITION_REPORT.md
 EF1,no custody,blocked,reports/phase_4e/INDEPENDENT_BENCHMARK_PROTOCOL.md
 EF2,sparse profile identity,676 keys,reports/phase_4e/INDEPENDENT_BENCHMARK_PROTOCOL.md
+EF3,interval widths,failed,benchmarks/phase_4e/calibration.csv

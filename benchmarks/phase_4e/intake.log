@@ -1,0 +1,13 @@
+   Compiling solventiq-ef v0.4.2 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/experiments/phase_4e)
+    Finished `release` profile [optimized] target(s) in 3.11s
+"data/raw/phase_4e/Kaskiewicz_JCG_Paper_Deposited_Data.xlsx" Some((0, 0)) (100, 30)
+"data/raw/phase_4e/Polythermal_experimental_data_methyl_stearate_crystallisation.xlsx" Some((1, 1)) (78, 6)
+BNN union 1979 blocks, 304 in eligible pure
+112-61-8 field 9 CAS 0 DOI 0
+112-61-8 field 14 CAS 0 DOI 0
+112-95-8 field 9 CAS 17 DOI 0
+112-95-8 field 14 CAS 0 DOI 0
+150-13-0 field 9 CAS 116 DOI 0
+150-13-0 field 14 CAS 0 DOI 0
+Sigma matches 1158 unique keys 851 loaded 676 max area discrepancy 0.000006080733321311982
+2.97 seconds elapsed 227012 KiB peak

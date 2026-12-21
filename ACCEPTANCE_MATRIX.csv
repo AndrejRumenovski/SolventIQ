@@ -1,3 +1,4 @@
 id,scope,state,evidence
 EF1,blind .7249568,failed,reports/phase_4e/SCIENTIFIC_FAILURE_ANALYSIS.md
 EF2,historical only,no promotion,benchmarks/phase_4e/dev.csv
+EF3,endpoint and decision,failed,benchmarks/phase_4e/binary.csv

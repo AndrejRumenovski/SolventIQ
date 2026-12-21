@@ -1,0 +1,76 @@
+arm,motif,n,groups,complete,mean_width
+blend,acid or ester proxy,6045,51,45,4.956729707680181
+blend,aromatic N,4728,48,45,4.9567297076804575
+blend,charged sites,2983,28,26,4.956729707681005
+blend,multifragment,1670,30,22,4.956729707681003
+blend,other N,4273,45,42,4.956729707680593
+blend,other O,2546,37,32,4.956729707681005
+blend,oxidized S proxy,1763,12,11,4.956729707681004
+blend,remaining,121,3,3,4.956729707680969
+contrast,acid or ester proxy,6045,51,46,7.084328939216715
+contrast,aromatic N,4728,48,47,7.2206280592441185
+contrast,charged sites,2983,28,22,6.856513151649786
+contrast,multifragment,1670,30,30,9.764775116484811
+contrast,other N,4273,45,40,7.222143175437375
+contrast,other O,2546,37,31,6.717475232425728
+contrast,oxidized S proxy,1763,12,11,7.3440465837995115
+contrast,remaining,121,3,3,6.091963724863152
+dsc_control,acid or ester proxy,1853,17,17,6.100566789910466
+dsc_control,aromatic N,2158,20,19,5.5725272288627465
+dsc_control,charged sites,1724,14,12,5.547406809606177
+dsc_control,multifragment,255,4,4,8.529571045275182
+dsc_control,other N,1706,16,16,5.990348012583865
+dsc_control,other O,1047,11,8,5.354589129227814
+dsc_control,oxidized S proxy,495,6,6,4.9819435581943114
+dsc_joint,acid or ester proxy,1853,17,14,3.902095002621172
+dsc_joint,aromatic N,2158,20,16,4.277908747208908
+dsc_joint,charged sites,1724,14,11,4.3974729547735425
+dsc_joint,multifragment,255,4,3,6.901185469214469
+dsc_joint,other N,1706,16,12,4.002992263961499
+dsc_joint,other O,1047,11,8,4.057242877756853
+dsc_joint,oxidized S proxy,495,6,6,4.886187194859078
+dsc_residual,acid or ester proxy,1853,17,16,6.710454196019611
+dsc_residual,aromatic N,2158,20,20,8.30847895539758
+dsc_residual,charged sites,1724,14,14,7.362678292024801
+dsc_residual,multifragment,255,4,4,8.647380323262094
+dsc_residual,other N,1706,16,16,6.319201184637174
+dsc_residual,other O,1047,11,11,7.755098067780663
+dsc_residual,oxidized S proxy,495,6,6,7.460518653269241
+extended,acid or ester proxy,6045,51,46,5.092349329203171
+extended,aromatic N,4728,48,44,5.092349329203222
+extended,charged sites,2983,28,26,5.092349329203358
+extended,multifragment,1670,30,23,5.092349329203649
+extended,other N,4273,45,41,5.0923493292032465
+extended,other O,2546,37,33,5.092349329203421
+extended,oxidized S proxy,1763,12,12,5.092349329203614
+extended,remaining,121,3,3,5.092349329203491
+plain,acid or ester proxy,6045,51,45,5.7042962903247325
+plain,aromatic N,4728,48,45,5.5375926005420535
+plain,charged sites,2983,28,25,5.876947810443572
+plain,multifragment,1670,30,25,6.713088900339958
+plain,other N,4273,45,41,5.791725360789612
+plain,other O,2546,37,34,5.545998110718699
+plain,oxidized S proxy,1763,12,11,5.646669088494068
+plain,remaining,121,3,3,6.642004662727641
+rank,acid or ester proxy,6045,51,46,7.146465827665455
+rank,aromatic N,4728,48,46,8.589304921982592
+rank,charged sites,2983,28,25,7.736854687400687
+rank,multifragment,1670,30,29,9.733738821143904
+rank,other N,4273,45,40,8.027136935048071
+rank,other O,2546,37,36,7.053914249435406
+rank,oxidized S proxy,1763,12,10,8.889683199760897
+rank,remaining,121,3,3,5.7068411998057345
+surface_control,acid or ester proxy,541,12,10,6.724775840853822
+surface_control,aromatic N,509,15,15,6.4396127745319545
+surface_control,charged sites,393,11,9,7.087712657320821
+surface_control,other N,577,15,14,5.747875825957419
+surface_control,other O,343,12,12,6.270801166475236
+surface_control,oxidized S proxy,110,3,3,4.470866415255256
+surface_control,remaining,27,1,1,8.837522479760208
+surface_plus,acid or ester proxy,541,12,10,5.334018693414045
+surface_plus,aromatic N,509,15,15,4.946192146603451
+surface_plus,charged sites,393,11,10,5.303091297725755
+surface_plus,other N,577,15,13,4.515480078505089
+surface_plus,other O,343,12,12,4.724184406476902
+surface_plus,oxidized S proxy,110,3,3,3.9232146604638687
+surface_plus,remaining,27,1,1,4.088897771112992

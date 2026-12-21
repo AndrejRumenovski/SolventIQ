@@ -1,0 +1,7 @@
+   Compiling solventiq-ef v0.4.2 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/experiments/phase_4e)
+    Finished `release` profile [optimized] target(s) in 3.03s
+"data/raw/phase_4e/Kaskiewicz_JCG_Paper_Deposited_Data.xlsx" Some((0, 0)) (100, 30)
+"data/raw/phase_4e/Polythermal_experimental_data_methyl_stearate_crystallisation.xlsx" Some((1, 1)) (78, 6)
+Error: Condition failed: `r[0].len()==27 && r[2].parse::<f64>()?.is_finite()`
+Command exited with non-zero status 1
+0.73 seconds elapsed 226672 KiB peak

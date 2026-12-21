@@ -1150,11 +1150,25 @@ dependencies = [
  "sha2 0.10.9",
  "solventiq-chemistry",
  "solventiq-core",
+ "solventiq-mixtures",
  "solventiq-ml",
  "solventiq-review",
  "solventiq-thermodynamics",
  "solventiq-uncertainty",
  "tar",
+]
+
+[[package]]
+name = "solventiq-mixtures"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "csv",
+ "nalgebra",
+ "serde",
+ "serde_json",
+ "solventiq-core",
+ "solventiq-uncertainty",
 ]
 
 [[package]]

@@ -8,3 +8,4 @@ C4,interior spline,experimental,benchmarks/phase_4bcd/profiles.csv
 C5,all capability classifications,reviewed,reports/phase_4bcd/MODEL_CAPABILITY_MATRIX.csv
 EF1,extended,reproduced,benchmarks/phase_4e/residual.log
 EF2,EF1 plain 32,locked,benchmarks/phase_4e/winner.txt
+EF3,EF1 inventories,experimental,benchmarks/phase_4e/final.csv

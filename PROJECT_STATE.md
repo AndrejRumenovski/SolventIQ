@@ -38,3 +38,6 @@ Local phase-4ef from e530b6c. Original release retained. Locked EF1 after residu
 
 ## EF2 • 21 December 2026
 79 tests per profile, replay, both GUI profiles and checkpoints matched. Plain won on development.
+
+## EF3 • 21 December 2026
+Secondary contrast GP .39917 on exposed panels. Historical DSC .47171. Locked primary conditional .41087.

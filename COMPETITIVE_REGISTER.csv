@@ -7,3 +7,4 @@ F4,FastSolv first hit,retrospective only,benchmarks/phase_4bcd/external.json
 F5,21 alternatives,documented,reports/phase_4bcd/COMPETITOR_INVENTORY.csv
 EF1,FastSolv,byte match,benchmarks/phase_4e/fastsolv.log
 EF2,external decision replay,matched,benchmarks/phase_4e/replay.log
+EF3,FastSolv aligned,external leads,benchmarks/phase_4e/external.csv

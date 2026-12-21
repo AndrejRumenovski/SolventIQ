@@ -125,6 +125,7 @@
 "solventiq-core","0.1.0",
 "solventiq-crystallization","0.1.0",
 "solventiq-ef","0.4.2",
+"solventiq-mixtures","0.1.0",
 "solventiq-ml","0.1.0",
 "solventiq-optimization","0.1.0",
 "solventiq-review","0.3.0",

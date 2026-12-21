@@ -1,3 +1,6 @@
+mod menu;
+mod mix;
+mod eval;
 mod net;
 mod intake;
 use anyhow::{ensure,Result};
@@ -76,6 +79,9 @@ fn main()->Result<()>{
  match stage.as_str(){
 "intake"=>intake::ingest(&d),
 "dev"|"final"=>net::run(&d,stage=="dev"),
+"evaluate"=>eval::run(&d),
+"mix"=>mix::run(),
+"menu"=>menu::run(),
  "residual"=>residual(&d),
  _=>anyhow::bail!("unknown stage")
  }
