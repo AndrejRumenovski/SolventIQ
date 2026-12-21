@@ -1,5 +1,11 @@
 # SolventIQ
 
+## Workbench 0.4.2 • Phase 4E–4F
+
+[Qualification and limits](reports/phase_4f/PHASE_4EF_FINAL_REPORT.md) · [Illustrated PDF](output/pdf/SolventIQ-Phase-4EF.pdf) · [Install locally](reports/phase_4f/INSTALLATION_GUIDE.md) · [Learning guide](learning/phase_4ef/GUIDE.md)
+
+Local Linux candidate for measured-data review. Adds measured mixture and ideal fusion calculations. Molecular research models remain isolated. No external release or prospective qualification.
+
 ## Workbench 0.4.1 • Phases 4B–4D
 
 [Decision and limits](reports/phase_4bcd/PHASE_4BCD_FINAL_REPORT.md) · [Illustrated report](output/pdf/SolventIQ-Phase-4BCD.pdf) · [Installation](reports/phase_4bcd/INSTALLATION_GUIDE.md) · [User guide](reports/phase_4bcd/USER_GUIDE.md) · [Verification](reports/phase_4bcd/REPRODUCING.md) · [Learning guide](learning/PHASE_4BCD_GUIDE.md)

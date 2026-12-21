@@ -1,5 +1,11 @@
 # SolventIQ | local campaign state
 
+## Workbench 0.4.2 • Phase 4E–4F
+
+[Qualification and limits](reports/phase_4f/PHASE_4EF_FINAL_REPORT.md) · [Illustrated PDF](output/pdf/SolventIQ-Phase-4EF.pdf) · [Install locally](reports/phase_4f/INSTALLATION_GUIDE.md) · [Learning guide](learning/phase_4ef/GUIDE.md)
+
+Local Linux candidate for measured-data review. Adds measured mixture and ideal fusion calculations. Molecular research models remain isolated. No external release or prospective qualification.
+
 ## 21 December 2026 • Workbench 0.4.1 • phase-4bcd
 
 [Current decision](reports/phase_4bcd/PHASE_4BCD_FINAL_REPORT.md) · [Run locally](reports/phase_4bcd/INSTALLATION_GUIDE.md) · [Evidence check](reports/phase_4bcd/REPRODUCING.md). Prior state entries are retained chronologically within their original sections.
@@ -53,3 +59,6 @@ Public SolProp external run reproduced twice. Decision set screening retained to
 
 ## EF7 • 21 December 2026
 COSMO-SAC 2010 composition solve verified on 1317 retrospective DSC and surface cases.
+
+## EF8 • 21 December 2026
+Internal Linux 0.4.2 candidate. Final 93 tests per mode. Full scope and remaining restrictions in reports/phase_4f/PHASE_4EF_FINAL_REPORT.md.

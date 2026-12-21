@@ -1,0 +1,13 @@
+workspace,implemented,evidence,class,limit
+Projects,new revision and reopen,package-test.log,verified locally,no cross-platform certification
+Experimental data,CSV worksheet JSON mapping and row review,package-test.log and final-check.log,measured or simulated,user confirms identity and form
+Settings,two versioned profiles with import and rollback,study-ui.log and corruption tests,verified locally,embedded selectors only
+Solubility analysis,measured points and both local interpolation laws,package-test.log,interpolated,extrapolation barred from balances
+Solvent comparison,point Pareto results plus exclusions and inventory,screens/comparison.png,derived,no calibrated candidate confidence
+Crystallization,point and supplied simultaneous box plus maximum charge,worksheet and balance checks,derived,no kinetic yield
+Mixture and fusion,101 point profile plus measured knots and limits,study-ui.log,interpolated,one temperature and confirmed single phase
+Mixture and fusion,constant heat capacity ideal reference,closed form regression,derived,no solvent ranking
+Experimental planning,evidence gaps and confirmation checklist,screens/planning.png,review only,no adaptive recommendation
+Reports,PDF JSON source hashes and .siq backup,package-test.log and study-ui.log,local export,plaintext
+ML predictions,research CLI only,private.sha256,experimental,not available in Workbench
+Uncertainty,entered simultaneous bounds and checks,tests and GUI,derived,no automatic confidence level

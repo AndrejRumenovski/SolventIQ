@@ -1,0 +1,30 @@
+model,implementation,training,inference,numerical_check,scientific_validation,competitive_result,availability,distribution,status
+local-logx/1,complete,adjacent anchors,yes,CLI GUI worksheet,bracket only,numerical parity,default,local only,VERIFIED AND SUPPORTED
+local-reciprocal-logx/1,complete,adjacent anchors,yes,CLI GUI worksheet,bracket only,numerical parity,optional,local only,VERIFIED AND SUPPORTED
+OLS-T and OLS-inverse/1,complete,local least squares,yes,fit residual regression,diagnostic only,NA,diagnostic,local only,VERIFIED AND SUPPORTED
+cooling and envelope/1,complete,none,yes,corner and balance checks,conditional arithmetic,worksheet parity,integrated,local only,VERIFIED AND SUPPORTED
+measured-segment/1,complete,measured knots,yes,reversal and bounds,known series only,NA,integrated,local only,VERIFIED AND SUPPORTED
+ideal-fusion/1,complete,none,yes,closed form,ideal reference only,NA,integrated,local only,VERIFIED AND SUPPORTED
+SIQ2 extended and blend,archived,completed,yes,trace replay,blind misses,FastSolv lower,restricted,hold,FAILED SCIENTIFIC VALIDATION
+BCD1 G19,archived,completed,yes,checkpoint,blind misses,no win,restricted,hold,FAILED SCIENTIFIC VALIDATION
+SIQ2 GNN and boosting,archived,completed,yes,historical,blind misses,no win,restricted,hold,FAILED SCIENTIFIC VALIDATION
+SIQ2 GP,complete,fixed covariance,yes,replay,broad misses,weaker historical,restricted,hold,FAILED SCIENTIFIC VALIDATION
+nearest offset affine and sharp,controls,local,yes,archived,conditional only,no decisive win,restricted,hold,EXPERIMENTAL
+BCD1 half,control,local,yes,replay,limited cohorts,reference,restricted,hold,EXPERIMENTAL
+P3 pair and list,archived,completed,yes,archived,historical,no clear win,restricted,hold,EXPERIMENTAL
+SIQ2 phase1 and RK,archived,completed,yes,replay,miss endpoint gates,control,restricted,hold,FAILED SCIENTIFIC VALIDATION
+BCD1 spline,complete,local anchors,yes,replay,interiors required,beats EF net,restricted,hold,EXPERIMENTAL
+SIQ2 physical residual,archived,completed,yes,replay,DSC only,inconclusive,restricted,hold,EXPERIMENTAL
+EF1 plain,complete,3 seeds,yes,independent forward,blind misses,FastSolv lower,restricted,hold,FAILED SCIENTIFIC VALIDATION
+EF1 mse huber l1 balanced,complete,3 seeds each,yes,exact reload,development only,not selected,restricted,hold,SUPERSEDED
+EF1 rank and contrast,complete,3 seeds each,yes,exact reload,raw invalid and wide,improved hit retrospectively,restricted,hold,EXPERIMENTAL
+EF1 GP half adaptive,complete,local,yes,bootstrap recheck,wide intervals,no definitive external win,restricted,hold,EXPERIMENTAL
+EF1 dsc_control residual joint,complete,3 seeds each,yes,exact reload,conditional only,joint lower point,restricted,hold,EXPERIMENTAL
+EF1 surface_control and plus,complete,3 seeds each,yes,area and reload,macro worsens,unresolved,restricted,hold,EXPERIMENTAL
+EF1 binary,complete,3 seeds,yes,endpoint and replay,misses goals,worse than control,restricted,hold,FAILED SCIENTIFIC VALIDATION
+EF5 decision sets,complete,calibration,yes,first tie test,miss utility,NA,restricted,hold,FAILED SCIENTIFIC VALIDATION
+Hsieh and refit 2010,binary roots,external coefficients,yes,independent log iteration,phase unresolved,similar joint,restricted,hold,EXPERIMENTAL
+NRTL UNIQUAC original UNIFAC,equation only,caller supplied,yes,liquid references,no verified tables,NA,restricted,hold,BLOCKED BY EXTERNAL EVIDENCE
+Apelblat SIQ2,retrospective,local,yes,archived,narrow temperature span,unresolved,restricted,hold,EXPERIMENTAL
+PC-SAFT FeOs,probe,external,yes,byte replay,missing pairs,limited,external,hold,BLOCKED BY EXTERNAL EVIDENCE
+FastSolv and SolProp,external checkpoint,external,yes,strict loads,exposure unknown,see comparison,external,hold,BLOCKED BY EXTERNAL EVIDENCE

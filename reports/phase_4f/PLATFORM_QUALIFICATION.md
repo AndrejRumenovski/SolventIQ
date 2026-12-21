@@ -1,0 +1,7 @@
+# Platform record
+
+Local Linux x86-64, Ubuntu 26.04.1, Ryzen 5 5600G, Rust 1.97, Xvfb 1350 × 875 using software rendering. The local tar archive is target/phase_4ef/SolventIQ-Workbench-linux-x86_64.tar.gz. [Outer SHA-256](../../benchmarks/phase_4e/package.sha256). A second assembly from the same release executable and source notices matched byte for byte. Its 417 internal digests pass. Device and path differences across independent compilations can change the executable hash. No claim of bit identity across build hosts.
+
+Extraction, synthetic startup, mapped import, report checks, backup, restoration and CLI/GUI agreement were exercised offline without a remote service. The unpacked application needs local graphics and system libraries. Staged removal of a temporary application left project hashes intact. This tests portable installation and removal. No operating-system installer, package-manager integration or isolated disconnected-network certification. Keep the executable out of public folders. See [steps](INSTALLATION_GUIDE.md).
+
+Only x86_64-unknown-linux-gnu is installed. No Windows native runner, MinGW linker or Wine was present. No Windows binary, install, graphics or PDF execution claim. On an authorized Windows runner build the pinned Workbench with native MSVC, recheck licenses, ACLs, long paths and invalid path handling, then replay both curves and the study, compare JSON and PDF numbers, test backup, corrupt file recovery and uninstall. Repeat on Linux hardware graphics, HiDPI, Wayland and office file variants before a supported release.

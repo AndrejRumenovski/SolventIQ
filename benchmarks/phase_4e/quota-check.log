@@ -1,0 +1,72 @@
+=== workbench/Cargo.toml ===
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.28s
+    Finished `release` profile [optimized] target(s) in 0.19s
+    Finished `release` profile [optimized] target(s) in 0.14s
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_workbench-1cc5fb0cb13b50c1)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_workbench-061bd1318ad6c939)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ef.rs (target/4bcd-clean/release/deps/ef-9938afbfd3425de2)
+
+running 5 tests
+test profiles_fail_closed ... ok
+test point_and_box ... ok
+test interpolation_symmetry_and_ideal ... ok
+test backup_and_stale_export ... ok
+test context_and_constraints ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/qualification.rs (target/4bcd-clean/release/deps/qualification-ca719fc0f75732bf)
+
+running 14 tests
+test links ... ok
+test mapping ... ok
+test frozen_equivalence ... ok
+test evidence_gates_and_conversions ... ok
+test joint_inventory_is_distinct_from_point_feasibility ... ok
+test prevent_hidden_origin_and_duplicate_json ... ok
+test report_escaping ... ok
+test export_replay ... FAILED
+test profiles_roundtrip_reject_and_rollback ... FAILED
+test snapshots ... FAILED
+test restrictions ... ok
+test invalid_rows_never_create_balances ... ok
+test mass_property ... ok
+test coverage_limit ... ok
+
+failures:
+
+---- export_replay stdout ----
+
+thread 'export_replay' (255291) panicked at tests/qualification.rs:181:40:
+called `Result::unwrap()` on an `Err` value: Disk quota exceeded (os error 122)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- profiles_roundtrip_reject_and_rollback stdout ----
+
+thread 'profiles_roundtrip_reject_and_rollback' (255299) panicked at tests/qualification.rs:236:77:
+called `Result::unwrap()` on an `Err` value: Disk quota exceeded (os error 122)
+
+---- snapshots stdout ----
+
+thread 'snapshots' (255302) panicked at tests/qualification.rs:141:63:
+called `Result::unwrap()` on an `Err` value: Disk quota exceeded (os error 122)
+
+
+failures:
+    export_replay
+    profiles_roundtrip_reject_and_rollback
+    snapshots
+
+test result: FAILED. 11 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+error: test failed, to rerun pass `--test qualification`

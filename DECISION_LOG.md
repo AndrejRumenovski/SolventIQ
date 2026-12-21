@@ -57,3 +57,6 @@ Preserve approximate molar comparison separately. Test archived Hsieh refit as a
 
 ### EF7
 Keep all molecular and equilibrium research predictors isolated from production until phase and external validation.
+
+### EF8
+Preserve original gates. No commercial clearance or autonomous solvent recommendations. Twenty missing upstream license documents covered by pinned source texts. Legal review remains open.

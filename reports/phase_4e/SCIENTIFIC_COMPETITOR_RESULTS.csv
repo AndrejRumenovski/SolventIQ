@@ -1,0 +1,29 @@
+capability,direction,phase_4bcd,phase_4ef,groups,population,uncertainty_95,matched_competitor,competitor_result,verdict,gate,product,absolute_improvement,relative_improvement_pct
+Blind MAE <.50,min,.7249568,.7525145,247,24129 SIQ2 plain,delta [-.00895 +.06566],extended,.724957,retains control,FAIL,restricted,-0.0275577,-3.801
+Broad one reference MAE <.40,min,.4508946,.4108680,203,2367 GP triplets locked,delta [-.05525 -.02540],blend GP,.450895,better historical,FAIL,restricted,0.0400266,8.877
+Broad contrast GP secondary,min,.4508946,.3991744,203,2367 GP triplets,absolute [.35635 .44329],blend GP,.450895,better historical,secondary only,restricted,0.0517202,11.471
+Broad adaptive contrast secondary,min,.4508946,.3972262,203,2367 triplets,absolute [.35423 .44137],blend GP,.450895,better historical,secondary only,restricted,0.0536684,11.903
+Broad best hit locked,max,.5500634,.6303338,203,2367 GP triplets,delta [.04727 .11553],blend GP,.550063,better historical,no prospective test,restricted,0.0802704,14.593
+Ranking GP best hit secondary,max,.5500634,.6556823,203,2367 GP triplets,delta [.06378 .15022],blend GP,.550063,better historical,no prospective test,restricted,0.1056189,19.201
+Ten anchors MAE,min,.1905881,.1697716,33,258 fixed contrast half,delta [-.04387 .00425],half,.190588,unresolved,secondary only,restricted,0.0208165,10.922
+Ten anchors hit,max,.7286822,.7868217,33,258 fixed contrast half,delta [-.00781 .12548],half,.728682,unresolved,secondary only,restricted,0.0581395,7.979
+DSC joint MAE,min,.5134549,.4717096,86,9238 DSC gate,delta [-.09952 .02056],old residual,.513455,unresolved,secondary only,restricted,0.0417453,8.130
+COSMO3 refit MAE,min,NA,.3418754,31,1317 DSC and both surfaces,vs joint [-.07796 .09103],joint thermal,.333936,unresolved,secondary only,restricted,NA,NA
+Mole endpoint MAE <.15,min,.1909947,.2258835,36,5459 interiors,delta [-.00699 .08075],phase 1,.190995,worse point,FAIL,restricted,-0.0348888,-18.267
+Mass endpoint MAE <.15,min,.2038593,.2196967,41,10544 interiors,delta [-.02867 .06912],RK,.203859,worse point,FAIL,restricted,-0.0158374,-7.769
+Mole recall >.70,max,.6294326,.2411348,36,564 positives,absolute [.10188 .54373],phase 1,.629433,worse point,FAIL,restricted,-0.3882978,-61.690
+Mole precision >=.50,max,.4047891,.2098765,36,648 alerts vs 877,absolute [.07087 .47917],phase 1,.404789,worse point,FAIL,restricted,-0.1949126,-48.152
+Mass recall >.70,max,.3290113,.4197731,41,617 positives,absolute [.19524 .77236],RK,.329011,better point,FAIL,restricted,0.0907618,27.586
+Mass precision >=.50,max,.3258427,.3653032,41,709 alerts vs 623,absolute [.11233 .48455],RK,.325843,better point,FAIL,restricted,0.0394605,12.110
+Mole two interiors MAE,min,.0503708,.0679485,36,3978 hidden,delta [.00255 .03038],spline,.050371,control better,secondary only,segment only,-0.0175777,-34.897
+Mass two interiors MAE,min,.0661459,.0729120,39,7967 hidden,delta [-.00183 .01843],spline,.066146,unresolved,secondary only,segment only,-0.0067661,-10.229
+Historical simultaneous >=.90,max,.9006623,.9006623,151,665 cold series width .54864,absolute [.84768 .94056],direct T,.900662,replay,width unapproved,no calibrated interval,0.0000000,0.000
+Invalid optimistic <.05 unchanged,min,.0746269,.0746269,160,201 selections 237 menus,BCD [.04166 .11053],highest,.074627,replay,FAIL,no policy,0.0000000,0.000
+Full box valid retention >=.90,max,.8148148,.8148148,160,189 feasible 237 menus,absolute [.75000 .87234],highest,.814815,replay,FAIL,user box arithmetic only,0.0000000,0.000
+Half margin optimistic invalid,min,.0746269,.0466321,160,193 selections 237 menus,absolute [.02174 .07656],unpadded,.074627,partial protection,not robust,no policy,0.0279948,37.513
+Half margin exact retention,max,.8148148,.9153439,160,189 feasible 237 menus,absolute [.875 .95327],full box,.814815,weaker safety assumption,not robust,no policy,0.1005291,12.338
+Second check hit delta,max,-.0042194,-.0042194,160,237 menus different adaptive arm,vs highest [-.01364 0],highest,171 of 237,no practical gain,FAIL,no policy,0.0000000,NA
+FastSolv compatible MAE,min,.6978037,.7401763,217,21037 matched plain,vs FastSolv [.22269 .43513],FastSolv,.417827,external lower,exposure unequal,restricted,-0.0423726,-6.072
+FastSolv outside v1 MAE,min,.6861133,.7454187,115,10111 matched plain,vs FastSolv [-.02156 .22986],FastSolv,.647185,unresolved,exposure unknown,restricted,-0.0593054,-8.644
+Adapted outside v1 MAE,min,NA,.3025751,88,831 matched contrast GP,vs external [-.04920 .01769],FastSolv plus GP,.317118,unresolved,exploratory,restricted,NA,NA
+Matched worksheet,max,NA,NA,0,4 synthetic balances,numerical agreement to 1e-11,Calc,agrees,parity,arithmetic pass,integrated,NA,NA

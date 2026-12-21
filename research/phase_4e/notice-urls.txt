@@ -1,0 +1,8 @@
+data/raw/phase_4e/notices/8271551172eb6fa4cba47369aedd93790c623df9-LICENSE-MIT https://raw.githubusercontent.com/aclysma/profiling/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-MIT
+data/raw/phase_4e/notices/8271551172eb6fa4cba47369aedd93790c623df9-LICENSE-APACHE https://raw.githubusercontent.com/aclysma/profiling/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-APACHE
+data/raw/phase_4e/notices/ea503e8d5fb6d73c6030e6191ce738cd3bf3433e-LICENSE https://raw.githubusercontent.com/brendanzab/gl-rs/ea503e8d5fb6d73c6030e6191ce738cd3bf3433e/LICENSE
+data/raw/phase_4e/notices/f150967b1c44ae888e6676f93f639ebc82771bdc-LICENSE https://raw.githubusercontent.com/brendanzab/gl-rs/f150967b1c44ae888e6676f93f639ebc82771bdc/LICENSE
+data/raw/phase_4e/notices/af96e0373c18477b77236e2bfc89735af007b1c2-LICENSE-MIT https://raw.githubusercontent.com/emilk/egui/af96e0373c18477b77236e2bfc89735af007b1c2/LICENSE-MIT
+data/raw/phase_4e/notices/af96e0373c18477b77236e2bfc89735af007b1c2-LICENSE-APACHE https://raw.githubusercontent.com/emilk/egui/af96e0373c18477b77236e2bfc89735af007b1c2/LICENSE-APACHE
+data/raw/phase_4e/notices/5e433072333ad068649ed31986ded1a0e2c7bd79-LICENSE-MIT https://raw.githubusercontent.com/kent-tokyo/chematic/5e433072333ad068649ed31986ded1a0e2c7bd79/LICENSE-MIT
+data/raw/phase_4e/notices/5e433072333ad068649ed31986ded1a0e2c7bd79-LICENSE-APACHE https://raw.githubusercontent.com/kent-tokyo/chematic/5e433072333ad068649ed31986ded1a0e2c7bd79/LICENSE-APACHE

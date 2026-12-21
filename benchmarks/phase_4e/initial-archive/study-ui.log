@@ -1,0 +1,4 @@
+DERIVED ideal x cold 1.64197050e-2, hot 6.63205990e-2. Reference only, no activity correction.
+INTERPOLATED
+Review-20261221-192328-672160350    analysis_us=1223   save_us=212   reports_us=843
+Study, reports, profile, backup, GUI restart and CLI parity passed at /tmp/tmp.7KPrP5QyWJ

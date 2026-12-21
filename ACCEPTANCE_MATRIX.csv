@@ -6,3 +6,4 @@ EF4,mathematical calculations only,internal test,workbench/tests/ef.rs
 EF5,workbench,internal Linux,benchmarks/phase_4e/package-test.log
 EF6,shortlist utility,failed,benchmarks/phase_4e/sets.csv
 EF7,physical prediction,conditional and retrospective,benchmarks/phase_4e/equilibrium.csv
+EF8,production ML,no qualified entrant,reports/phase_4f/ACCEPTANCE_GATE_MATRIX.csv

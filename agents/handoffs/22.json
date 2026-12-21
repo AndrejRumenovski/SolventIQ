@@ -3,7 +3,7 @@
   "responsibilities": [
     "Phase 4EF sole lead"
   ],
-  "status": "EF7",
+  "status": "local verification completed with external and scientific gates open",
   "completed": [
     "branch phase-4ef from e530b6c",
     "EF1",
@@ -12,25 +12,52 @@
     "EF4",
     "EF5",
     "EF6",
-    "EF7"
+    "EF7",
+    "EF8"
   ],
-  "sources": [],
+  "sources": [
+    "https://archive.researchdata.leeds.ac.uk/323/",
+    "https://archive.researchdata.leeds.ac.uk/993/",
+    "https://archive.researchdata.leeds.ac.uk/270/",
+    "https://zenodo.org/records/3686213",
+    "https://zenodo.org/records/20672192",
+    "https://zenodo.org/records/13943074",
+    "https://zenodo.org/records/22648301",
+    "https://zenodo.org/records/18660057",
+    "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=928356",
+    "https://github.com/fhvermei/SolProp_ML",
+    "https://www.nature.com/articles/s41467-025-62717-7"
+  ],
   "files": [
     "reports/phase_4e",
     "reports/phase_4f",
     "benchmarks/phase_4e",
     "experiments/phase_4e",
-    "scripts/phase_4ef"
+    "scripts/phase_4ef",
+    "workbench",
+    "crates/review",
+    "crates/thermodynamics",
+    "research/phase_4e",
+    "learning/phase_4ef",
+    "output/pdf/SolventIQ-Phase-4EF.pdf"
   ],
-  "findings": [],
+  "findings": [
+    "93 tests per mode",
+    "Locked one reference .41087 and secondary contrast .39917",
+    "COSMO3 .34188 on 31 special groups",
+    "No predictive release gate qualified"
+  ],
   "unresolved": [
-    "scientific and product qualification"
+    "custody and prospective validation",
+    "joint errors and phase evidence",
+    "commercial approvals",
+    "Windows and security review"
   ],
   "dependencies": [
-    "local source archives"
+    "local raw cache and prior traces",
+    "Linux CPU and reference environments"
   ],
   "next_actions": [
-    "baseline replay",
-    "failure analysis"
+    "Follow reports/phase_4f/PHASE_5_READINESS.md under separate authorization"
   ]
 }

@@ -13,3 +13,4 @@ EF4,segment and fusion,review,workbench/src/study.rs
 EF5,all 63 seed fits,replayed,benchmarks/phase_4e/private.sha256
 EF6,GP decision sets,experimental,benchmarks/phase_4e/sets.csv
 EF7,COSMO3 refit,experimental,benchmarks/phase_4e/equilibrium.csv
+EF8,registry,measured only,reports/phase_4f/MODEL_COMPLETENESS_MATRIX.csv

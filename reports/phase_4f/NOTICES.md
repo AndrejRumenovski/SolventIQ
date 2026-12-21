@@ -1,0 +1,3 @@
+# Notices for internal Linux evaluation
+
+See dependencies.csv for the target graph including build dependencies. The notices folder includes available crate license and notice files. For twenty packages that omit the root license from their crate archives, notice-sources.txt records the Cargo source commit. The pinned upstream license locations are in notice-urls.txt. See THIRD_PARTY_NOTICES.md for additional review requirements. File presence is a mechanical check only. Review all upstream obligations including font licenses, copyright notices and generated bindings before distribution. No external release is authorized.

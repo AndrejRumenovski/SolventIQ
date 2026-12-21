@@ -1,0 +1,16 @@
+alternative,workload,evidence,conclusion,condition_for_valid_trial
+FastSolv,blind log x,21037 common rows .41783 vs .74018,external lower with exposure unequal,escrow prior-free structures and conversions
+FastSolv,one-reference GP,831 outside screen .31712 vs .30258,unresolved,common adapter on hidden campaigns
+SolProp ML,ambient log molar,1289 rows 1.3455 vs .7073 extended,approximation only,saturated solution volumes and matched temperature
+FeOs,PC-SAFT,104 rows sensitivity .22476 vs ideal .32260,no general verdict,matched parameters and phase checks
+StericX,geometry,replayed molecular volume probe,no prediction verdict,matched geometry and conformer weights
+LibreOffice Calc,measured cooling,4 synthetic balances agree,numerical parity,human crossover and comparable reports
+DWSIM Premium+,solid equilibrium,product documentation,blocked,licensed solid model and full directional parameter set
+BIOVIA COSMOquick,screening,product documentation,blocked,authorized profile library and export
+BIOVIA COSMOtherm,activity and SLE,product documentation,blocked,licensed QM and parameter files
+SCM COSMO-RS,activities,product documentation,blocked,licensed profiles and version
+HSPiP,compatibility,method differs,incomparable,shared compatibility labels and license
+ASKCOS,hosted solubility,SolProp local reference only,no hosted test,no confidential uploads
+Aspen Plus,process modeling,product documentation,blocked,license and identical property package
+Dynochem,kinetics and process,product documentation,blocked,license and experimental kinetic model
+Solvmate,solvent ranking,BigSolDB training example,exposure and execution unresolved,authorized standalone artifact with exposure manifest

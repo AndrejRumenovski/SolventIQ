@@ -1,0 +1,10 @@
+name,wall_ms,peak_KiB,scope,numerical_check,performance_verdict
+FastSolv,201090,1478476,external replay with descriptor cache and overlap scoring,predictions identical,unequal scope
+SolProp,91420,694244,1802 rows incl strict reload and repeat,second run identical,unequal scope
+SolProp repeat,86400,695100,1802 rows incl transfer check,first 16 repeat exact,unequal scope
+FeOs,400,NA,development sensitivity,byte identical,unequal scope
+StericX,600,NA,volume probe,byte identical,unequal scope
+Calc,480.764,NA,5 warm spreadsheet processes,4 balances,unequal reports
+Workbench worksheet control,7.486,NA,5 warm CLI synthetic processes,4 balances,unequal reports
+Workbench 0.4.1,265.364158,103264,20000 rows matched median,identical default data,reference
+Workbench 0.4.2,268.504505,103252,20000 rows matched median,identical default data,1.18 percent slower

@@ -17,3 +17,4 @@ EF4,new equations,numerical fixtures,crates/thermodynamics/src/excess.rs
 EF5,clean archive,passed,benchmarks/phase_4e/clean-build.log
 EF6,decision sets,no practical pass,benchmarks/phase_4e/sets.csv
 EF7,COSMO3 roots,verified numerically,benchmarks/phase_4e/roots.log
+EF8,combined checks,verified,benchmarks/phase_4e/final-replay.log

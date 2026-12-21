@@ -1,0 +1,17 @@
+asset,reference,version_or_source,terms,local_use,external_disposition
+Workbench Rust graph,research/phase_4e/dependencies.csv,0.4.2,per crate SPDX,local build,review obligations
+Upstream root notices,research/phase_4e/notice-urls.txt,5 Cargo source revisions,MIT or Apache as specified,8 pinned files for 20 crates,review copyright and embedded resources
+roots,https://docs.rs/roots/latest/roots/,0.0.8,BSD-2-Clause,Rust thermodynamic dependency,retain notice
+BigSolDB,https://zenodo.org/records/22648301,2.2,see original manifest and underlying papers,research only,no weights or data authorized
+MixtureSolDB,https://zenodo.org/records/18660057,v3,see original manifest and underlying papers,research only,no weights or data authorized
+Camacho et al,https://doi.org/10.5518/336,Leeds 323,CC BY 4.0,attributed case,review attribution
+Kaskiewicz et al,https://doi.org/10.5518/1172,Leeds 993,CC BY 4.0,replicate diagnostics,review attribution
+Rosbottom et al,https://doi.org/10.5518/223,Leeds 270,CC BY 4.0,preserved only,no phase label transfer
+BNNLab,https://zenodo.org/records/3686213,1.0,other-open upstream rights unresolved,audit only,no training or shipment
+Kim and Kwon,https://zenodo.org/records/20672192,record 20672192,CC BY 4.0,profile and parameter research,hold for attribution and refit provenance
+FastSolv,https://zenodo.org/records/13943074,4 checkpoints MIT record,MIT and upstream data review,external comparison,no shipping
+SolProp ML,https://github.com/fhvermei/SolProp_ML,conda 1.2 py_1,CC BY 4.0 README,external comparison only,check all upstream restrictions
+chemprop_solvation,https://api.anaconda.org/package/fhvermei/chemprop_solvation,0.0.3 py_0,upstream review required,external comparison,no shipping
+FeOs and StericX,research/phase_2/methods.md,retained probes,parameter provenance separate,external probes,no shipping
+Historical sources,reports/phase_4bcd/DATA_RIGHTS_REGISTER.csv,inherited,source specific,research as documented,no change in rights
+All EF model files,benchmarks/phase_4e/private.sha256,EF1 and EF6,derived rights unresolved,private fitting and verification,excluded from archive

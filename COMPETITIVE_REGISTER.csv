@@ -12,3 +12,4 @@ EF4,FeOs and StericX,matched,benchmarks/phase_4e/probes.log
 EF5,FastSolv plus GP,historical,benchmarks/phase_4e/conditioned.csv
 EF6,SolProp ML,approximate only,benchmarks/phase_4e/ambient.csv
 EF7,public COSMO3,numerical only,benchmarks/phase_4e/cosmo.csv
+EF8,matched and blocked tasks,assessed,reports/phase_4e/COMPETITIVE_SUPERIORITY_MATRIX.csv

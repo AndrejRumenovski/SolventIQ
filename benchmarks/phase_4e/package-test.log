@@ -1,15 +1,15 @@
 SolventIQ-Workbench-linux-x86_64.tar.gz: OK
-5a6a09f21e3a8157065483695f5adb929e9952643db40ab361a7c6192d54f0a1  SolventIQ-Workbench-linux-x86_64.tar.gz
-  376 SHA256SUMS
-   20 notices/unresolved.txt
-  396 total
+4bd33ad8034fa4c7fd95220da4fc7e1420433dcffdc8a2e70f368acb292e1710  SolventIQ-Workbench-linux-x86_64.tar.gz
+  417 SHA256SUMS
+    0 notices/unresolved.txt
+  417 total
 25dc87d36391fe27adcb24b210ae779b126485863e670c70428b3614954d44e2  solventiq-workbench
-Review-20261221-192332-031276614    analysis_us=860   save_us=145   reports_us=689
-Verified mapped import, new project, export, reopen and GUI/CLI equality in /tmp/tmp.kb9jI3mmbl
-Review-20261221-192350-065227395    analysis_us=922   save_us=149   reports_us=716
-Verified mapped import, new project, export, reopen and GUI/CLI equality in /tmp/tmp.uV1nR8ztAz
-Review-20261221-192336-305581171.json local-logx/1 0.00806225774829855 3.4963806122448977 PDF and JSON verified
-Review-20261221-192331-052692751.json local-logx/1 0.00806225774829855 3.4963806122448977 PDF and JSON verified
-Review-20261221-192354-006317814.json local-reciprocal-logx/1 0.008201001978647593 3.4963806122448977 PDF and JSON verified
-Review-20261221-192349-088406437.json local-reciprocal-logx/1 0.008201001978647593 3.4963806122448977 PDF and JSON verified
-/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/package-check.OaGrRN2B
+Review-20261221-194505-808690862    analysis_us=1060   save_us=229   reports_us=959
+Verified mapped import, new project, export, reopen and GUI/CLI equality in /tmp/tmp.Licc6qctSK
+Review-20261221-194523-292310988    analysis_us=1061   save_us=157   reports_us=993
+Verified mapped import, new project, export, reopen and GUI/CLI equality in /tmp/tmp.h2jtlZpobA
+Review-20261221-194509-736960163.json local-logx/1 0.00806225774829855 3.4963806122448977 PDF and JSON verified
+Review-20261221-194504-827075417.json local-logx/1 0.00806225774829855 3.4963806122448977 PDF and JSON verified
+Review-20261221-194527-232584489.json local-reciprocal-logx/1 0.008201001978647593 3.4963806122448977 PDF and JSON verified
+Review-20261221-194522-311788829.json local-reciprocal-logx/1 0.008201001978647593 3.4963806122448977 PDF and JSON verified
+/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/package-check.gtHYScIN
