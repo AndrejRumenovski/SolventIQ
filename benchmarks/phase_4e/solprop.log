@@ -1,0 +1,15 @@
+strict 40 CPU models s 0.45950809600071807
+rows 1802
+prediction s 78.96639163600048
+repeat max 0.0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:31.42
+	Maximum resident set size (kbytes): 694244
+	Exit status: 0
+strict 40 CPU models s 0.40658713699849613
+rows 1802
+prediction s 77.99341023899979
+repeat max 0.0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:26.40
+	Maximum resident set size (kbytes): 695100
+	Exit status: 0
+First and second external traces match. Second run checked transfer relation.

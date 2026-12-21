@@ -10,3 +10,7 @@ Kaskiewicz_JCG_Paper_Deposited_Data.xlsx	https://archive.researchdata.leeds.ac.u
 Data_Description.txt	https://archive.researchdata.leeds.ac.uk/993/2/Data_Description.txt
 bnn.json	https://zenodo.org/api/records/3686213
 bnn.zip	https://zenodo.org/api/records/3686213/files/BNNLab/Solubility_data-1.0.zip/content
+solprop-conda.json	https://api.anaconda.org/package/fhvermei/solprop_ml
+solprop_ml-1.2-py_1.tar.bz2	https://conda.anaconda.org/fhvermei/noarch/solprop_ml-1.2-py_1.tar.bz2
+chemprop-conda.json	https://api.anaconda.org/package/fhvermei/chemprop_solvation
+chemprop_solvation-0.0.3-py_0.tar.bz2	https://conda.anaconda.org/fhvermei/noarch/chemprop_solvation-0.0.3-py_0.tar.bz2

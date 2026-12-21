@@ -15,3 +15,4 @@ EF2,twelve development arms,trained,benchmarks/phase_4e/dev.csv
 EF3,EF1 refit and stress,completed,benchmarks/phase_4e/menus.csv
 EF4,new equations,numerical fixtures,crates/thermodynamics/src/excess.rs
 EF5,clean archive,passed,benchmarks/phase_4e/clean-build.log
+EF6,decision sets,no practical pass,benchmarks/phase_4e/sets.csv

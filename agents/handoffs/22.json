@@ -3,14 +3,15 @@
   "responsibilities": [
     "Phase 4EF sole lead"
   ],
-  "status": "EF5",
+  "status": "EF6",
   "completed": [
     "branch phase-4ef from e530b6c",
     "EF1",
     "EF2",
     "EF3",
     "EF4",
-    "EF5"
+    "EF5",
+    "EF6"
   ],
   "sources": [],
   "files": [

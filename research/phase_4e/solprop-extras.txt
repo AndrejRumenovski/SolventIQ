@@ -1,0 +1,14 @@
+contourpy==1.4.0
+coolprop==8.1.0
+cycler==0.12.1
+descriptastorus==2.8.0
+dill==0.4.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+matplotlib-inline==0.2.2
+multiprocess==0.70.19
+pandas-flavor==0.8.1
+pyparsing==3.3.4
+tensorboardx==2.6.5
+xarray==2026.12.0

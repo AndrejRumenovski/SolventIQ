@@ -47,3 +47,6 @@ Workbench 0.4.2 adds bounded measured profiles and ideal solid references to rev
 
 ## EF5 • 21 December 2026
 Clean Linux release, 90 tests per profile and byte-identical retraining verified. See benchmarks/phase_4e/clean-replay.log.
+
+## EF6 • 21 December 2026
+Public SolProp external run reproduced twice. Decision set screening retained too many candidates.

@@ -15,3 +15,7 @@ The dev winner is plain. Use all three seeds with no reweighting at epoch 20. Te
 ## EF5 diagnostic after seeing retrospective errors
 
 Can decision sets remain useful when concentration intervals are too wide? On the same exposed three and six query panels, for each k and each of the four GP priors freeze a calibration score equal to the predicted log gap between the forecast leader and the first measured maximum. Calibrate the maximum over all panels per calibration component at the same 90% finite-sample rank. Keep every candidate inside this gap inclusive. Require ≥90% group inclusion and at least half of candidates removed on average for exploratory utility. Report all sizes, singleton accuracy and exclusions. No adjustment to the registered concentration gate and no model selection. Independently resample binary endpoint confusion counts by group. These checks use no new labels.
+
+## EF6 secondary physical diagnostic
+
+The archived 20672192 refit has compatible COSMO3 exchange coefficients. Before solving, freeze both published Hsieh defaults and the deposited refit on exact singleton surface matches with the same DSC gate. Compare ideal vs infinite-dilution log x approximation and count invalid x on historical fold zero, keeping development and calibration separate. Also evaluate equilibrium mismatch at measured x as a distinct diagnostic. Use no fitting, no default missing species, no dispersion extension and no acceptance decision. Missing or unphysical cases are abstentions. Compare the ideal baseline on the same accepted subset.

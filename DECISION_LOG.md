@@ -51,3 +51,6 @@ Keep excess models research-only. Restrict portable model selection to exact emb
 
 ### EF5
 Retain CPU and measured calculations. Check calibrated candidate sets as a post hoc diagnostic without modifying any acceptance criterion.
+
+### EF6
+Preserve approximate molar comparison separately. Test archived Hsieh refit as a secondary physical sensitivity.
