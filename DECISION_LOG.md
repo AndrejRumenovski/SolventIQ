@@ -28,3 +28,6 @@ The initial Leeds reader imposed an extra monotonicity test that rejected two pa
 
 ### Frozen diagnostics before the additional comparisons
 The locally weighted arm uses the non-shared kernel (k−0.42) to power eight, normalized, falling back to the offset at zero weight. Half blends use raw estimates before the historical −1e−10 cap. Compare to Gaussian and nearest. Interpolate interior residuals with the endpoint-zero Brownian bridge (equivalent to segments) and a cubic spline with zero natural end curvature. Add an excess-shape one-anchor control. Do not tune on the tables. Also test first plus second estimated recovery, first plus minimum gross and alternate with the largest cold-curve disagreement, checking the same count of candidates. Charge two endpoints per check as a sensitivity. Exposure is retrospective throughout.
+
+### 4D secondary diagnostic
+Before computing external decision metrics, use every historical zero-reference, three-query panel with all three rows supported in its exposure stratum. Report total panels lost. Compare FastSolv to extended and the locked G19 without refitting. No cap or imputation. Use first maximum, include top two and regret, resample whole components for paired differences. These secondary diagnostics are exploratory because the aggregate external MAEs are known.

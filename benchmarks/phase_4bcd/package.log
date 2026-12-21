@@ -1,0 +1,9 @@
+f53917c27fee9aa35fef9a21012aab2b07b22edb2855a1c1a3a8268e4dd80b43  /run/media/andrej-rumenovski/New Volume/Code/SolventIQ/target/4bcd-clean/release/solventiq-workbench
+Review-20261221-181429-655404877    analysis_us=886   save_us=179346   reports_us=241818
+d8b06eeba7be3fbe332f19de840b22ac1e5536439b8eb46d650d9afaa67eba29  SolventIQ-Workbench-linux-x86_64.tar.gz
+SolventIQ-Workbench-linux-x86_64.tar.gz: OK
+  378 SHA256SUMS
+   20 notices/unresolved.txt
+  398 total
+Review-20261221-181451-434506382    analysis_us=839   save_us=155   reports_us=689
+Verified mapped import, new project, export, reopen and GUI/CLI equality in /tmp/tmp.8oVenhr6aH
