@@ -1,0 +1,10 @@
+4A manifest verified at bd682fe
+Pinned payload hashes and frozen evaluation protocol match.
+benchmarks/phase_2/acquired.sha256
+benchmarks/phase_2/archive.sha256
+benchmarks/phase_3/acquired.sha256
+benchmarks/phase_2/science.sha256
+benchmarks/phase_2/external.sha256
+benchmarks/phase_4bcd/artifacts.sha256
+reports/verification/archive.sha256
+reports/verification/results.sha256

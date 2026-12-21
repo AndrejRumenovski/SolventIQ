@@ -35,3 +35,6 @@ The controls and registration are at 2b4af0b, development selection at 06d2e6c. 
 
 ## EF1 • 21 December 2026
 Local phase-4ef from e530b6c. Original release retained. Locked EF1 after residual analysis.
+
+## EF2 • 21 December 2026
+79 tests per profile, replay, both GUI profiles and checkpoints matched. Plain won on development.

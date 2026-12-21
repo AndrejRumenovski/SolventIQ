@@ -39,3 +39,6 @@ The first reciprocal review PDF retained a stale direct-interpolation sentence. 
 
 ### EF1
 Separate common offsets from solvent ordering. Keep prior evidence retrospective.
+
+### EF2
+Lock mean of three seeded fits at epoch 20. Test DSC and surface inputs only on matching subsets.

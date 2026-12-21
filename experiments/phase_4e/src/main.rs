@@ -1,3 +1,5 @@
+mod net;
+mod intake;
 use anyhow::{ensure,Result};
 use sha2::{Digest,Sha256};
 use solventiq_chemistry::{features,Features};
@@ -72,6 +74,8 @@ fn main()->Result<()>{
  let stage=std::env::args().nth(1).unwrap_or_default();
  let d=load("dev")?;
  match stage.as_str(){
+"intake"=>intake::ingest(&d),
+"dev"|"final"=>net::run(&d,stage=="dev"),
  "residual"=>residual(&d),
  _=>anyhow::bail!("unknown stage")
  }
