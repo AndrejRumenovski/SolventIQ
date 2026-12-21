@@ -1,2 +1,3 @@
 id,scope,state,evidence
 M0,baseline,retrospective,benchmarks/phase_2/models.md
+G19,augmented RF,experimental,benchmarks/phase_4bcd/selection.sha256

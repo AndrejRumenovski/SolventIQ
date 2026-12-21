@@ -1,0 +1,895 @@
++ bash scripts/verify_inputs.sh
+Pinned payload hashes and frozen evaluation protocol match.
++ sha256sum --quiet -c benchmarks/phase_2/acquired.sha256 benchmarks/phase_2/archive.sha256 benchmarks/phase_3/acquired.sha256 benchmarks/phase_4/artifacts.sha256 reports/verification/archive.sha256
++ bash scripts/phase_4/replay.sh
+   Compiling serde_core v1.0.230
+   Compiling memchr v2.8.4
+   Compiling zmij v1.0.23
+   Compiling itoa v1.0.19
+   Compiling serde_json v1.0.157
+   Compiling anyhow v1.0.105
+   Compiling ryu v1.0.23
+   Compiling semver v1.0.28
+   Compiling solventiq-uncertainty v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/uncertainty)
+   Compiling csv-core v0.1.13
+   Compiling csv v1.4.0
+   Compiling solventiq-crystallization v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/crystallization)
+   Compiling workbench-evidence v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/experiments/phase_4)
+    Finished `release` profile [optimized] target(s) in 5.21s
+     Running `/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/release/stress /tmp/tmp.c3wHdKMR6h`
+Replayed scientific, economic and security tables in scratch directories
++ cargo test --locked
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.230
+   Compiling memchr v2.8.4
+   Compiling cfg-if v1.0.5
+   Compiling serde_json v1.0.157
+   Compiling serde v1.0.230
+   Compiling typenum v1.20.1
+   Compiling version_check v0.9.5
+   Compiling autocfg v1.5.2
+   Compiling libm v0.2.16
+   Compiling libc v0.2.192
+   Compiling cpufeatures v0.2.17
+   Compiling bitflags v2.13.2
+   Compiling rustix v1.1.6
+   Compiling linux-raw-sys v0.12.1
+   Compiling crossbeam-utils v0.8.23
+   Compiling generic-array v0.14.7
+   Compiling crossbeam-epoch v0.9.21
+   Compiling num-traits v0.2.19
+   Compiling either v1.19.0
+   Compiling crossbeam-deque v0.8.8
+   Compiling csv-core v0.1.13
+   Compiling rayon-core v1.13.0
+   Compiling getrandom v0.4.4
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling once_cell v1.21.4
+   Compiling zerocopy v0.8.66
+   Compiling solventiq-uncertainty v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/uncertainty)
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling digest v0.10.7
+   Compiling hashbrown v0.17.2
+   Compiling sha2 v0.10.9
+   Compiling crc32fast v1.5.6
+   Compiling rayon v1.12.0
+   Compiling num-integer v0.1.47
+   Compiling num-complex v0.4.6
+   Compiling simd-adler32 v0.3.10
+   Compiling csv v1.4.0
+   Compiling adler2 v2.0.1
+   Compiling miniz_oxide v0.9.1
+   Compiling filetime v0.2.30
+   Compiling zlib-rs v0.6.10
+   Compiling log v0.4.35
+   Compiling equivalent v1.0.3
+   Compiling solventiq-core v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/core)
+   Compiling bumpalo v3.20.4
+   Compiling indexmap v2.15.0
+   Compiling xattr v1.7.0
+   Compiling zopfli v0.8.4
+   Compiling smallvec v1.16.7
+   Compiling chematic-core v1.3.10
+   Compiling rustc-hash v2.1.5
+   Compiling rustversion v1.0.23
+   Compiling tar v0.4.47
+   Compiling fastrand v2.5.0
+   Compiling tempfile v3.27.0
+   Compiling hybrid-array v0.4.16
+   Compiling cpufeatures v0.3.2
+   Compiling scopeguard v1.2.0
+   Compiling multiversion_no_op v1.0.0
+   Compiling simdutf8 v0.1.5
+   Compiling core_detect v1.0.0
+   Compiling zerocopy-derive v0.8.66
+   Compiling serde_derive v1.0.230
+   Compiling const-oid v0.10.3
+   Compiling flate2 v1.1.11
+   Compiling block-buffer v0.12.3
+   Compiling crypto-common v0.2.2
+   Compiling encoding_rs v0.8.44
+   Compiling debug_unsafe v0.1.4
+   Compiling chematic-perception v1.3.10
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.18
+   Compiling zip v4.6.1
+   Compiling atoi_simd v0.16.1
+   Compiling digest v0.11.3
+   Compiling cc v1.15.0
+   Compiling num-bigint v0.4.8
+   Compiling sha2 v0.11.3
+   Compiling byteorder v1.5.1
+   Compiling fast-float2 v0.2.4
+   Compiling matrixmultiply v0.3.11
+   Compiling ciborium-io v0.2.2
+   Compiling regex-syntax v0.8.12
+   Compiling clap_lex v1.1.2
+   Compiling bytemuck v1.25.2
+   Compiling codepage v0.1.3
+   Compiling quick-xml v0.38.4
+   Compiling anstyle v1.0.15
+   Compiling wide v1.8.0
+   Compiling clap_builder v4.6.10
+   Compiling num-rational v0.4.2
+   Compiling chematic-smarts v1.3.10
+   Compiling chematic-smiles v1.3.10
+   Compiling chematic-cip v1.3.10
+   Compiling chematic-iupac v1.3.10
+   Compiling alloca v0.4.0
+   Compiling regex-automata v0.4.19
+   Compiling calamine v0.31.0
+   Compiling solventiq-crystallization v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/crystallization)
+   Compiling approx v0.5.1
+   Compiling itertools v0.13.0
+   Compiling cast v0.3.0
+   Compiling rawpointer v0.2.1
+   Compiling same-file v1.0.6
+   Compiling walkdir v2.5.1
+   Compiling criterion-plot v0.8.2
+   Compiling regex v1.13.2
+   Compiling clap v4.6.10
+   Compiling tinytemplate v1.2.1
+   Compiling nalgebra-macros v0.3.0
+   Compiling page_size v0.6.0
+   Compiling anes v0.1.6
+   Compiling oorandom v11.1.5
+   Compiling solventiq-cli v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/cli)
+   Compiling half v2.7.1
+   Compiling num-bigint v0.5.1
+   Compiling ahash v0.8.17
+   Compiling bytes v1.12.2
+   Compiling iana-time-zone v0.1.65
+   Compiling semver v1.0.28
+   Compiling arrow-schema v60.2.0
+   Compiling chematic-rxn v1.3.10
+   Compiling ciborium-ll v0.2.2
+   Compiling rustc_version v0.4.1
+   Compiling ciborium v0.2.2
+   Compiling chrono v0.4.46
+   Compiling arrow-buffer v60.2.0
+   Compiling flatbuffers v25.12.19
+   Compiling solventiq-optimization v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/optimization)
+   Compiling snap v1.1.2
+   Compiling typeid v1.0.3
+   Compiling criterion v0.8.2
+   Compiling quick-xml v0.39.4
+   Compiling thiserror v2.0.21
+   Compiling paste v1.0.15
+   Compiling erased-serde v0.4.12
+   Compiling arrow-data v60.2.0
+   Compiling solventiq-provenance v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/provenance)
+   Compiling chematic-fp v1.3.10
+   Compiling solventiq-schema v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/schema)
+   Compiling arrow-array v60.2.0
+   Compiling thiserror-impl v2.0.21
+   Compiling base64 v0.23.1
+   Compiling chematic-chem v1.3.10
+   Compiling simba v0.10.2
+   Compiling typetag v0.2.23
+   Compiling arrow-cmp v60.2.0
+   Compiling twox-hash v2.1.5
+   Compiling seq-macro v0.3.6
+   Compiling arrow-select v60.2.0
+   Compiling typetag-impl v0.2.23
+   Compiling num-iter v0.1.46
+   Compiling rand_core v0.10.1
+   Compiling roots v0.0.8
+   Compiling inventory v0.3.27
+   Compiling rand v0.10.5
+   Compiling num v0.4.3
+   Compiling approx v0.7.0
+   Compiling chematic v1.3.10
+   Compiling arrow-ipc v60.2.0
+   Compiling solventiq-chemistry v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/chemistry)
+   Compiling cobs v0.3.0
+   Compiling ordered-float v5.5.1
+   Compiling parquet v60.2.0
+   Compiling solventiq-thermodynamics v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/thermodynamics)
+   Compiling smartcore v0.9.1
+   Compiling postcard v1.2.0
+   Compiling solventiq-review v0.3.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/review)
+   Compiling nalgebra v0.35.0
+   Compiling solventiq-data v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/data)
+   Compiling solventiq-thermophysical v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/thermophysical)
+   Compiling solventiq-mixtures v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/mixtures)
+   Compiling solventiq-solubility v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/solubility)
+   Compiling solventiq-ml v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/ml)
+   Compiling solventiq-evaluation v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/evaluation)
+   Compiling solventiq-quality v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/quality)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 39s
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_chemistry-9ed076cdd3f77a87)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_chemistry-7b89d6fe40f8699d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/identity.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/identity-e9c8aff32fafa576)
+
+running 4 tests
+test solid_context_required ... ok
+test malformed_or_unsupported ... ok
+test stereoisomers_isotopes_and_species ... ok
+test descriptors_and_connectivity ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_cli-5babe70f65fee100)
+
+running 2 tests
+test tests::invalid ... ok
+test tests::known ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/audit_response.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/audit_response-cc74be82a8772097)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/challenge.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/challenge-04249dc91b5833fb)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/economics.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/economics-2d1850b0a4ae3a6c)
+
+running 2 tests
+test tests::break_even_boundaries ... ok
+test tests::scenario_checks ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/estimate.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/estimate-0db58d0e17c9b6ea)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/external.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/external-fdb7d17aabdad7ec)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/inventory.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/inventory-a685578031bbce8d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/remeasure.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/remeasure-8743d911675dcfbc)
+
+running 1 test
+test physical_bounds ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/score.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/score-6d400090a5af4ad6)
+
+running 1 test
+test test::known_weights ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/solprop.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solprop-e08aed312bcde73d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/solubench.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solubench-f001802d8a993bc6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/strict.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/strict-adbd06bd747ef993)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/transfer.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/transfer-fc1ff10a0090fcdf)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_core-bb4c3ffdf0a7028d)
+
+running 2 tests
+test tests::known_fold ... ok
+test tests::transitive ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_crystallization-2185200ab2c3a93a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_crystallization-ce221a45bb4767b9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/balances.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/balances-30a870003c63f0d3)
+
+running 5 tests
+test analytical_balance ... ok
+test curve_and_bounds ... ok
+test composition_and_dilution ... ok
+test conserve ... ok
+test reject ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_data-96f4ba4548b39c5e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_data-02913587e2caa704)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running ../../tests/ingestion/integration.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/ingestion-3afd6b197d5647b0)
+
+running 5 tests
+test equivalent_numeric_projections ... ok
+test derived_activity_table_is_ineligible ... ok
+test archive_inspection ... ok
+test invalid_compositions_and_headers ... ok
+test provenance_quarantine_resumption_and_corruption ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_evaluation-1e01603cddc262c0)
+
+running 3 tests
+test tests::bands ... ok
+test tests::ties ... ok
+test tests::fallbacks ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_mixtures-2c9ab6331f9d7804)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_mixtures-0182ca512189c9d8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/symmetry.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/symmetry-8e1ce9f4d1a810ce)
+
+running 3 tests
+test analytical_midpoint ... ok
+test invalid_inputs ... ok
+test exchange_and_endpoints ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_ml-0b3092a3c0c0f246)
+
+running 2 tests
+test tests::independent_kernel ... ok
+test tests::linear_and_finite ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_ml-4b8fda3cc472db08)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_optimization-2bda5a23434928b0)
+
+running 6 tests
+test envelope::tests::corners_and_conservation ... ok
+test envelope::tests::exclusions ... ok
+test tests::balances_and_ties ... ok
+test envelope::tests::guardrails ... ok
+test tests::uncertainty_and_domain ... ok
+test tests::safety_required ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_optimization-276f7f239de3cff9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_provenance-03f0f2403e2ac1e5)
+
+running 1 test
+test tests::known_hash_and_encoding ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_quality-8ca63c8999305410)
+
+running 2 tests
+test tests::order ... ok
+test tests::physical ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_review-f32e86052ca6262a)
+
+running 1 test
+test condition::tests::guard_and_update ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_review-fc772e015d631ad9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/review.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/review-e9ddd68b7778d551)
+
+running 8 tests
+test classes_and_balance ... ok
+test optional_console_summary ... ok
+test duplicates_and_reproducibility ... ok
+test binary_refuses_overwrite ... ok
+test reject_alias_and_bounds ... ok
+test restrictions_precede_review ... ok
+test malformed ... ok
+test monotone_interpolation ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_schema-11279777eb5c6615)
+
+running 1 test
+test tests::conversion_checks ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_solubility-928403436d24c38f)
+
+running 3 tests
+test tests::physical ... ok
+test tests::ridge ... ok
+test tests::strings ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_solubility-ff81f85e4635614b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_thermodynamics-25d51517d950fa66)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_thermodynamics-558e0241028084bb)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/numerical.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/numerical-918278394b9cb351)
+
+running 5 tests
+test domain_checks ... ok
+test errors_propagate ... ok
+test published_liquid_reference ... ok
+test melting_and_ideal_limits ... ok
+test independent_reference ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/coverage.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/coverage-f30c79064bda8fad)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_thermophysical-18d794406ca3f5f3)
+
+running 2 tests
+test tests::phase_heuristic ... ok
+test tests::reaction_exclusion_and_multiresponse ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/debug/deps/solventiq_uncertainty-ab63dca4b9f1429b)
+
+running 1 test
+test tests::finite_rank ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_chemistry
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_cli
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_crystallization
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_data
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_mixtures
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_ml
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_optimization
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_provenance
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_review
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_schema
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_solubility
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_thermodynamics
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_uncertainty
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
++ cargo test --manifest-path workbench/Cargo.toml --release --locked
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling cfg-if v1.0.5
+   Compiling smallvec v1.16.7
+   Compiling bitflags v2.13.2
+   Compiling once_cell v1.21.4
+   Compiling log v0.4.35
+   Compiling rustix v1.1.6
+   Compiling linux-raw-sys v0.12.1
+   Compiling libc v0.2.192
+   Compiling pkg-config v0.3.34
+   Compiling libloading v0.8.9
+   Compiling dlib v0.5.3
+   Compiling find-msvc-tools v0.1.18
+   Compiling shlex v2.0.1
+   Compiling memchr v2.8.4
+   Compiling getrandom v0.4.4
+   Compiling version_check v0.9.5
+   Compiling downcast-rs v1.2.1
+   Compiling scoped-tls v1.0.1
+   Compiling cc v1.15.0
+   Compiling wayland-sys v0.31.11
+   Compiling syn v3.0.10
+   Compiling wayland-client v0.31.15
+   Compiling stable_deref_trait v1.2.1
+   Compiling typenum v1.20.1
+   Compiling serde_core v1.0.230
+   Compiling quick-xml v0.41.0
+   Compiling syn v2.0.119
+   Compiling rustversion v1.0.23
+   Compiling khronos_api v3.1.0
+   Compiling autocfg v1.5.2
+   Compiling scopeguard v1.2.0
+   Compiling simd-adler32 v0.3.10
+   Compiling synstructure v0.14.0
+   Compiling crc32fast v1.5.6
+   Compiling zmij v1.0.23
+   Compiling crossbeam-utils v0.8.23
+   Compiling rustc-hash v2.1.5
+   Compiling wayland-scanner v0.31.11
+   Compiling cfg_aliases v0.2.2
+   Compiling wayland-backend v0.3.17
+   Compiling chematic-core v1.3.10
+   Compiling zerocopy v0.8.66
+   Compiling itoa v1.0.19
+   Compiling adler2 v2.0.1
+   Compiling utf_types v1.0.0
+   Compiling crossbeam-epoch v0.9.21
+   Compiling litemap v0.8.3
+   Compiling xml-rs v0.8.29
+   Compiling writeable v0.6.4
+   Compiling serde_json v1.0.157
+   Compiling serde v1.0.230
+   Compiling utf8_iter v1.1.0
+   Compiling hybrid-array v0.4.16
+   Compiling ahash v0.8.17
+   Compiling zerofrom-derive v0.1.8
+   Compiling yoke-derive v0.8.4
+   Compiling zerovec-derive v0.11.7
+   Compiling displaydoc v0.2.7
+   Compiling bytemuck_derive v1.12.1
+   Compiling chematic-perception v1.3.10
+   Compiling gl_generator v0.14.0
+   Compiling serde_derive v1.0.230
+   Compiling rustix v0.38.44
+   Compiling zerofrom v0.1.8
+   Compiling icu_properties_data v2.4.0
+   Compiling icu_normalizer_data v2.4.0
+   Compiling thiserror v1.0.69
+   Compiling crossbeam-deque v0.8.8
+   Compiling bytemuck v1.25.2
+   Compiling tracing-core v0.1.37
+   Compiling yoke v0.8.4
+   Compiling pin-project-lite v0.2.19
+   Compiling zerovec v0.11.9
+   Compiling zerotrie v0.2.5
+   Compiling parking_lot_core v0.9.12
+   Compiling thiserror-impl v1.0.69
+   Compiling miniz_oxide v0.9.1
+   Compiling tinystr v0.8.5
+   Compiling polling v3.12.0
+   Compiling icu_locale_core v2.4.0
+   Compiling potential_utf v0.1.6
+   Compiling icu_collections v2.4.0
+   Compiling tracing v0.1.45
+   Compiling icu_provider v2.4.0
+   Compiling x11-dl v2.21.0
+   Compiling percent-encoding v2.3.2
+   Compiling cpufeatures v0.3.2
+   Compiling cursor-icon v1.2.0
+   Compiling xcursor v0.3.12
+   Compiling linux-raw-sys v0.4.15
+   Compiling xkeysym v0.2.1
+   Compiling zlib-rs v0.6.10
+   Compiling rayon-core v1.13.0
+   Compiling wayland-csd-frame v0.3.0
+   Compiling wayland-protocols v0.32.13
+   Compiling wayland-cursor v0.31.14
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.3
+   Compiling flate2 v1.1.11
+   Compiling memmap2 v0.9.12
+   Compiling num-traits v0.2.19
+   Compiling lock_api v0.4.14
+   Compiling generic-array v0.14.7
+   Compiling slab v0.4.12
+   Compiling ttf-parser v0.25.1
+   Compiling const-oid v0.10.3
+   Compiling digest v0.11.3
+   Compiling parking_lot v0.12.5
+   Compiling icu_normalizer v2.4.0
+   Compiling icu_properties v2.4.0
+   Compiling gethostname v1.1.0
+   Compiling chematic-smarts v1.3.10
+   Compiling chematic-smiles v1.3.10
+   Compiling emath v0.32.3
+   Compiling as-raw-xcb-connection v1.0.1
+   Compiling ab_glyph_rasterizer v0.1.10
+   Compiling anyhow v1.0.105
+   Compiling thiserror v2.0.21
+   Compiling either v1.19.0
+   Compiling x11rb-protocol v0.13.2
+   Compiling smithay-client-toolkit v0.19.2
+   Compiling owned_ttf_parser v0.25.3
+   Compiling fastrand v2.5.0
+   Compiling tempfile v3.27.0
+   Compiling wayland-protocols-wlr v0.3.12
+   Compiling calloop v0.13.0
+   Compiling idna_adapter v1.2.2
+   Compiling chematic-rxn v1.3.10
+   Compiling calloop-wayland-source v0.3.0
+   Compiling ab_glyph v0.2.33
+   Compiling rayon v1.12.0
+   Compiling ecolor v0.32.3
+   Compiling sha2 v0.11.3
+   Compiling calloop v0.14.5
+   Compiling chematic-cip v1.3.10
+   Compiling glutin_egl_sys v0.7.1
+   Compiling glutin_glx_sys v0.6.1
+   Compiling thiserror-impl v2.0.21
+   Compiling miniz_oxide v0.8.9
+   Compiling winit v0.30.13
+   Compiling encoding_rs v0.8.44
+   Compiling fdeflate v0.3.7
+   Compiling csv-core v0.1.13
+   Compiling epaint_default_fonts v0.32.3
+   Compiling pxfm v0.2.2
+   Compiling raw-window-handle v0.6.2
+   Compiling profiling v1.0.18
+   Compiling ryu v1.0.23
+   Compiling nohash-hasher v0.2.0
+   Compiling smithay-client-toolkit v0.20.0
+   Compiling epaint v0.32.3
+   Compiling csv v1.4.0
+   Compiling chematic-fp v1.3.10
+   Compiling png v0.18.1
+   Compiling calloop-wayland-source v0.4.2
+   Compiling idna v1.1.0
+   Compiling moxcms v0.8.2
+   Compiling wayland-protocols-misc v0.3.12
+   Compiling x11rb v0.13.2
+   Compiling wayland-protocols-experimental v20250721.0.1
+   Compiling wayland-protocols-plasma v0.3.12
+   Compiling xkbcommon-dl v0.4.2
+   Compiling form_urlencoded v1.2.3
+   Compiling chematic-iupac v1.3.10
+   Compiling glutin v0.32.3
+   Compiling constant_time_eq v0.6.2
+   Compiling memoffset v0.9.1
+   Compiling dpi v0.1.2
+   Compiling smol_str v0.2.2
+   Compiling simdutf8 v0.1.5
+   Compiling unicode-segmentation v1.14.0
+   Compiling web-time v1.1.0
+   Compiling byteorder-lite v0.1.0
+   Compiling multiversion_no_op v1.0.0
+   Compiling core_detect v1.0.0
+   Compiling image v0.25.10
+   Compiling egui v0.32.3
+   Compiling chematic-chem v1.3.10
+   Compiling url v2.5.9
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling zeroize_derive v1.5.0
+   Compiling glutin-winit v0.5.0
+   Compiling equivalent v1.0.3
+   Compiling bumpalo v3.20.4
+   Compiling hashbrown v0.17.2
+   Compiling zopfli v0.8.4
+   Compiling smithay-clipboard v0.7.3
+   Compiling indexmap v2.15.0
+   Compiling zeroize v1.9.2
+   Compiling digest v0.10.7
+   Compiling webbrowser v1.2.8
+   Compiling chematic v1.3.10
+   Compiling arboard v3.7.0
+   Compiling solventiq-crystallization v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/crystallization)
+   Compiling glow v0.16.0
+   Compiling time-core v0.1.9
+   Compiling debug_unsafe v0.1.4
+   Compiling litrs v1.1.0
+   Compiling fnv v1.0.7
+   Compiling uuid v1.29.3
+   Compiling cpufeatures v0.2.17
+   Compiling num-conv v0.2.2
+   Compiling typed-path v0.13.0
+   Compiling egui_glow v0.32.3
+   Compiling document-features v0.2.12
+   Compiling zip v9.10.0
+   Compiling cfb v0.17.0
+   Compiling time-macros v0.2.32
+   Compiling sha2 v0.10.9
+   Compiling atoi_simd v0.18.1
+   Compiling egui-winit v0.32.3
+   Compiling solventiq-optimization v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/optimization)
+   Compiling solventiq-chemistry v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/chemistry)
+   Compiling codepage v0.1.3
+   Compiling quick-xml v0.42.0
+   Compiling deranged v0.5.9
+   Compiling powerfmt v0.2.1
+   Compiling static_assertions v1.1.0
+   Compiling fast-float2 v0.2.4
+   Compiling byteorder v1.5.1
+   Compiling eframe v0.32.3
+   Compiling solventiq-review v0.3.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/crates/review)
+   Compiling calamine v0.40.0
+   Compiling base64 v0.22.1
+   Compiling time v0.3.55
+   Compiling solventiq-workbench v0.4.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/base/workbench)
+    Finished `release` profile [optimized] target(s) in 1m 37s
+     Running unittests src/lib.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/release/deps/solventiq_workbench-e9f486ce79e4ed5c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/release/deps/solventiq_workbench-236031ec4ead3d23)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/qualification.rs (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/release/deps/qualification-35ff0644a0627f67)
+
+running 11 tests
+test links ... ok
+test mapping ... ok
+test frozen_equivalence ... ok
+test prevent_hidden_origin_and_duplicate_json ... ok
+test evidence_gates_and_conversions ... ok
+test snapshots ... ok
+test export_replay ... ok
+test restrictions ... ok
+test mass_property ... ok
+test invalid_rows_never_create_balances ... ok
+test coverage_limit ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+   Doc-tests solventiq_workbench
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
++ cargo build --release --locked --manifest-path workbench/Cargo.toml
+    Finished `release` profile [optimized] target(s) in 0.14s
++ export 'B=/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/release/solventiq-workbench'
++ B='/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/release/solventiq-workbench'
++ cp '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/release/solventiq-workbench' '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/old'
++ bash scripts/phase_4/profile.sh
+rows,process_s,peak_kib,analysis_us,snapshot_us,export_us,output_bytes
+22,0.00,7556,1203,164,1353,115572
+1000,0.02,14752,5223,1536,15623,1922903
+5000,0.12,45440,21289,7613,82716,9413612
+20000,0.48,160156,86769,29613,318751,37735481

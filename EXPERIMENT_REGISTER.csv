@@ -1,2 +1,3 @@
 id,scope,state,evidence
 R0,Phase 4 replay,passed,benchmarks/phase_4
+B1,19 development RF trials,locked 16,benchmarks/phase_4bcd/dev_trials.csv

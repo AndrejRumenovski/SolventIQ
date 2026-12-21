@@ -1,1 +1,34 @@
-{"id":21,"responsibilities":["single lead for Phases 4B-4D"],"status":"baseline replay","completed":["reviewed historical evidence and isolated development"],"sources":[],"files":["tmp/4bcd/base.log"],"findings":["bd682fe product source matches 6625d40"],"unresolved":["independent group custody","deployment rights"],"dependencies":["local pinned inputs"],"next_actions":["verify metrics","freeze study","implement and qualify"]}
+{
+  "id": 21,
+  "responsibilities": [
+    "single lead for Phases 4B-4D"
+  ],
+  "status": "engineering and research",
+  "completed": [
+    "reviewed historical evidence and isolated development",
+    "pinned replay",
+    "19 forest trials",
+    "FastSolv replay"
+  ],
+  "sources": [
+    "https://archive.researchdata.leeds.ac.uk/1075/",
+    "https://zenodo.org/records/13943074"
+  ],
+  "files": [
+    "tmp/4bcd/base.log"
+  ],
+  "findings": [
+    "bd682fe product source matches 6625d40"
+  ],
+  "unresolved": [
+    "independent group custody",
+    "deployment rights"
+  ],
+  "dependencies": [
+    "local pinned inputs"
+  ],
+  "next_actions": [
+    "historical scoring",
+    "application qualification"
+  ]
+}
