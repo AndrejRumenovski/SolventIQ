@@ -239,6 +239,19 @@ fn profiles_roundtrip_reject_and_rollback() {
         let data: serde_json::Value =
             serde_json::from_slice(&fs::read(d.join(format!("{path}.json"))).unwrap()).unwrap();
         assert_eq!(data["model"]["id"], json!(profile.id));
+        let pdf = fs::read_to_string(d.join(format!("{path}.pdf"))).unwrap();
+        let (expected, other) = match profile.id {
+            registry::Curve::Kelvin => ("K", "1/K"),
+            registry::Curve::Reciprocal => ("1/K", "K"),
+        };
+        assert!(pdf.contains(&format!(
+            "Local interpolation uses log10 x linear in {expected}."
+        )));
+        assert!(!pdf.contains(&format!(
+            "Local interpolation uses log10 x linear in {other}."
+        )));
+        assert!(pdf.contains(&format!("x {actual:.7}")));
+        assert!(pdf.contains("Maximum charge within bounds 3.496381 kg"));
     }
     p.config["curve"] = json!("local-logx/9");
     assert!(analyze(&p).is_err() && p.structural().is_err());

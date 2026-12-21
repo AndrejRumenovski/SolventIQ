@@ -283,7 +283,21 @@ pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
         d.line(format!("{:12} {:34} {val}", c.id, c.class))
     }
     d.section("Interpretation");
-    for s in ["MEASURED means an exact input location. In training all observations and permissions are simulated.","Closed system. One unchanged unsolvated solid, single liquid, equilibrium, no workup losses.","Use q=x/(1-x), solvent=feed/(loading*q_hot), crystals=max(0,feed-solvent*q_cold).","Local interpolation uses log10 x linear in K. Extrapolations never enter balances.","OLS fits use all distinct temperatures. Scatter and supplied bounds have no coverage guarantee.","The inventory limit applies to each scenario separately. Cost means charge times price only."]{d.line(s)}
+    let interpolation = match a.core["curve"].as_str() {
+        Some("local-logx/1") => "Local interpolation uses log10 x linear in K.",
+        Some("local-reciprocal-logx/1") => "Local interpolation uses log10 x linear in 1/K.",
+        _ => "Unrecognized interpolation profile. Recompute before use.",
+    };
+    for s in [
+        "MEASURED means an exact input location. In training all observations and permissions are simulated.",
+        "Closed system. One unchanged unsolvated solid, single liquid, equilibrium, no workup losses.",
+        "Use q=x/(1-x), solvent=feed/(loading*q_hot), crystals=max(0,feed-solvent*q_cold).",
+        &format!("{interpolation} Extrapolations never enter balances."),
+        "OLS fits use all distinct temperatures. Scatter and supplied bounds have no coverage guarantee.",
+        "The inventory limit applies to each scenario separately. Cost means charge times price only.",
+    ] {
+        d.line(s)
+    }
     d.section("Findings");
     for i in &a.issues {
         d.line(format!("{}   {}   {}", i.severity, i.id, i.message))
