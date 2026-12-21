@@ -1,0 +1,170 @@
++ set -euo pipefail
++ : '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/release/solventiq-workbench'
+++ realpath -m tmp/4bcd/screens
++ dest='/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/screens'
++ mkdir '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/screens'
+++ mktemp -d
++ w=/tmp/tmp.iqyaPpDFD1
++ export SOLVENTIQ_HOME=/tmp/tmp.iqyaPpDFD1/library DISPLAY=:238 XAUTHORITY=/tmp/tmp.iqyaPpDFD1/auth LIBGL_ALWAYS_SOFTWARE=1
++ SOLVENTIQ_HOME=/tmp/tmp.iqyaPpDFD1/library
++ DISPLAY=:238
++ XAUTHORITY=/tmp/tmp.iqyaPpDFD1/auth
++ LIBGL_ALWAYS_SOFTWARE=1
++ unset WAYLAND_DISPLAY
++ test '!' -e /tmp/.X11-unix/X238
++ touch /tmp/tmp.iqyaPpDFD1/auth
+++ mcookie
++ xauth add :238 . 2b36a31425d387adc5873a494a63ad42
++ server=128919
++ trap 'kill "$server" 2>/dev/null || true' EXIT
++ sleep .7
++ Xvfb :238 -screen 0 1350x875x24 -auth /tmp/tmp.iqyaPpDFD1/auth -nolisten tcp
++ kill -0 128919
++ launch
++ pid=128923
++ '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/release/solventiq-workbench'
+++ timeout 12 xdotool search --sync --onlyvisible --name '^SolventIQ Workbench$'
+++ head -1
++ id=4194308
++ xdotool windowfocus 4194308
++ sleep .6
++ i=0
++ for name in projects data curves comparison balance planning reports settings
++ tap 85 149
++ xdotool mousemove 85 149 click 1 mousemove 219 802
++ sleep .36
++ capture projects
++ import -window root '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/screens/projects.png'
++ i=1
++ for name in projects data curves comparison balance planning reports settings
++ tap 85 196
++ xdotool mousemove 85 196 click 1 mousemove 219 802
++ sleep .36
++ capture data
++ import -window root '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/screens/data.png'
++ i=2
++ for name in projects data curves comparison balance planning reports settings
++ tap 85 243
++ xdotool mousemove 85 243 click 1 mousemove 219 802
++ sleep .36
++ capture curves
++ import -window root '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/screens/curves.png'
++ i=3
++ for name in projects data curves comparison balance planning reports settings
++ tap 85 290
++ xdotool mousemove 85 290 click 1 mousemove 219 802
++ sleep .36
++ capture comparison
++ import -window root '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/screens/comparison.png'
++ i=4
++ for name in projects data curves comparison balance planning reports settings
++ tap 85 337
++ xdotool mousemove 85 337 click 1 mousemove 219 802
++ sleep .36
++ capture balance
++ import -window root '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/screens/balance.png'
++ i=5
++ for name in projects data curves comparison balance planning reports settings
++ tap 85 384
++ xdotool mousemove 85 384 click 1 mousemove 219 802
++ sleep .36
++ capture planning
++ import -window root '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/screens/planning.png'
++ i=6
++ for name in projects data curves comparison balance planning reports settings
++ tap 85 431
++ xdotool mousemove 85 431 click 1 mousemove 219 802
++ sleep .36
++ capture reports
++ import -window root '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/screens/reports.png'
++ i=7
++ for name in projects data curves comparison balance planning reports settings
++ tap 85 478
++ xdotool mousemove 85 478 click 1 mousemove 219 802
++ sleep .36
++ capture settings
++ import -window root '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/screens/settings.png'
++ i=8
++ tap 80 196
++ xdotool mousemove 80 196 click 1 mousemove 219 802
++ sleep .36
++ cp workbench/example/measurements.csv /tmp/tmp.iqyaPpDFD1/input.csv
++ tap 420 211
++ xdotool mousemove 420 211 click 1 mousemove 219 802
++ sleep .36
++ xdotool type --delay 9 /tmp/tmp.iqyaPpDFD1/input.csv
++ tap 690 215
++ xdotool mousemove 690 215 click 1 mousemove 219 802
++ sleep .36
++ capture mapping
++ import -window root '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/screens/mapping.png'
++ tap 457 401
++ xdotool mousemove 457 401 click 1 mousemove 219 802
++ sleep .36
++ tap 80 431
++ xdotool mousemove 80 431 click 1 mousemove 219 802
++ sleep .36
++ tap 340 265
++ xdotool mousemove 340 265 click 1 mousemove 219 802
++ sleep .36
++ sleep .5
+++ ls -t '/tmp/tmp.iqyaPpDFD1/library/20261221-175534-754199949 review Cooling screen 01.siq' '/tmp/tmp.iqyaPpDFD1/library/20261221-175535-696414884 review Cooling screen 01.siq'
+++ head -1
++ first='/tmp/tmp.iqyaPpDFD1/library/20261221-175535-696414884 review Cooling screen 01.siq'
+++ jq -r '.project.sources[0].file.name' /tmp/tmp.iqyaPpDFD1/library/Review-20261221-175535-696599281.json
++ test input.csv = input.csv
++ mkdir /tmp/tmp.iqyaPpDFD1/check
++ '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/release/solventiq-workbench' analyze '/tmp/tmp.iqyaPpDFD1/library/20261221-175535-696414884 review Cooling screen 01.siq' /tmp/tmp.iqyaPpDFD1/check
+Review-20261221-175536-677685487    analysis_us=993   save_us=169   reports_us=816
++ cmp /dev/fd/63 /dev/fd/62
+++ jq -S .analysis /tmp/tmp.iqyaPpDFD1/check/Review-20261221-175536-677685487.json
+++ jq -S .analysis /tmp/tmp.iqyaPpDFD1/library/Review-20261221-175535-696599281.json
++ tap 78 150
++ xdotool mousemove 78 150 click 1 mousemove 219 802
++ sleep .36
++ tap 323 759
++ xdotool mousemove 323 759 click 1 mousemove 219 802
++ sleep .36
++ tap 1154 36
++ xdotool mousemove 1154 36 click 1 mousemove 219 802
++ sleep .36
++ test -f '/tmp/tmp.iqyaPpDFD1/library/20261221-175537-623495263 save New campaign.siq'
++ kill 128923
++ wait 128923
++ true
++ launch open '/tmp/tmp.iqyaPpDFD1/library/20261221-175535-696414884 review Cooling screen 01.siq'
++ pid=129033
++ '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/build/release/solventiq-workbench' open '/tmp/tmp.iqyaPpDFD1/library/20261221-175535-696414884 review Cooling screen 01.siq'
+++ timeout 12 xdotool search --sync --onlyvisible --name '^SolventIQ Workbench$'
+++ head -1
++ id=2097156
++ xdotool windowfocus 2097156
++ sleep .6
++ tap 75 242
++ xdotool mousemove 75 242 click 1 mousemove 219 802
++ sleep .36
++ xdotool mousemove 820 439
++ sleep .3
++ capture reopened
++ import -window root '/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/4bcd/screens/reopened.png'
++ tap 75 430
++ xdotool mousemove 75 430 click 1 mousemove 219 802
++ sleep .36
++ tap 337 264
++ xdotool mousemove 337 264 click 1 mousemove 219 802
++ sleep .36
++ sleep .5
+++ find /tmp/tmp.iqyaPpDFD1/library -name '*.pdf'
+++ wc -l
++ test 2 = 2
+++ jq -S .analysis /tmp/tmp.iqyaPpDFD1/check/Review-20261221-175536-677685487.json
++ cmp /dev/fd/63 /dev/fd/62
++++ ls -t /tmp/tmp.iqyaPpDFD1/library/Review-20261221-175535-696599281.json /tmp/tmp.iqyaPpDFD1/library/Review-20261221-175540-615536133.json
++++ head -1
+++ jq -S .analysis /tmp/tmp.iqyaPpDFD1/library/Review-20261221-175540-615536133.json
++ kill 129033
++ wait 129033
++ true
++ echo 'Verified mapped import, new project, export, reopen and GUI/CLI equality in /tmp/tmp.iqyaPpDFD1'
+Verified mapped import, new project, export, reopen and GUI/CLI equality in /tmp/tmp.iqyaPpDFD1
++ kill 128919

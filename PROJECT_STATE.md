@@ -24,3 +24,5 @@ Single-agent retrospective campaign evaluated. Starting HEAD and cached origin/m
 
 ## 4BCD • single lead • 21 Dec 2026
 Local branch phase-4bcd from bd682fe7b988defb4086678c854691ab0b0a7806. Product sources match the documented clean freeze 6625d40. Phase 4A scratch replay passed. Protocols under reports/phase_4bcd. No release or customer activity.
+
+The controls and registration are at 2b4af0b, development selection at 06d2e6c. G19 beat its matched smaller-training control. Production stays on reviewed measurements. Workbench 0.4.1 supports a named interpolation model and separate inventory sensitivity. All 40 paired runs preserved default scientific fields.

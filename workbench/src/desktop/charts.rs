@@ -258,11 +258,12 @@ pub fn curve(ui: &mut Ui, c: &Case, a: &Analysis, local: bool, fits: [bool; 2]) 
         }
     }
     if local {
+        let model = registry::Curve::load(&a.core["configuration"]).expect("validated model");
         for w in c.points.windows(2) {
             let xy = |i: usize| {
                 let a = i as f64 / 24.;
                 let t = w[0][0] + a * (w[1][0] - w[0][0]);
-                ax.map(t, segment(w[0][1], w[1][1], a))
+                ax.map(t, segment(w[0][1], w[1][1], model.fraction(a, w[1][0], t)))
             };
             for j in 0..24 {
                 line(p, xy(j), xy(j + 1), 2.4, SEA)

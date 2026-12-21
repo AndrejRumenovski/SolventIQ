@@ -1,0 +1,95 @@
+data/raw/phase_4bcd/Viscosity.xlsx / Viscosity Some((0, 0)) (748, 41)
+0 0=HBA 1=HBD 2=HBD2 3=InChIkey_HBA 4=InChIkey_HBD 5=InChIkey_HBD2 6=x_HBA 7=x_HBD 8=x_HBD_2 9=viscosity_25°C_mPa_s 10=viscosity_30°C_mPa_s 11=viscosity_35°C_mPa_s 12=viscosity_40°C_mPa_s 13=viscosity_45°C_mPa_s 14=viscosity_50°C_mPa_s 15=viscosity_55°C_mPa_s 16=viscosity_60°C_mPa_s 17=Uncertainty 18=pressure_kPa 19=Reference
+1 0=choline_chloride 1=ethylene_glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 17=±10% 19=https://doi.org/10.1021/acs.jced.0c00715
+2 0=choline_chloride 1=ethylene_glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 17=±10% 19=https://doi.org/10.1021/acs.jced.0c00715
+3 0=choline_chloride 1=ethylene_glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 17=±10% 19=https://doi.org/10.1021/acs.jced.0c00715
+4 0=choline_chloride 1=ethylene_glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 17=±10% 19=https://doi.org/10.1021/acs.jced.0c00715
+5 0=choline_chloride 1=ethylene_glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 17=±10% 19=https://doi.org/10.1021/acs.jced.0c00715
+6 0=choline_chloride 1=1,2-propanediol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=DNIAPMSPPWPWGF-UHFFFAOYSA-N 17=±10% 19=https://doi.org/10.1021/acs.jced.0c00715
+7 0=choline_chloride 1=1,2-propanediol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=DNIAPMSPPWPWGF-UHFFFAOYSA-N 17=±10% 19=https://doi.org/10.1021/acs.jced.0c00715
+data/raw/phase_4bcd/WE-modeling_dsdh_TAGcomparison_final results.xlsx / Fitting results_final Some((0, 0)) (104, 22)
+0 0=Symmetric WEs 13=Errors
+1 0=WE-Parameter 4=Exp_SYMM 7=Last fitting step: hMIC, WE optimized to 0.004319042 10=Final fitting parameters 14=All WEs
+2 4=Original_alldata_WE 7=Fitting of ΔhEB-MEP; start value: ΔhGLY-MEP (TAG) 10=Parameterfitting mit allen Daten 11=Parameter: 14=Enthalpy [kJ/mol] 15=Temperature [K]
+3 7=Start value:  13=MSE
+4 13=RMSE
+5 10=Pred_SYMM 14=Symmetric
+6 13=MSE
+7 10=SSQ_start 13=RMSE
+data/raw/phase_4bcd/WE-modeling_dsdh_TAGcomparison_final results.xlsx / Comparison TAG and WE data Some((0, 0)) (224, 42)
+0 0=TAG data, all (Seilert, J., & Flöter, E. (2021). A Configura 13=all data WE 24-48 19=TAG data monoacid  beta prime
+1 0=kJ/mole 1=°C 2=K 8=kJ/mole 10=kJ/mole K 11=K 13=FaOH 14=FA 15=CN 16=Hexp 17=T_exp 19=Hcalc BP
+2 0=H_BP 1=T BP 2=T BP 3=FA1 4=FA2 5=FA3 6=CAT 7=CN_ges 8=Hint BP kJ/mole 9=Sint BP 10=Sint BP kJ/moleK 11=Tcalc tab BP 16=kJ/mole 17=K 19=kJ/mole
+data/raw/phase_4bcd/WE-modeling_dsdh_TAGcomparison_final results.xlsx / Correlation Δhf and Δsf Some((0, 0)) (197, 13)
+0 0=TAG 1=TAG 2=xSAT 3=ySAT 9=WE even 10=WE even 11=xSAT 12=ySAT
+1 0=dh 1=ds 9=dh 10=ds
+2 9=dh ALL  even 10=ds ALL even
+3 9=kJ/mol 10=kJ/molK
+data/raw/phase_4bcd/all experimental data WEs _references.xlsx / Verfügbarkeit Some((0, 0)) (140, 17)
+0 0=FaOH 1=FA 2=CN 3=HBr 4=Aydin 5=T-V 6=Stamatiou 7=Knothe, Dunn 8=Mit Enthalpie 9=Kreger 10=Lutz 11=Patel 12=Schlenk 13=Aleby 14=Bercikova 15=Nur Hot Plate 16=Beides
+data/raw/phase_4bcd/all experimental data WEs _references.xlsx / exp. data Some((0, 0)) (143, 33)
+0 0=References: 
+[1a] Brykczynski, H., Wettlaufer, T., & Flöter,
+1 0=CN (FaOH) 1=CN(FA) 2=CNtotal 3=[1a, b] 6=[2],[3],[4] 9=[5] 12=[6] , [7], [8] 18=Mit Enthalpie 19=[9]
+2 3=TSL 4=Δhf 5=Δhf 6=TSL 7=Δhf (melt) 8=Δhf (crystallization) 9=TSL 10=Δhf (melt) 11=Δhf (crystallization) 12=TSL 13=TSL 14=Δhf (melt) 15=Δhf (melt) 16=Δhf (melt) 17=Δhf (melt) 19=TSL
+data/raw/phase_4bcd/all experimental data WEs _references.xlsx / Spielblatt Some((0, 0)) (714, 40)
+0 0=Sortierung nach CN
+1 1=FaOH 2=FA 3=CN 4=DeltaCN 5=Mol. Weight 6=HBr 9=Aydin 12=T-V 15=Stamatiou
+2 6=Tmelt 7=Enthalpie (molar) 9=Tmelt 10=Enthalpie melt (molar)  11=Enthalpie cryst 12=Tmelt 13=Enthalpie melt (molar)  14=Enthalpie cryst 15=Tmelt 16=Tmelt 17=Enthalpie melt (molar) 19=Enthalpie melt
+data/raw/phase_4bcd/alldata 24-48.xlsx / alldata WE 24-48 Some((0, 0)) (95, 8)
+0 0=FaOH 1=FA 2=CN 3=ΔCN 4=Tm,onset [°C] 5=Δh [kJ/mol] 6=Mol. Wt [g/mol] 7=Tm,onset [K]
+data/raw/phase_4bcd/density.xlsx / density Some((0, 0)) (345, 20)
+0 0=HBA 1=HBD 2=HBD2 3=HBA 4=HBD 5=HBD2 6=x_HBA 7=x_HBD 8=x_HBD2 9=density_20°C_kg/m3 10=density_25°C_kg/m3 11=density_30°C_kg/m3 12=density_35°C_kg/m3 13=density_40°C_kg/m3 14=density_45°C_kg/m3 15=density_50°C_kg/m3 16=density_55°C_kg/m3 17=density_60°C_kg/m3 18=Uncertainty 19=Reference
+1 0=choline_chloride 1=ethylene_glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 18=±0.00005 19=https://doi.org/10.1021/acs.jced.0c00715
+2 0=choline_chloride 1=ethylene_glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 18=±0.00005 19=https://doi.org/10.1021/acs.jced.0c00715
+3 0=choline_chloride 1=ethylene_glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 18=±0.00005 19=https://doi.org/10.1021/acs.jced.0c00715
+4 0=choline_chloride 1=ethylene_glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 18=±0.00005 19=https://doi.org/10.1021/acs.jced.0c00715
+5 0=choline_chloride 1=ethylene_glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 18=±0.00005 19=https://doi.org/10.1021/acs.jced.0c00715
+6 0=choline_chloride 1=1,2-propanediol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=DNIAPMSPPWPWGF-UHFFFAOYSA-N 18=±0.00005 19=https://doi.org/10.1021/acs.jced.0c00715
+7 0=choline_chloride 1=1,2-propanediol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=DNIAPMSPPWPWGF-UHFFFAOYSA-N 18=±0.00005 19=https://doi.org/10.1021/acs.jced.0c00715
+data/raw/phase_4bcd/electrical conductivity.xlsx / conductivity Some((0, 0)) (301, 57)
+0 12=20°C 13=25°C 14=30°C 15=35°C 16=40°C 17=45°C 18=50°C 19=55°C
+1 0=choline_chloride 1=Ethylene glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 6=[Cl-].OCC[N+](C)(C)C 7=C(CO)O
+2 0=choline_chloride 1=Ethylene glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 6=[Cl-].OCC[N+](C)(C)C 7=C(CO)O
+3 0=choline_chloride 1=Ethylene glycol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 6=[Cl-].OCC[N+](C)(C)C 7=C(CO)O
+4 0=choline_chloride 1=Glycerol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=PEDCQBHIVMGVHV-UHFFFAOYSA-N 6=[Cl-].OCC[N+](C)(C)C 7=OCC(O)CO
+5 0=choline_chloride 1=Glycerol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=PEDCQBHIVMGVHV-UHFFFAOYSA-N 6=[Cl-].OCC[N+](C)(C)C 7=OCC(O)CO
+6 0=choline_chloride 1=Glycerol 3=SGMZJAMFUVOLNK-UHFFFAOYSA-M 4=PEDCQBHIVMGVHV-UHFFFAOYSA-N 6=[Cl-].OCC[N+](C)(C)C 7=OCC(O)CO
+7 0=N,N-diethyl ethanol ammonium chloride 1=Ethylene glycol 3=NIYUVINFVZDPMK-UHFFFAOYSA-M 4=LYCAIKOWRPUZTN-UHFFFAOYSA-N 6=CC[N+](CC)(CCO).[Cl-] 7=C(CO)O
+data/raw/phase_4bcd/leeds.xlsx / Tc & Td Some((1, 1)) (151, 24)
+0 0=Average crystallisation, Tc, and dissolution, Td, temperatur 2=Solute 3=q 4=Tc 5=±Tc 6=Td 7=±Td 8=Tc 9=±Tc 10=Td 11=±Td 12=Tc 13=±Tc 14=Td 15=±Td 16=Tc 17=±Tc 18=Td 19=±Td
+2 3=°C/min 4=°C 5=±°C 6=°C 7=±°C 8=°C 9=±°C 10=°C 11=±°C 12=°C 13=±°C 14=°C 15=±°C 16=°C 17=±°C 18=°C 19=±°C
+3 2=C16 4=0.231 x 8=0.260 xi 12=0.286 xi 16=0.311 xi
+data/raw/phase_4bcd/leeds.xlsx / Tc,l & Te Some((1, 1)) (47, 13)
+0 0=Equilibrium values of crystallisation, Tc,l, and dissolution 3=Toluene 8=Dodecane
+1 2=Solute 3=Conc 4=Tc,l 5=±Tc,l 6=Te 7=±Te 8=Conc 9=Tc,l 10=±Tc,l 11=Te 12=±Te
+2 3=xi 4=°C 5=±°C 6=°C 7=±°C 8=xi 9=°C 10=±°C 11=°C 12=±°C
+3 2=C16
+data/raw/phase_4bcd/leeds.xlsx / van't Hoff Some((1, 1)) (21, 9)
+0 0=Fitting parameters of the van't Hoff modelled solubility to  2=Solute 3=m 4=±m 5=c 6=±c 7=r2 8=Te @ 0.165xi (°C)
+1 2=Toluene
+data/raw/phase_4bcd/leeds.xlsx / Intermolecular Interactions Some((1, 1)) (71, 8)
+0 0=Total number of interactions found on a 20-20-30 XYZ 7-11-8  3=# Interactions above threshold energy value
+1 2=Target
+2 2=C12
+3 2=C16
+4 2=C17
+5 2=C18
+6 2=C19
+7 2=C20
+data/raw/phase_4bcd/leeds.xlsx / KBHR Some((1, 1)) (195, 11)
+0 0=Values of natural log of critical undercooling (lnuc) calcul 3=lnq 4=lnuc
+1 4=Conc A 5=Conc B 6=Conc C 7=Conc D 8=Conc E
+2 2=C16
+data/raw/phase_4bcd/leeds.xlsx / Samples Some((1, 1)) (22, 8)
+0 0=Mole Fraction (xi) of alkanes C16-C23 in a multi-homologous  3=Mole Fraction (xi) of Alkanes
+1 2=Alkane 3=Diesel 4=Dodecane 5=Toluene
+data/raw/phase_4bcd/solubility of CO2.xlsx / Sheet1 Some((0, 0)) (162, 11)
+0 0=HBA 1=HBD 2=SMILES_HBA 3=SMILES_HBD 4=x_HBA 5=x_HBD 6=gCO2/gsolvent 7=T_C 8=P_kPa 9=uncertainty_gCO2/gDES 10=Reference
+1 0=Choline chloride 1=Tri Ethylene Glycol 2=SGMZJAMFUVOLNK-UHFFFAOYSA-M 3=ZIBGPFATKBEMQZ-UHFFFAOYSA-N 10=https://doi.org/10.1016/j.cherd.2014.02.004
+2 0=Choline chloride 1=Ethylene Glycol 2=SGMZJAMFUVOLNK-UHFFFAOYSA-M 3=LYCAIKOWRPUZTN-UHFFFAOYSA-N 10=https://doi.org/10.1016/j.cherd.2014.02.004
+3 0=Choline chloride 1=Ethylene Glycol 2=SGMZJAMFUVOLNK-UHFFFAOYSA-M 3=LYCAIKOWRPUZTN-UHFFFAOYSA-N 10=https://doi.org/10.1016/j.cherd.2014.02.004
+4 0=Choline chloride 1=Urea 2=SGMZJAMFUVOLNK-UHFFFAOYSA-M 3=XSQUKJJJFZCRTK-UHFFFAOYSA-N 10=https://doi.org/10.1016/j.cherd.2014.02.004
+5 0=Choline chloride 1=Urea 2=SGMZJAMFUVOLNK-UHFFFAOYSA-M 3=XSQUKJJJFZCRTK-UHFFFAOYSA-N 10=https://doi.org/10.1016/j.cherd.2014.02.004
+6 0=Choline chloride 1=Glycerol 2=SGMZJAMFUVOLNK-UHFFFAOYSA-M 3=PEDCQBHIVMGVHV-UHFFFAOYSA-N 10=https://doi.org/10.1016/j.cherd.2014.02.004
+7 0=Choline chloride 1=Glycerol 2=SGMZJAMFUVOLNK-UHFFFAOYSA-M 3=PEDCQBHIVMGVHV-UHFFFAOYSA-N 10=https://doi.org/10.1016/j.cherd.2014.02.004

@@ -4,27 +4,29 @@ use std::fmt::Write;
 const NAVY: &str = "0.06 0.16 0.23";
 const TEAL: &str = "0.01 0.46 0.45";
 const BLUE: &str = "0.23 0.37 0.85";
-fn safe(s: &str) -> String {
-    s.chars()
-        .map(|c| {
-            if c.is_ascii_graphic() || c == ' ' {
-                c.to_string()
-            } else {
-                c.escape_unicode().to_string()
-            }
-        })
-        .collect()
+fn safe(s: &str) -> std::borrow::Cow<'_, str> {
+    if s.bytes().all(|b| b.is_ascii_graphic() || b == b' ') {
+        return std::borrow::Cow::Borrowed(s);
+    }
+    let mut out = String::with_capacity(s.len());
+    for c in s.chars() {
+        if c.is_ascii_graphic() || c == ' ' {
+            out.push(c)
+        } else {
+            out.extend(c.escape_unicode())
+        }
+    }
+    std::borrow::Cow::Owned(out)
 }
 fn label(page: &mut String, x: f64, y: f64, size: usize, color: &str, font: usize, s: &str) {
-    let text = safe(s)
-        .replace('\\', "\\\\")
-        .replace('(', "\\(")
-        .replace(')', "\\)");
-    writeln!(
-        page,
-        "BT /F{font} {size} Tf {color} rg {x:.1} {y:.1} Td ({text}) Tj ET"
-    )
-    .unwrap()
+    write!(page, "BT /F{font} {size} Tf {color} rg {x:.1} {y:.1} Td (").unwrap();
+    for c in safe(s).chars() {
+        if matches!(c, '\\' | '(' | ')') {
+            page.push('\\');
+        }
+        page.push(c);
+    }
+    page.push_str(") Tj ET\n");
 }
 struct Doc {
     pages: Vec<String>,
@@ -200,10 +202,13 @@ impl Doc {
                 page.len()
             ))
         }
-        let mut pdf = "%PDF-1.4\n".to_owned();
+        let mut pdf = String::with_capacity(
+            objs.iter().map(String::len).sum::<usize>() + 64 * objs.len() + 256,
+        );
+        pdf.push_str("%PDF-1.4\n");
         let size = objs.len() + 1;
         let mut refs = format!("xref\n0 {size}\n0000000000 65535 f \n");
-        for (i, obj) in objs.iter().enumerate() {
+        for (i, obj) in objs.into_iter().enumerate() {
             writeln!(refs, "{:010} 00000 n ", pdf.len()).unwrap();
             writeln!(pdf, "{} 0 obj\n{}\nendobj", i + 1, obj).unwrap()
         }
@@ -239,8 +244,8 @@ pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
     ));
     d.line(&p.description);
     d.line(format!(
-        "UTC {utc}   Workbench {}   Review {}   local-logx/1   global OLS/1",
-        a.version, a.core["engine"]
+        "UTC {utc}   Workbench {}   Review {}   {}   global OLS/1",
+        a.version, a.core["engine"], a.core["curve"]
     ));
     let config = &p.config;
     d.line(format!(
@@ -328,8 +333,10 @@ pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
                     decimal(endpoint(q)),
                     q["rows"]
                 ));
-                if let Some(x) = q["linear_inverse_T_x"].as_f64() {
-                    d.line(format!("      Alternative reciprocal estimate {x:.7e}. Model spread is not a confidence interval."))
+                if let (Some(x), Some(y)) =
+                    (q["linear_inverse_T_x"].as_f64(), q["linear_T_x"].as_f64())
+                {
+                    d.line(format!("      Linear T {y:.7e}    Reciprocal {x:.7e}    Model spread has no coverage guarantee."))
                 }
             }
         }
@@ -347,6 +354,16 @@ pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
                     "No validated joint interval. {}",
                     q["reason"].as_str().unwrap_or("")
                 ))
+            }
+            if let Some(max) = c.maximum_charge_kg {
+                d.line(format!(
+                    "Maximum charge within bounds {max:.6} kg    Inventory {}",
+                    match c.inventory_robust {
+                        Some(true) => "within limit",
+                        Some(false) => "can exceed limit",
+                        None => "unspecified",
+                    }
+                ));
             }
             if let Some(cost) = m.cost {
                 d.line(format!(
@@ -424,7 +441,24 @@ pub fn export(dir: &std::path::Path, p: &Project, a: &Analysis) -> Result<String
     let title = format!("Review-{stamp}");
     let utc =
         time::OffsetDateTime::now_utc().format(&time::format_description::well_known::Rfc3339)?;
-    let data = serde_json::to_vec(&json!({"utc":utc,"project":p,"analysis":a}))?;
+    #[derive(Serialize)]
+    struct Export<'a> {
+        utc: &'a str,
+        project: &'a Project,
+        analysis: &'a Analysis,
+        model: registry::Profile,
+    }
+    let model = registry::Curve::load(&p.config)?;
+    ensure!(
+        serde_json::to_value(model)? == a.core["curve"] && p.config == a.core["configuration"],
+        "Run analysis after configuration changes"
+    );
+    let data = serde_json::to_vec(&Export {
+        utc: &utc,
+        project: p,
+        analysis: a,
+        model: model.profile(),
+    })?;
     let pdf = pdf(p, a, &utc);
     store::publish(&dir.join(format!("{title}.json")), &data)?;
     store::publish(&dir.join(format!("{title}.pdf")), &pdf)?;

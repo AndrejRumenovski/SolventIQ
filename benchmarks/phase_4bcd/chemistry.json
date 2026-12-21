@@ -1,0 +1,56 @@
+{
+  "leeds_exposure_solute_pair": {
+    "(False, False)": 4,
+    "(True, False)": 12
+  },
+  "descriptor_checks": {
+    "mw": {
+      "n": 1952,
+      "mean": 0.0005189549180334666,
+      "max": 0.011999999999716238,
+      "above_tolerance": 0
+    },
+    "heavy": {
+      "n": 1952,
+      "mean": 0.0,
+      "max": 0.0,
+      "above_tolerance": 0
+    },
+    "donors": {
+      "n": 1952,
+      "mean": 0.0,
+      "max": 0.0,
+      "above_tolerance": 0
+    },
+    "acceptors": {
+      "n": 1952,
+      "mean": 0.0,
+      "max": 0.0,
+      "above_tolerance": 0
+    },
+    "tpsa_sp": {
+      "n": 1952,
+      "mean": 0.0,
+      "max": 0.0,
+      "above_tolerance": 0
+    },
+    "logp": {
+      "n": 1952,
+      "mean": 0.0,
+      "max": 0.0,
+      "above_tolerance": 0
+    },
+    "rotors": {
+      "n": 1952,
+      "mean": 0.0,
+      "max": 0.0,
+      "above_tolerance": 0
+    },
+    "charge": {
+      "n": 1952,
+      "mean": 0.0,
+      "max": 0.0,
+      "above_tolerance": 0
+    }
+  }
+}

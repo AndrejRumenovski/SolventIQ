@@ -209,3 +209,62 @@ fn prevent_hidden_origin_and_duplicate_json() {
         .iter()
         .all(|c| c.base().is_none()));
 }
+
+#[test]
+fn profiles_roundtrip_reject_and_rollback() {
+    let mut p = Project::demo();
+    let initial = analyze(&p).unwrap();
+    let old = endpoint(&initial.core["candidates"][1]["cold"]).unwrap();
+    let d = dir();
+    for profile in registry::profiles() {
+        p.config["curve"] = json!(profile.id);
+        let a = analyze(&p).unwrap();
+        let actual = endpoint(&a.core["candidates"][1]["cold"]).unwrap();
+        let w = if profile.id == registry::Curve::Kelvin {
+            0.5
+        } else {
+            (1. / 280. - 1. / 270.) / (1. / 290. - 1. / 270.)
+        };
+        let expected = 0.005 * 2.6f64.powf(w);
+        assert!((actual - expected).abs() < 1e-14);
+        assert_eq!(a.cases[1].base().unwrap().cold_x, actual);
+        assert!(a.cases[2].base().is_none());
+        assert_eq!(
+            a.cases[0].base().unwrap().recovery,
+            initial.cases[0].base().unwrap().recovery
+        );
+        let snap = store::save(&d, &p, Some(Arc::new(a.clone())), "review").unwrap();
+        assert_eq!(analyze(&store::open(&snap).unwrap()).unwrap().core, a.core);
+        let path = report::export(&d, &p, &a).unwrap();
+        let data: serde_json::Value =
+            serde_json::from_slice(&fs::read(d.join(format!("{path}.json"))).unwrap()).unwrap();
+        assert_eq!(data["model"]["id"], json!(profile.id));
+    }
+    p.config["curve"] = json!("local-logx/9");
+    assert!(analyze(&p).is_err() && p.structural().is_err());
+    p.config["curve"] = json!("local-logx/1");
+    assert_eq!(
+        endpoint(&analyze(&p).unwrap().core["candidates"][1]["cold"]),
+        Some(old)
+    );
+}
+#[test]
+fn joint_inventory_is_distinct_from_point_feasibility() {
+    let mut p = Project::demo();
+    p.inventory_kg = Some(3.45);
+    let a = analyze(&p).unwrap();
+    let c = &a.cases[0];
+    assert!(c.base().unwrap().within);
+    assert_eq!(c.inventory_robust, Some(false));
+    assert!((c.maximum_charge_kg.unwrap() - 10. * 18.015 * 0.951 / 49.).abs() < 1e-12);
+    assert!(!c.tasks.is_empty());
+    assert_eq!(a.cases[1].inventory_robust, None);
+    assert!(analyze_with_progress(&p, |n| n < 10).is_err());
+}
+#[test]
+fn report_escaping() {
+    let mut p = Project::demo();
+    p.notes = "A (B) \\é\n".into();
+    let pdf = String::from_utf8(report::pdf(&p, &analyze(&p).unwrap(), "date")).unwrap();
+    assert!(pdf.contains(r"A \(B\) \\\\u{e9}\\u{a}"));
+}

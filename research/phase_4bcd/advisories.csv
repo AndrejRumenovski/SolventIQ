@@ -1,0 +1,2 @@
+crate,version,advisory,summary
+ttf-parser,0.25.1,"RUSTSEC-2026-0192",`ttf-parser` is unmaintained

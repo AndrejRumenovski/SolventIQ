@@ -321,6 +321,10 @@ impl App {
                     RichText::new("Fit vs 1/T").color(AMBER),
                 );
             });
+            u.label(small(format!(
+                "Local model   {}    /    Switch in Settings",
+                a.core["curve"].as_str().unwrap_or_default()
+            )));
             curve(u, c, a, self.show_local, self.show_fit);
             u.label(small("Circles mark input locations. Bars show supplied u(x) where available, clipped at zero. Fits are diagnostic. No calibrated interval."));
             u.horizontal_wrapped(|u| {
@@ -580,6 +584,22 @@ impl App {
                 }
             });
             u.add_space(8.);
+            let case = &a.cases[self.selected];
+            if let Some(max) = case.maximum_charge_kg {
+                let text = match case.inventory_robust {
+                    Some(false) => "Inventory may be exceeded",
+                    Some(true) => "Within inventory",
+                    None => "No inventory limit supplied",
+                };
+                u.colored_label(
+                    if case.inventory_robust == Some(false) {
+                        RED
+                    } else {
+                        INK
+                    },
+                    format!("Maximum charge within bounds    {max:.4} kg    /    {text}"),
+                );
+            }
             let q = &a.core["candidates"][self.selected]["uncertainty"];
             if let Some(b) = q["recovery"].as_array() {
                 u.label(format!(
@@ -679,6 +699,26 @@ impl App {
     pub fn settings(&mut self, ui: &mut Ui) {
         panel(ui, |u| {
             title(u, "Project and compound");
+            let mut model = registry::Curve::load(&self.p.config).expect("validated model");
+            let initial = model;
+            u.horizontal_wrapped(|u| {
+                u.label("Interpolation");
+                for option in registry::profiles() {
+                    u.selectable_value(&mut model, option.id, option.label)
+                        .on_hover_text(option.limits);
+                }
+            });
+            if model != initial {
+                self.p.config["curve"] = serde_json::json!(model);
+            }
+            u.label(small(format!(
+                "{}   •   Exact measurements take priority. Recheck joint bounds after edits.",
+                self.p
+                    .config
+                    .get("curve")
+                    .and_then(|v| v.as_str())
+                    .unwrap_or("local-logx/1")
+            )));
             u.horizontal_wrapped(|u| {
                 field(u, "Project", &mut self.p.name, 198.);
                 field(u, "Compound", &mut self.p.compound, 170.);

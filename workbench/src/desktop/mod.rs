@@ -179,6 +179,7 @@ struct App {
     path: String,
     preview: Option<Table>,
     pending: Option<Pending>,
+    progress: Option<Arc<std::sync::atomic::AtomicUsize>>,
     page: usize,
     order: usize,
     desc: bool,
@@ -215,12 +216,19 @@ impl App {
         });
     }
     fn review(&mut self) {
+        if self.pending.is_some() {
+            return;
+        }
+        let job = Arc::new(std::sync::atomic::AtomicUsize::new(0));
+        self.progress = Some(job.clone());
         let p = self.p.clone();
         self.a = None;
         self.job(
             "Validating observations and computing balances",
             move || {
-                let a = analyze(&p)?;
+                let a = analyze_with_progress(&p, |rows| {
+                    job.fetch_max(rows, std::sync::atomic::Ordering::Relaxed) != usize::MAX
+                })?;
                 Ok(Done::Open(
                     Box::new(p),
                     Some(Arc::new(a)),
@@ -280,6 +288,7 @@ impl App {
             )),
         };
         self.pending = None;
+        self.progress = None;
         self.err = false;
         match r {
             Err(e) => self.fail(format!("{e:#}")),
@@ -415,7 +424,17 @@ impl eframe::App for App {
                 ui.horizontal(|ui| {
                     if busy {
                         ui.spinner();
-                        if ui
+                        if let Some(job) = &self.progress {
+                            let n = job.load(std::sync::atomic::Ordering::Relaxed);
+                            if n == usize::MAX {
+                                ui.label("Cancelling analysis");
+                            } else {
+                                ui.label(format!("{n} rows read"));
+                                if ui.button("Cancel analysis").clicked() {
+                                    job.store(usize::MAX, std::sync::atomic::Ordering::Relaxed);
+                                }
+                            }
+                        } else if ui
                             .button("Stop waiting")
                             .on_hover_text(
                                 "Discards the response. A write already underway can finish.",
@@ -516,6 +535,7 @@ pub fn launch(input: Option<Project>) -> Result<()> {
                 path: String::new(),
                 preview: None,
                 pending: None,
+                progress: None,
                 page: 0,
                 order: 0,
                 desc: false,

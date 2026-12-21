@@ -26,6 +26,8 @@ pub struct Estimate {
     pub nearest: f64,
     pub weighted: f64,
     pub sd: f64,
+    /// Local estimate for controlled comparisons only.
+    pub local: f64,
 }
 fn kernel(x: &Features, y: &Features) -> f64 {
     let scales = [100., 7., 1., 2., 40., 2., 3., 1.];
@@ -111,12 +113,16 @@ impl Panel {
         let m = self.observed.len().max(1) as f64;
         let shift = self.observed.iter().map(|p| p.1).sum::<f64>() / m;
         let center = self.observed.iter().map(|p| self.base[p.0]).sum::<f64>() / m;
+        let (mut local_sum, mut local_weight) = (0., 0.);
         let (mut num, mut den, mut weights, mut sum) = (0., 0.3, 0., 0.);
         for &(j, r) in &self.observed {
             let a = self.base[j] - center;
             num += a * (r - shift);
             den += a * a;
             let w = self.prior[i][j] - 0.42;
+            let sharp = w.powi(8);
+            local_sum += sharp * r;
+            local_weight += sharp;
             weights += w;
             sum += w * r;
         }
@@ -128,6 +134,11 @@ impl Panel {
         let b = self.base[i];
         Ok(Estimate {
             gp: b + self.residual[i],
+            local: b + if local_weight > 0. {
+                local_sum / local_weight
+            } else {
+                shift
+            },
             offset: b + shift,
             affine: b + shift + (b - center) * num / den,
             nearest: b + nearest,
@@ -155,5 +166,6 @@ mod tests {
         assert!((p.estimate(0).unwrap().gp + 2. - 0.7 / 0.7324).abs() < 1e-12);
         assert!(p.observe(1, -1.).is_err());
         assert!(p.next_reference().is_none());
+        assert!((p.estimate(0).unwrap().local + 1.).abs() < 1e-12);
     }
 }

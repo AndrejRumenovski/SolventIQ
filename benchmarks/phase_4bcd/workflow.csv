@@ -1,0 +1,4 @@
+arm,first_ms,median_5_ms,min_ms,max_ms,sheet_generation_ms,human_effort
+workbench,3.779,3.491,3.201,3.602,NA,unobserved
+legacy,2.234,1.912,1.751,2.129,NA,unobserved
+calc,1380.336,252.35,248.17,258.005,20.938,unobserved

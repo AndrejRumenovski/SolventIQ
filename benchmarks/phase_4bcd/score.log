@@ -1,0 +1,6 @@
+   Compiling solventiq-review v0.3.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/crates/review)
+   Compiling solventiq-campaign v0.4.1 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/experiments/phase_4bcd)
+    Finished `release` profile [optimized] target(s) in 3.11s
+     Running `target/p3/release/solventiq-campaign score`
+score trial 0 A: 0.7997602328040581
+score trial 16 G: 0.7482306018395759

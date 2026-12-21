@@ -1,0 +1,4 @@
+   Compiling solventiq-campaign v0.4.1 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/experiments/phase_4bcd)
+    Finished `release` profile [optimized] target(s) in 1.90s
+     Running `target/p3/release/ingestion`
+Legacy exact DOI match false

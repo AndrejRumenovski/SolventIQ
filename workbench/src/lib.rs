@@ -9,6 +9,7 @@ use std::{
     sync::Arc,
 };
 pub mod input;
+pub use solventiq_review::registry;
 pub mod report;
 pub mod store;
 pub use input::*;
@@ -111,6 +112,7 @@ impl Project {
             .unwrap_or_else(|| id.to_owned())
     }
     pub fn structural(&self) -> Result<()> {
+        registry::Curve::load(&self.config)?;
         ensure!(
             self.config["candidates"].is_array()
                 && self.config["candidates"].as_array().unwrap().len() <= 128
@@ -232,6 +234,10 @@ pub struct Case {
     pub scenarios: Vec<Mass>,
     pub tasks: Vec<String>,
     pub pareto: bool,
+    #[serde(default)]
+    pub maximum_charge_kg: Option<f64>,
+    #[serde(default)]
+    pub inventory_robust: Option<bool>,
 }
 impl Case {
     pub fn base(&self) -> Option<&Mass> {
@@ -250,7 +256,10 @@ fn num(v: &Value) -> Result<f64> {
     v.as_f64().context("Missing numeric configuration")
 }
 pub fn endpoint(v: &Value) -> Option<f64> {
-    v["x"].as_f64().or(v["linear_T_x"].as_f64())
+    v["x"]
+        .as_f64()
+        .or(v["selected_x"].as_f64())
+        .or(v["linear_T_x"].as_f64())
 }
 fn advice(code: &str) -> &'static str {
     match code {
@@ -294,6 +303,13 @@ fn normalized(r: &[String], sm: f64, m: f64) -> Option<(f64, f64)> {
     (k.is_finite() && k > 0. && x > 0. && x < 1.).then_some((k, x))
 }
 pub fn analyze(p: &Project) -> Result<Analysis> {
+    analyze_with_progress(p, |_| true)
+}
+pub fn analyze_with_progress(
+    p: &Project,
+    mut progress: impl FnMut(usize) -> bool,
+) -> Result<Analysis> {
+    ensure!(progress(0), "Analysis cancelled");
     p.structural()?;
     ensure!(
         !p.name.trim().is_empty() && !p.compound.trim().is_empty() && !p.campaign.trim().is_empty(),
@@ -327,6 +343,9 @@ pub fn analyze(p: &Project) -> Result<Analysis> {
         table.source.mapping.clone_from(&src.mapping);
         for (li, r) in table.records()?.into_iter().enumerate() {
             ensure!(rows.len() < MAX_ROWS, "Split campaigns above 20000 rows");
+            if rows.len().is_multiple_of(256) {
+                ensure!(progress(rows.len()), "Analysis cancelled");
+            }
             let id = &r[2];
             let sm = solvents
                 .iter()
@@ -380,12 +399,14 @@ pub fn analyze(p: &Project) -> Result<Analysis> {
             });
         }
     }
+    ensure!(progress(rows.len()), "Analysis cancelled");
     let mut core = solventiq_review::analyze(&c.to_string(), &String::from_utf8(w.into_inner()?)?)?;
     let mut cases = vec![];
     for (s, v) in solvents
         .iter()
         .zip(core["candidates"].as_array_mut().unwrap())
     {
+        ensure!(progress(rows.len()), "Analysis cancelled");
         let id = s["id"].as_str().unwrap().to_string();
         if failed.contains(&id) {
             *v = json!({"id":id,"class":"INVALID SCIENTIFIC INPUT","reason":"METADATA","diagnostics":v["diagnostics"]})
@@ -501,6 +522,26 @@ pub fn analyze(p: &Project) -> Result<Analysis> {
                 }
             }
         }
+        let mut maximum_charge_kg = None;
+        let mut inventory_robust = None;
+        if v["uncertainty"]["recovery"].is_array() {
+            let h = num(&s["bounds"]["hot_x"][0])?;
+            let l = num(&s["bounds"]["cold_x"][1])?;
+            let charge = cooling(h, l, p.feed_mol, num(&c["loading"])?)?.primary_mol
+                * num(&s["g_mol"])?
+                / 1000.;
+            ensure!(
+                charge.is_finite() && charge > 0.,
+                "Unsupported charge bound"
+            );
+            maximum_charge_kg = Some(charge);
+            inventory_robust = p.inventory_kg.map(|limit| charge <= limit);
+            if inventory_robust == Some(false) {
+                let msg=format!("Joint bounds allow {charge:.6} kg, exceeding inventory. Confirm the hot endpoint or review the approved inventory.");
+                warn("Limit", &id, msg.clone());
+                tasks.push(msg);
+            }
+        }
         let fits = [false, true]
             .into_iter()
             .filter_map(|b| Fit::new(&points, b))
@@ -514,6 +555,8 @@ pub fn analyze(p: &Project) -> Result<Analysis> {
             tasks,
             fits,
             pareto: false,
+            maximum_charge_kg,
+            inventory_robust,
         });
     }
     let frontier: Vec<_> = cases

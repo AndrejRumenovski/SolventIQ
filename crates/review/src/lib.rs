@@ -1,7 +1,9 @@
 //! Offline comparison of measured single-solvent curves. No prediction
 //! weights or site approvals are distributed with this workflow.
 pub mod condition;
+pub mod registry;
 use anyhow::{ensure, Context, Result};
+use registry::Curve;
 use serde::Deserialize;
 use serde_json::{json, Value};
 use sha2::{Digest, Sha256};
@@ -16,6 +18,8 @@ use std::collections::{BTreeMap, BTreeSet};
 #[derive(Deserialize)]
 #[serde(deny_unknown_fields)]
 struct Config {
+    #[serde(default)]
+    curve: Curve,
     schema: String,
     solute: String,
     solute_g_mol: f64,
@@ -145,7 +149,7 @@ fn parse(r: &csv::StringRecord, n: usize, c: &Config, s: &Solvent) -> Result<Poi
         row: n,
     })
 }
-fn at(v: &[Point], k: f64) -> Result<(&'static str, Option<f64>, Value)> {
+fn at(v: &[Point], k: f64, curve: Curve) -> Result<(&'static str, Option<f64>, Value)> {
     if let Some(p) = v.iter().find(|p| (p.t.0 - k).abs() <= 1e-8) {
         return Ok((
             MEASURED,
@@ -167,7 +171,11 @@ fn at(v: &[Point], k: f64) -> Result<(&'static str, Option<f64>, Value)> {
     ensure!(valid_x(direct) && valid_x(inverse), "CURVE_OUT_OF_DOMAIN");
     Ok((
         kind,
-        Some(direct),
+        Some(if curve == Curve::Kelvin {
+            direct
+        } else {
+            inverse
+        }),
         json!({"class":kind,"k":k,"rows":[a.row,b.row],"linear_T_x":direct,"linear_inverse_T_x":inverse,"spread_log10":(direct.log10()-inverse.log10()).abs(),"spread_is_interval":false}),
     ))
 }
@@ -239,8 +247,15 @@ fn review(
     if v.iter().any(|p| p.t.0 < lo || p.t.0 > hi) {
         return Ok(stop(UNKNOWN, "ANCHOR_OUTSIDE_WINDOW", &notes));
     }
-    let (ck, cold, cd) = at(&v, c.cold_k)?;
-    let (hk, hot, hd) = at(&v, c.hot_k)?;
+    let (ck, cold, mut cd) = at(&v, c.cold_k, c.curve)?;
+    let (hk, hot, mut hd) = at(&v, c.hot_k, c.curve)?;
+    if c.curve == Curve::Reciprocal {
+        for item in [&mut hd, &mut cd] {
+            if let Some(x) = item["linear_inverse_T_x"].as_f64() {
+                item["selected_x"] = json!(x)
+            }
+        }
+    }
     let class = [SHORT, EXTRA, INTERP, MEASURED]
         .into_iter()
         .find(|&x| x == ck || x == hk)
@@ -259,7 +274,7 @@ fn review(
         gross.is_none_or(|v| v.is_finite() && v > 0.),
         "NUMERICAL_RANGE"
     );
-    report["equilibrium"] = json!({"recovery":bal.recovery,"gross_kg_kg":gross,"basis":"one mol initial solute, log x linear in K for interpolation","point_floor_met":bal.recovery>=c.floor,"point_gross_within_limit":gross.map(|g|g<=c.max_gross_kg_kg)});
+    report["equilibrium"] = json!({"recovery":bal.recovery,"gross_kg_kg":gross,"basis":if c.curve==Curve::Kelvin{"one mol initial solute, log x linear in K for interpolation"}else{"one mol initial solute, log x linear in reciprocal K for interpolation"},"point_floor_met":bal.recovery>=c.floor,"point_gross_within_limit":gross.map(|g|g<=c.max_gross_kg_kg)});
     if let Some(b) = &s.bounds {
         ensure!(
             text(&b.record) && b.max_log10_width > 0.,
@@ -367,6 +382,6 @@ pub fn analyze(config: &str, csv_text: &str) -> Result<Value> {
         })
         .collect::<Vec<_>>();
     Ok(
-        json!({"schema":"solventiq/report/1","engine":env!("CARGO_PKG_VERSION"),"curve":"local-logx/1","config_sha256":digest(config),"csv_sha256":digest(csv_text),"configuration":serde_json::from_str::<Value>(config)?,"original_config":config,"original_csv":csv_text,"candidates":reports,"scope":"Confidential review. Equilibrium only. No recommendation, isolated yield, process safety or phase certification."}),
+        json!({"schema":"solventiq/report/1","engine":env!("CARGO_PKG_VERSION"),"curve":c.curve,"config_sha256":digest(config),"csv_sha256":digest(csv_text),"configuration":serde_json::from_str::<Value>(config)?,"original_config":config,"original_csv":csv_text,"candidates":reports,"scope":"Confidential review. Equilibrium only. No recommendation, isolated yield, process safety or phase certification."}),
     )
 }

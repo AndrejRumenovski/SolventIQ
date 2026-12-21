@@ -202,3 +202,55 @@ impl Activity for Nrtl {
         finite(t21 * (x2 * g21 / d1).powi(2) + t12 * g12 * (x2 / d2).powi(2))
     }
 }
+
+/// A fixed isotherm avoids recomputing two interaction exponentials per
+/// residual. Reject a temperature change instead of silently reusing terms.
+#[derive(Clone, Copy, Debug)]
+pub struct IsothermalNrtl {
+    t: Kelvin,
+    tau: [f64; 2],
+    g: [f64; 2],
+}
+impl Nrtl {
+    pub fn prepare(&self, t: Kelvin) -> Result<IsothermalNrtl> {
+        if finite(self.alpha)? < 0. {
+            return Err(Failure::InvalidUnitsOrValue);
+        }
+        let tau = [finite(self.b12_k / t.0)?, finite(self.b21_k / t.0)?];
+        let g = tau.map(|x| (-self.alpha * x).exp());
+        for a in g {
+            if finite(a)? == 0. {
+                return Err(Failure::OutsideFusionDomain);
+            }
+        }
+        Ok(IsothermalNrtl { t, tau, g })
+    }
+}
+impl Activity for IsothermalNrtl {
+    fn ln_gamma(&self, t: Kelvin, x: MoleFraction) -> Result<f64> {
+        if self.t != t {
+            return Err(Failure::InvalidUnitsOrValue);
+        }
+        let [a, b] = self.tau;
+        let [u, v] = self.g;
+        let y = 1. - x.0;
+        finite(b * (y * v / (x.0 + y * v)).powi(2) + a * u * (y / (y + x.0 * u)).powi(2))
+    }
+}
+impl IsothermalNrtl {
+    /// Local curvature of G_mix/(RT) for the binary solution. Nonpositive
+    /// values rule out strict local stability. Positive does not rule out
+    /// demixing at finite separation or another solid.
+    pub fn curvature(&self, x: MoleFraction) -> Result<f64> {
+        let [a, b] = self.tau;
+        let [u, v] = self.g;
+        let y = 1. - x.0;
+        if y <= 0. {
+            return Err(Failure::InvalidUnitsOrValue);
+        }
+        finite(
+            1. / (x.0 * y)
+                - 2. * (b * v * v / (x.0 + y * v).powi(3) + a * u * u / (y + x.0 * u).powi(3)),
+        )
+    }
+}

@@ -129,3 +129,34 @@ fn errors_propagate() {
     assert!(s.solve(k(300.), &Ideal, [x(1.), x(0.9)], 128).is_err());
     assert!(s.solve(k(300.), &Ideal, [x(0.01), x(0.9)], 0).is_err());
 }
+
+#[test]
+fn fixed_temperature_curvature_and_equivalence() {
+    for t in [k(275.), k(310.), k(355.)] {
+        let model = nrtl();
+        let fast = model.prepare(t).unwrap();
+        for i in 1..100 {
+            let a = i as f64 / 100.;
+            assert_eq!(model.ln_gamma(t, x(a)), fast.ln_gamma(t, x(a)));
+            // binary Gibbs-Duhem gives g'' = (1/x + d ln gamma_1/dx)/(1-x).
+            let h = 1e-6;
+            let at = |u| model.ln_gamma(t, x(u)).unwrap();
+            let check = (a.recip() + (at(a + h) - at(a - h)) / (2. * h)) / (1. - a);
+            assert!((check - fast.curvature(x(a)).unwrap()).abs() < 2e-7);
+        }
+        assert_eq!(
+            fast.ln_gamma(k(322.), x(0.3)),
+            Err(Failure::InvalidUnitsOrValue)
+        );
+        assert!(fast.curvature(x(1.)).is_err());
+    }
+    // Symmetric regular-solution counterexample in the alpha=0 limit.
+    let m = Nrtl {
+        b12_k: 450.,
+        b21_k: 450.,
+        alpha: 0.,
+    }
+    .prepare(k(300.))
+    .unwrap();
+    assert!(m.curvature(x(0.6)).unwrap() < 0.);
+}

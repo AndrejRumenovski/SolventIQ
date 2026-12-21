@@ -1,2 +1,7 @@
 id,scope,state,evidence
 P0,desktop,baseline,benchmarks/phase_4/profile.csv
+P1,paired Linux batch,verified,benchmarks/phase_4bcd/paired.csv
+P2,CPU kernels,measured,benchmarks/phase_4bcd/kernels.csv
+P3,CUDA,transfer limited,benchmarks/phase_4bcd/gpu.csv
+P4,BitMako,folded only,benchmarks/phase_4bcd/bit.csv
+P5,external probes,measured,benchmarks/phase_4bcd/probes.log

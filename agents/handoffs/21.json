@@ -3,19 +3,35 @@
   "responsibilities": [
     "single lead for Phases 4B-4D"
   ],
-  "status": "engineering and research",
+  "status": "verification and report",
   "completed": [
     "reviewed historical evidence and isolated development",
     "pinned replay",
     "19 forest trials",
-    "FastSolv replay"
+    "FastSolv replay",
+    "14 Workbench tests",
+    "historical scoring",
+    "22 raw files hashed",
+    "paired profiling",
+    "Leeds one-source case",
+    "FeOs and StericX replay",
+    "independent code-path audit"
   ],
   "sources": [
     "https://archive.researchdata.leeds.ac.uk/1075/",
-    "https://zenodo.org/records/13943074"
+    "https://zenodo.org/records/13943074",
+    "https://zenodo.org/records/20609958",
+    "https://zenodo.org/records/15604045",
+    "https://zenodo.org/records/15255508"
   ],
   "files": [
-    "tmp/4bcd/base.log"
+    "benchmarks/phase_4bcd",
+    "research/phase_4bcd",
+    "experiments/phase_4bcd",
+    "scripts/phase_4bcd",
+    "workbench",
+    "crates/review",
+    "crates/thermodynamics"
   ],
   "findings": [
     "bd682fe product source matches 6625d40"
@@ -28,7 +44,7 @@
     "local pinned inputs"
   ],
   "next_actions": [
-    "historical scoring",
-    "application qualification"
+    "final QA",
+    "scorecards and report"
   ]
 }

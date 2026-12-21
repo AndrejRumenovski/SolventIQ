@@ -1,0 +1,66 @@
+   Compiling solventiq-thermodynamics v0.1.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/crates/thermodynamics)
+   Compiling solventiq-review v0.3.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/crates/review)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 7.72s
+     Running unittests src/lib.rs (target/p3/debug/deps/solventiq_review-da1daf8dd3e5677e)
+
+running 1 test
+test condition::tests::guard_and_update ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/p3/debug/deps/solventiq_review-ae42b2072084a798)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/review.rs (target/p3/debug/deps/review-606380ba648e8f60)
+
+running 8 tests
+test classes_and_balance ... ok
+test optional_console_summary ... ok
+test duplicates_and_reproducibility ... ok
+test binary_refuses_overwrite ... ok
+test reject_alias_and_bounds ... ok
+test restrictions_precede_review ... ok
+test malformed ... ok
+test monotone_interpolation ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running unittests src/lib.rs (target/p3/debug/deps/solventiq_thermodynamics-c57e83c04a6f2335)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/p3/debug/deps/solventiq_thermodynamics-ca9c545b9ea1eaaa)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/numerical.rs (target/p3/debug/deps/numerical-07ba545099e9fd8b)
+
+running 6 tests
+test domain_checks ... ok
+test published_liquid_reference ... ok
+test melting_and_ideal_limits ... ok
+test fixed_temperature_curvature_and_equivalence ... ok
+test errors_propagate ... ok
+test independent_reference ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_review
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_thermodynamics
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,7 @@
+   Compiling solventiq-review v0.3.0 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/crates/review)
+   Compiling solventiq-campaign v0.4.1 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/experiments/phase_4bcd)
+    Finished `release` profile [optimized] target(s) in 2.83s
+     Running `target/p3/release/ingestion`
+incompatible C18 Cc1ccccc1 count 5
+incompatible C23 CCCCCCCCCCCC count 5
+Legacy exact DOI match false
