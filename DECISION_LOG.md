@@ -54,3 +54,6 @@ Retain CPU and measured calculations. Check calibrated candidate sets as a post 
 
 ### EF6
 Preserve approximate molar comparison separately. Test archived Hsieh refit as a secondary physical sensitivity.
+
+### EF7
+Keep all molecular and equilibrium research predictors isolated from production until phase and external validation.

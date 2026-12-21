@@ -13,3 +13,4 @@ EF3,interval widths,failed,benchmarks/phase_4e/calibration.csv
 EF4,Linux maintenance warning,open,research/phase_4e/advisories.csv
 EF5,20 notice gaps,open,benchmarks/phase_4e/package-test.log
 EF6,SolProp volume convention,unresolved,benchmarks/phase_4e/ambient.log
+EF7,phase and activity training overlap,open,reports/phase_4e/THERMODYNAMIC_QUALIFICATION.md

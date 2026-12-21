@@ -4,6 +4,7 @@ mod intake;
 mod menu;
 mod mix;
 mod net;
+mod physical_check;
 use anyhow::{ensure, Result};
 use sha2::{Digest, Sha256};
 use solventiq_chemistry::{features, Features};
@@ -191,7 +192,9 @@ fn main() -> Result<()> {
     let d = load("dev")?;
     match stage.as_str() {
         "intake" => intake::ingest(&d),
+        "physical-check" => physical_check::run(d),
         "cosmo" => cosmo::run(&d),
+        "equilibrium" => cosmo::solve(d),
         "dev" | "final" => net::run(&d, stage == "dev"),
         "evaluate" => eval::run(&d),
         "mix" => mix::run(),

@@ -50,3 +50,6 @@ Clean Linux release, 90 tests per profile and byte-identical retraining verified
 
 ## EF6 • 21 December 2026
 Public SolProp external run reproduced twice. Decision set screening retained too many candidates.
+
+## EF7 • 21 December 2026
+COSMO-SAC 2010 composition solve verified on 1317 retrospective DSC and surface cases.

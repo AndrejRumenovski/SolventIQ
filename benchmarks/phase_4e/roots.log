@@ -1,0 +1,5 @@
+   Compiling solventiq-ef v0.4.2 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/experiments/phase_4e)
+    Finished `release` profile [optimized] target(s) in 4.75s
+hsieh_defaults n=1317 MAE=0.3954226708986784 max |ln mismatch|=7.700187154568994e-10
+final_params n=1317 MAE=0.34187538096293907 max |ln mismatch|=1.2126344373086795e-9
+1.24 seconds elapsed 227300 KiB peak

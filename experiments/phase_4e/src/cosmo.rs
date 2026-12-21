@@ -195,3 +195,89 @@ mod tests {
         assert!(factors(&[1.], &[0.2], 1).is_none());
     }
 }
+
+fn root(ideal: f64, gamma: impl Fn(f64) -> Option<f64>) -> Option<f64> {
+    let f = |y: f64| Some(y + gamma(10f64.powf(y))? / LN_10 - ideal);
+    let (mut l, mut h) = (-14., (1. - 1e-12_f64).log10());
+    if !(f(l)? <= 0. && f(h)? >= 0.) {
+        return None;
+    }
+    for _ in 0..45 {
+        let m = (l + h) * 0.5;
+        let err = f(m)?;
+        if err.abs() <= 1e-10 {
+            return Some(m);
+        }
+        if err > 0. {
+            h = m
+        } else {
+            l = m
+        }
+    }
+    let m = (l + h) * 0.5;
+    (f(m)?.abs() < 1e-8).then_some(m)
+}
+pub fn solve(d: Data) -> Result<()> {
+    let profiles: Map<String, Vec<f64>> =
+        serde_json::from_slice(&fs::read(format!("{TRACE}/profiles.json"))?)?;
+    let cfg: serde_json::Value = serde_json::from_slice(&fs::read(
+        "data/raw/phase_2/20672192/sequential_final_params.json",
+    )?)?;
+    let mut w = csv::Writer::from_path(format!("{OUT}/equilibrium.csv"))?;
+    w.write_record("coefficients,n,groups,accepted,failed,ideal_mae,joint_mae,root_mae,delta_ideal,lo_ideal,hi_ideal,delta_joint,lo_joint,hi_joint".split(','))?;
+    let mut tr = csv::Writer::from_path(format!("{TRACE}/equilibrium.csv"))?;
+    tr.write_record("params,id,group,observed,ideal,joint,root".split(','))?;
+    let priors = eval::read()?;
+    for tag in ["hsieh_defaults", "final_params"] {
+        let p = Params(
+            ["A_ES", "B_ES", "c_OH_OH", "c_OH_OT", "c_OT_OT"]
+                .map(|n| cfg[tag][n].as_f64().unwrap()),
+        );
+        let rows = d
+            .pure
+            .iter()
+            .filter(|r| r.fold == 0)
+            .filter_map(|r| {
+                Some((
+                    r,
+                    r.ideal?,
+                    profiles.get(&d.mol[r.s].key)?,
+                    profiles.get(&d.mol[r.b].key)?,
+                ))
+            })
+            .collect::<Vec<_>>();
+        let roots = rows
+            .par_iter()
+            .map(|(r, y, a, b)| root(*y, |x| activity(a, b, r.t, x, p)))
+            .collect::<Vec<_>>();
+        let mut groups = Set::new();
+        let (mut di, mut dj, mut m) = (vec![], vec![], [0.; 3]);
+        let n = rows.len();
+        for ((r, y, _, _), v) in rows.into_iter().zip(roots) {
+            let j = priors["dsc_joint"][&r.n].0;
+            tr.serialize((tag, r.n, r.group, r.y, y, j, v))?;
+            let Some(z) = v else { continue };
+            groups.insert(r.group);
+            let (a, b, c) = ((r.y - y).abs(), (r.y - j).abs(), (r.y - z).abs());
+            di.push((r.group, c - a, 1.));
+            dj.push((r.group, c - b, 1.));
+            m[0] += a;
+            m[1] += b;
+            m[2] += c;
+        }
+        let k = di.len();
+        ensure!(k > 0);
+        let [a, b, c] = m.map(|v| v / k as f64);
+        let [e, f, g] = eval::ci(&di);
+        let [h, i, j] = eval::ci(&dj);
+        w.serialize((tag, n, groups.len(), k, n - k, a, b, c, e, f, g, h, i, j))?;
+    }
+    tr.flush()?;
+    Ok(w.flush()?)
+}
+#[test]
+fn root_checks() {
+    assert!((root(-3., |_| Some(2f64.ln())).unwrap() + 3. + 2f64.log10()).abs() < 1e-9);
+    assert!(root(-20., |_| Some(0.)).is_none());
+    assert!(root(-3., |_| None).is_none());
+}
