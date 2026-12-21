@@ -90,8 +90,9 @@ impl Table {
                 (h, rows)
             }
             "json" => {
-                let v: Vec<BTreeMap<String, Value>> =
+                let unique: Vec<UniqueRecord> =
                     serde_json::from_slice(&b).context("Use an array of flat JSON objects")?;
+                let v: Vec<_> = unique.into_iter().map(|row| row.0).collect();
                 let h: Vec<_> = v
                     .iter()
                     .flat_map(|x| x.keys().cloned())
@@ -122,7 +123,7 @@ impl Table {
                     let e = zip.by_index(i)?;
                     bytes = bytes.saturating_add(e.size());
                     ensure!(
-                        bytes <= 32 * 1024 * 1024 && !e.name().to_lowercase().ends_with(".bin"),
+                        bytes <= 32 * 1024 * 1024 && !e.name()?.to_lowercase().ends_with(".bin"),
                         "Large or embedded workbook unsupported"
                     )
                 }
@@ -181,6 +182,18 @@ impl Table {
             map.len() == FIELDS.len() && map[..12].iter().all(Option::is_some),
             "Map the twelve required fields"
         );
+        for (i, key) in FIELDS.iter().enumerate().skip(12) {
+            if let Some(c) = self
+                .headers
+                .iter()
+                .position(|h| h.trim().eq_ignore_ascii_case(key))
+            {
+                ensure!(
+                    map[i] == Some(c),
+                    "Retain recognized metadata columns, including origin and evidence"
+                );
+            }
+        }
         let used = map.iter().flatten().collect::<BTreeSet<_>>();
         ensure!(
             used.len() == map.iter().flatten().count()
@@ -196,5 +209,32 @@ impl Table {
                     .collect()
             })
             .collect())
+    }
+}
+
+// Ordinary JSON maps would silently keep just the last occurrence.
+struct UniqueRecord(BTreeMap<String, Value>);
+impl<'de> Deserialize<'de> for UniqueRecord {
+    fn deserialize<D: serde::Deserializer<'de>>(d: D) -> std::result::Result<Self, D::Error> {
+        struct ReadRecord;
+        impl<'de> serde::de::Visitor<'de> for ReadRecord {
+            type Value = UniqueRecord;
+            fn expecting(&self, f: &mut std::fmt::Formatter) -> std::fmt::Result {
+                f.write_str("unique flat field names")
+            }
+            fn visit_map<A: serde::de::MapAccess<'de>>(
+                self,
+                mut m: A,
+            ) -> std::result::Result<Self::Value, A::Error> {
+                let mut t = BTreeMap::new();
+                while let Some((k, v)) = m.next_entry()? {
+                    if t.insert(k, v).is_some() {
+                        return Err(serde::de::Error::custom("duplicate JSON field"));
+                    }
+                }
+                Ok(UniqueRecord(t))
+            }
+        }
+        d.deserialize_map(ReadRecord)
     }
 }

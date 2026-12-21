@@ -392,6 +392,16 @@ pub fn analyze(p: &Project) -> Result<Analysis> {
         }
         let class = v["class"].as_str().unwrap().to_string();
         let mut tasks = vec![];
+        if v["diagnostics"]
+            .as_array()
+            .is_some_and(|d| d.iter().any(|m| m["code"] == "CONFLICT"))
+            && !class.starts_with("EXCLUDED")
+        {
+            tasks.push(
+                "Reconcile conflicting replicates against the lab record before using this curve."
+                    .into(),
+            )
+        }
         for d in v["diagnostics"].as_array().unwrap() {
             let code = d["code"].as_str().unwrap_or("");
             warn(

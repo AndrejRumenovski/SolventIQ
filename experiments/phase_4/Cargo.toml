@@ -1,0 +1,20 @@
+[workspace]
+[package]
+name="workbench-evidence"
+version="0.1.0"
+edition="2021"
+publish=false
+[dependencies]
+csv="1"
+solventiq-crystallization={path="../../crates/crystallization"}
+solventiq-uncertainty={path="../../crates/uncertainty"}
+[[bin]]
+name="stress"
+path="stress.rs"
+[dependencies.serde_json]
+version = "1"
+[dependencies.semver]
+version = "1"
+[[bin]]
+name="advisories"
+path="advisories.rs"

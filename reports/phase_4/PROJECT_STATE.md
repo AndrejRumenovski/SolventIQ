@@ -10,3 +10,5 @@ The 16 libraries and tools cover ingestion, provenance, chemistry, quality, sche
 - Core implemented. Imported original bytes and mapped rows feed the existing review and balance engines with separate diagnostic fits and snapshots. Next, build and exercise native workspaces.
 
 - Interactive workflow. Eight workspaces rendered and Linux GUI import replacement matched CLI results on reopen. Next, test failures and historical sensitivity.
+
+- Scientific stress and automated workflow complete. Opposing errors caused 15 invalid choices among 201 and Calc reproduced four balances. Next, perform a clean release build and qualification audit.

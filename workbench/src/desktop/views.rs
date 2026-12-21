@@ -392,7 +392,18 @@ impl App {
                     .selected_text(&self.p.goal)
                     .show_ui(u, |u| {
                         for s in GOALS {
-                            u.selectable_value(&mut self.p.goal, s.to_owned(), s);
+                            if u.selectable_value(&mut self.p.goal, s.to_owned(), s)
+                                .clicked()
+                            {
+                                self.order = match s {
+                                    "Higher hot x" => 4,
+                                    "Higher recovery" => 5,
+                                    "Lower gross demand" => 6,
+                                    "Lower solvent cost" => 7,
+                                    _ => 8,
+                                };
+                                self.desc = matches!(self.order, 4 | 5 | 8);
+                            }
                         }
                     });
                 u.label(small(
@@ -415,6 +426,9 @@ impl App {
                 }
             };
             indices.sort_by(|&i, &j| {
+                if self.order >= 2 && val(i).is_some() != val(j).is_some() {
+                    return val(j).is_some().cmp(&val(i).is_some());
+                }
                 let mut o = match self.order {
                     0 => a.cases[i].id.cmp(&a.cases[j].id),
                     1 => a.cases[i].class.cmp(&a.cases[j].class),

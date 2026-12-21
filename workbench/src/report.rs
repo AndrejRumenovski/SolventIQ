@@ -357,7 +357,8 @@ pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
 pub fn export(dir: &std::path::Path, p: &Project, a: &Analysis) -> Result<String> {
     let stamp = store::stamp();
     let title = format!("Review-{stamp}");
-    let utc = chrono::Utc::now().to_rfc3339();
+    let utc =
+        time::OffsetDateTime::now_utc().format(&time::format_description::well_known::Rfc3339)?;
     let data = serde_json::to_vec(&json!({"utc":utc,"project":p,"analysis":a}))?;
     let pdf = pdf(p, a, &utc);
     store::publish(&dir.join(format!("{title}.json")), &data)?;

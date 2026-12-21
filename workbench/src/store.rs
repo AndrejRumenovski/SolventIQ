@@ -1,13 +1,17 @@
 use super::*;
-use chrono::Utc;
 use std::{
     fs,
     io::{Read, Write},
     path::{Path, PathBuf},
 };
+use time::OffsetDateTime;
 const CAP: usize = 96 * 1024 * 1024;
 pub fn stamp() -> String {
-    Utc::now().format("%Y%m%d-%H%M%S-%f").to_string()
+    OffsetDateTime::now_utc()
+        .format(time::macros::format_description!(
+            "[year][month][day]-[hour][minute][second]-[subsecond digits:9]"
+        ))
+        .unwrap()
 }
 pub fn library() -> Result<PathBuf> {
     let dir = if let Some(p) = std::env::var_os("SOLVENTIQ_HOME") {

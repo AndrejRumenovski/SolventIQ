@@ -1,0 +1,16 @@
+crate,version,advisory,summary
+zip,4.6.1,"GHSA-8hxf-qr8p-62x4",zip: AES Entry HMAC Authentication Bypass on Premature EOF
+zip,4.6.1,"GHSA-m665-v7pm-7grj",zip: Critical Parser Differential & Security Control Bypass via Dual-Header Inconsistencies (Zip Cloaking) Leading to Arbitrary File Overwrite & RCE
+zip,4.6.1,"GHSA-q7v9-x93c-xqv3",zip: Unbounded Symlink-Target Handling Can Abort Or Exhaust Memory During Extraction
+ttf-parser,0.25.1,"RUSTSEC-2026-0192",`ttf-parser` is unmaintained
+quick-xml,0.38.4,"RUSTSEC-2026-0194",Quadratic run time when checking a start tag for duplicate attribute names
+quick-xml,0.38.4,"RUSTSEC-2026-0195",Unbounded namespace-declaration allocation in `NsReader` enables memory-exhaustion denial of service
+zip,4.6.1,"RUSTSEC-2026-0367", Insecure Preservation of SUID/SGID Bits during ZIP Extraction Leading to Potential Privilege Escalation
+zip,4.6.1,"RUSTSEC-2026-0368",zip: `ZipArchive::extract` creates symbolic links whose attacker-controlled targets are outside the destination directory
+zip,4.6.1,"RUSTSEC-2026-0369",ZipStreamReader::extract() and ZipArchive::extract() apply Unix permissions through symlinks without confining the target
+zip,4.6.1,"RUSTSEC-2026-0429",zip: `ZipArchive::extract` aborts the process on a symlink entry with a large declared size
+calamine,0.31.0,"RUSTSEC-2026-0436",Panic and unbounded allocation (OOM) in the CFB/OLE2 parser on malformed input
+chrono,0.4.46,"RUSTSEC-2026-0543",chrono is unmaintained
+zip,4.6.1,"RUSTSEC-2026-0545",AES entries returned without checking their authentication code when the data ends early or is empty
+zip,4.6.1,"RUSTSEC-2026-0548",`ZipStreamReader` extracts entries under local-header names that can differ from the central directory
+calamine,0.31.0,"RUSTSEC-2026-0628",calamine: crafted .xls / .xlsb / .ods files cause panics and unbounded allocations (DoS)

@@ -143,21 +143,21 @@ fn string(ui: &mut Ui, label: &str, x: &mut serde_json::Value, w: f32) {
 }
 fn key(p: &Project) -> String {
     hash(
-        format!(
-            "{} {:?} {} {:?} {} {} {} {} {} {} {}",
-            p.config,
-            p.prices,
+        &serde_json::to_vec(&(
+            &p.config,
+            &p.prices,
             p.feed_mol,
             p.inventory_kg,
-            p.name,
-            p.compound,
-            p.campaign,
-            p.goal,
+            &p.name,
+            &p.compound,
+            &p.campaign,
+            &p.goal,
             p.synthetic,
-            p.description,
-            p.notes
-        )
-        .as_bytes(),
+            &p.description,
+            &p.notes,
+            &p.names,
+        ))
+        .expect("serializable settings"),
     )
 }
 enum Done {
