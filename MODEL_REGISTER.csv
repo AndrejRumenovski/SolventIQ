@@ -6,3 +6,4 @@ C2,local-reciprocal-logx/1,supported mathematical review,crates/review/src/regis
 C3,half nearest and Gaussian,experimental,benchmarks/phase_4bcd/conditional.csv
 C4,interior spline,experimental,benchmarks/phase_4bcd/profiles.csv
 C5,all capability classifications,reviewed,reports/phase_4bcd/MODEL_CAPABILITY_MATRIX.csv
+EF1,extended,reproduced,benchmarks/phase_4e/residual.log

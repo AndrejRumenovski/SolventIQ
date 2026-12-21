@@ -36,3 +36,6 @@ Before computing external decision metrics, use every historical zero-reference,
 Keep the strongest measured workflow and two embedded curve versions. No ML weight promotion. G19 lost to the historical larger fit. The equal blend improved MAE at ten references but worsened broad one-reference MAE. No credible autonomous or economic claim. Preserve no-contact and local-only limits.
 
 The first reciprocal review PDF retained a stale direct-interpolation sentence. Keep the original log and supersede that build with source 75e0fdb. Assert the exact selected description and endpoint in the test suite. The release-package review independently extracted and checked four actual PDF/JSON pairs.
+
+### EF1
+Separate common offsets from solvent ordering. Keep prior evidence retrospective.

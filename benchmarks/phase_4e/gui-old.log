@@ -1,0 +1,15 @@
+SolventIQ-Workbench-linux-x86_64.tar.gz: OK
+76a58e31bc2fab1e5e10d2a87abc446cd6faa4dde89d66e8167da8920a18bdb0  SolventIQ-Workbench-linux-x86_64.tar.gz
+  378 SHA256SUMS
+   20 notices/unresolved.txt
+  398 total
+0bd86ffec2f4d619c167b48d4e169977ec880a186f399bd97cf16e50444aad42  solventiq-workbench
+Review-20261221-185805-796968402    analysis_us=881   save_us=144   reports_us=662
+Verified mapped import, new project, export, reopen and GUI/CLI equality in /tmp/tmp.1QbRTTNGiw
+Review-20261221-185826-015230203    analysis_us=921   save_us=155   reports_us=774
+Verified mapped import, new project, export, reopen and GUI/CLI equality in /tmp/tmp.Wfgrr619nT
+Review-20261221-185809-728651647.json local-logx/1 0.00806225774829855 3.4963806122448977 PDF and JSON verified
+Review-20261221-185804-821806179.json local-logx/1 0.00806225774829855 3.4963806122448977 PDF and JSON verified
+Review-20261221-185830-065968001.json local-reciprocal-logx/1 0.008201001978647593 3.4963806122448977 PDF and JSON verified
+Review-20261221-185825-034007741.json local-reciprocal-logx/1 0.008201001978647593 3.4963806122448977 PDF and JSON verified
+/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/package-check.q5NcSLW8

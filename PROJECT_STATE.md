@@ -32,3 +32,6 @@ Single-agent retrospective campaign evaluated. Starting HEAD and cached origin/m
 Local branch phase-4bcd from bd682fe7b988defb4086678c854691ab0b0a7806. Product sources match the documented clean freeze 6625d40. Phase 4A scratch replay passed. Protocols under reports/phase_4bcd. No release or customer activity.
 
 The controls and registration are at 2b4af0b, development selection at 06d2e6c. G19 beat its matched smaller-training control. Production stays on reviewed measurements. Workbench 0.4.1 supports a named interpolation model and separate inventory sensitivity. All 40 paired runs preserved default scientific fields.
+
+## EF1 • 21 December 2026
+Local phase-4ef from e530b6c. Original release retained. Locked EF1 after residual analysis.

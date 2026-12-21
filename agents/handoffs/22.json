@@ -1,0 +1,30 @@
+{
+  "id": 22,
+  "responsibilities": [
+    "Phase 4EF sole lead"
+  ],
+  "status": "EF1",
+  "completed": [
+    "branch phase-4ef from e530b6c",
+    "EF1"
+  ],
+  "sources": [],
+  "files": [
+    "reports/phase_4e",
+    "reports/phase_4f",
+    "benchmarks/phase_4e",
+    "experiments/phase_4e",
+    "scripts/phase_4ef"
+  ],
+  "findings": [],
+  "unresolved": [
+    "scientific and product qualification"
+  ],
+  "dependencies": [
+    "local source archives"
+  ],
+  "next_actions": [
+    "baseline replay",
+    "failure analysis"
+  ]
+}

@@ -1,0 +1,15 @@
+Pinned payload hashes and frozen evaluation protocol match.
+benchmarks/phase_2/acquired.sha256
+benchmarks/phase_2/archive.sha256
+benchmarks/phase_3/acquired.sha256
+benchmarks/phase_4/artifacts.sha256
+workbench/Cargo.lock: FAILED
+workbench/Cargo.toml: FAILED
+workbench/README.md: FAILED
+workbench/src/desktop/charts.rs: FAILED
+workbench/src/desktop/mod.rs: FAILED
+workbench/src/desktop/views.rs: FAILED
+workbench/src/lib.rs: FAILED
+workbench/src/report.rs: FAILED
+workbench/tests/qualification.rs: FAILED
+sha256sum: WARNING: 9 computed checksums did NOT match

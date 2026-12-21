@@ -1,0 +1,10 @@
+id,scope,state,evidence
+D0,site outcomes,blocked,no authorized measurements
+D1,protected independent source,blocked,reports/phase_4bcd/DATA_QUALITY_REPORT.md
+D2,training and distribution rights,unresolved,reports/phase_4bcd/DATA_RIGHTS_REGISTER.csv
+D3,licenses notices and advisory,unresolved,reports/phase_4bcd/LICENSE_AND_SECURITY_REVIEW.md
+D4,commercial competitors,access and parity,reports/phase_4bcd/COMPETITIVE_SUPERIORITY_MATRIX.csv
+D5,industrial readiness,blocked,reports/phase_4bcd/PHASE_5_ROADMAP.md
+D6,source binary parameters,insufficient coverage,benchmarks/phase_4bcd/feos_reference.json
+D7,Mendeley numerical download,HTTP 403,reports/phase_4bcd/DATA_ACQUISITION_REPORT.md
+EF1,no custody,blocked,reports/phase_4e/INDEPENDENT_BENCHMARK_PROTOCOL.md
