@@ -1,0 +1,108 @@
+    Finished `release` profile [optimized] target(s) in 0.07s
+"data/raw/phase_4e/Kaskiewicz_JCG_Paper_Deposited_Data.xlsx" Some((0, 0)) (100, 30)
+"data/raw/phase_4e/Polythermal_experimental_data_methyl_stearate_crystallisation.xlsx" Some((1, 1)) (78, 6)
+BNN union 1979 blocks, 304 in eligible pure
+112-61-8 field 9 CAS 0 DOI 0
+112-61-8 field 14 CAS 0 DOI 0
+112-95-8 field 9 CAS 17 DOI 0
+112-95-8 field 14 CAS 0 DOI 0
+150-13-0 field 9 CAS 116 DOI 0
+150-13-0 field 14 CAS 0 DOI 0
+Sigma matches 1158 unique keys 851 loaded 676 max area discrepancy 0.000006080733321311982
+5.48 seconds elapsed 226956 KiB peak
+    Finished `release` profile [optimized] target(s) in 0.08s
+blind 24129 0.7249567993500221 0.9539893133479012
+minimum 1: 24129 rows 4976 panels shared SSE fraction 0.7193275978878244 within RMS 0.5054094587613014
+minimum 3: 21196 rows 2653 panels shared SSE fraction 0.7013363410529003 within RMS 0.5211645083012415
+minimum 6: 17565 rows 1763 panels shared SSE fraction 0.7117927506666865 within RMS 0.4982191959070076
+0.91 seconds elapsed 227100 KiB peak
+dev-plain-7391 train=52739 groups=472 inputs=17 weights=609 batch=23598 fit_s=1.230894 infer_s=0.012361 reload_s=0.000060 bytes=12946 sha256=6a8379202d39c0fe2c858233b7b36283f011d326a5603a78d0343126f585827f
+dev-plain-192 train=52739 groups=472 inputs=17 weights=609 batch=23598 fit_s=1.245131 infer_s=0.012760 reload_s=0.000074 bytes=12993 sha256=415c7b62a159b4a76ff749510798f8c2554c789f4dc3b4a1a98e4dd3c6c8ce1a
+dev-plain-981 train=52739 groups=472 inputs=17 weights=609 batch=23598 fit_s=1.252144 infer_s=0.012548 reload_s=0.000056 bytes=12963 sha256=521a9ed92b3afc5785103942108a908c331110c570f0c10c85e470bb3ec71fe8
+dev plain 23598 MAE=0.7097668834022699
+dev-mse-7391 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.916793 infer_s=0.017708 reload_s=0.000131 bytes=40979 sha256=0a1bfb41c7026a2c39c76186e5b3203082c904e2282113d989cc05c3c1f53431
+dev-mse-192 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.924499 infer_s=0.017629 reload_s=0.000130 bytes=41079 sha256=663aa6cbccd8b2d2f76e04b9fe63cd66a1558c4c79c878c392509d11f625f53a
+dev-mse-981 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.941877 infer_s=0.018217 reload_s=0.000130 bytes=40989 sha256=65a59e34948d2a35ff688b1484119417af6b278aa022092b7769d03893ad6986
+dev mse 23598 MAE=0.7500097614368969
+dev-huber-7391 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.848703 infer_s=0.017720 reload_s=0.000112 bytes=40946 sha256=c0fa122cebaa4cbcc389e365eb6275dbfc311e148179fa6021ec5bff4680db00
+dev-huber-192 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.856756 infer_s=0.017470 reload_s=0.000127 bytes=41153 sha256=c63ac8525bcd019d4929f28285bc1ff7a6f2e204af7e4c3f0719f6a0cbbfee2e
+dev-huber-981 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.860057 infer_s=0.017578 reload_s=0.000100 bytes=41067 sha256=b8c4f911d42ad371b8792dca596e045f8b6e0daff3b6e5510cc62bed1b05c970
+dev huber 23598 MAE=0.7404935586668168
+dev-l1-192 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=2.027324 infer_s=0.017782 reload_s=0.000104 bytes=41127 sha256=7f2db54d8d1ba804633fada833d371ca447ee21855956d42d219386ba1f49c5c
+dev-l1-7391 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=2.027811 infer_s=0.017979 reload_s=0.000104 bytes=41082 sha256=6bfb6d68007f7f6cdf11bd3d0a5f8b9adbe03cd18f3cdc80cd841cbc0fd682a1
+dev-l1-981 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=2.035978 infer_s=0.017769 reload_s=0.000102 bytes=41011 sha256=25f5fdc698deb2b274f6000830fa8923ddcb5c97885cbcedcace3149c56c9cf5
+dev l1 23598 MAE=0.7242584840081333
+dev-balanced-192 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.910150 infer_s=0.017977 reload_s=0.000108 bytes=41072 sha256=55e088e30bab14fc47a294093632b2ba638d686f4fb9e2ec350be9a86a585013
+dev-balanced-7391 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.913004 infer_s=0.018303 reload_s=0.000107 bytes=41074 sha256=40c58d66764b87de48343bb96f404fd50a02022b1ae9481d6031a10bdf61f731
+dev-balanced-981 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.915433 infer_s=0.018607 reload_s=0.000102 bytes=40966 sha256=6bda32e7f8c6ed7b77401d85b26d4f24de2eac29ae4993dd4ba7852accb1a308
+dev balanced 23598 MAE=0.730258799312544
+dev-contrast-192 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.858682 infer_s=0.017498 reload_s=0.000105 bytes=41075 sha256=cd62cd733aa83e3abe6bf4d05c14bc9a20898280afa84b44ad4d1f650932a8fa
+dev-contrast-7391 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.863768 infer_s=0.017366 reload_s=0.000100 bytes=41025 sha256=6fd0bb5eb9a080769ddb3744dcedcf1f0b5b53df9f30ea59e0a16fde3976975b
+dev-contrast-981 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.868354 infer_s=0.018004 reload_s=0.000101 bytes=40998 sha256=e205305efff79576c8530e7266c5cff6c9cab0770743d117492c8fd4b171f286
+dev contrast 23598 MAE=0.7203738625071194
+dev-rank-981 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.918807 infer_s=0.017583 reload_s=0.000105 bytes=41012 sha256=1258cd4d58af1ffa45f8874455025f077f46172d35b1f51016931bb2870ab28b
+dev-rank-7391 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.926441 infer_s=0.017528 reload_s=0.000101 bytes=40952 sha256=2bb144d4986c7755a4321515fd9a57669dcef2504920780ce3efc17bebe51a67
+dev-rank-192 train=52739 groups=472 inputs=58 weights=1921 batch=23598 fit_s=1.985387 infer_s=0.020208 reload_s=0.000109 bytes=41118 sha256=7901da5cbfcb7455e9b16ff9f070a7cdcfada1822a5f34686bdce3c56facbfe1
+dev rank 23598 MAE=0.7422846780181257
+dev-dsc_control-7391 train=14234 groups=133 inputs=58 weights=1921 batch=7731 fit_s=0.463388 infer_s=0.005888 reload_s=0.000110 bytes=41394 sha256=235434e18325ee81378672b1f59f728c76641becabed6de246fa9b09c7c05108
+dev-dsc_control-981 train=14234 groups=133 inputs=58 weights=1921 batch=7731 fit_s=0.470880 infer_s=0.005966 reload_s=0.000145 bytes=41406 sha256=c85f9b2caff02070f39715ef45352b86bb405c459608374e452720da6638d525
+dev-dsc_control-192 train=14234 groups=133 inputs=58 weights=1921 batch=7731 fit_s=0.474004 infer_s=0.005862 reload_s=0.000107 bytes=41420 sha256=cd5ff977c12d15fbab7567f9c26234fee55d3fdc4ebc3b21d9ab91da4f089e06
+dev dsc_control 7731 MAE=0.6213401422782043
+dev-dsc_residual-7391 train=14234 groups=133 inputs=58 weights=1921 batch=7731 fit_s=0.459005 infer_s=0.005710 reload_s=0.000105 bytes=41464 sha256=d7b9e02aa5b739f11e95f84a7267532ade9d66c4ab91778fdbba320c3df9262f
+dev-dsc_residual-981 train=14234 groups=133 inputs=58 weights=1921 batch=7731 fit_s=0.459966 infer_s=0.005702 reload_s=0.000100 bytes=41371 sha256=4d8fe7ca4d1f4f3aa825ff84c7930350d9055cb127255270383518b8c27847b2
+dev-dsc_residual-192 train=14234 groups=133 inputs=58 weights=1921 batch=7731 fit_s=0.460302 infer_s=0.005701 reload_s=0.000102 bytes=41415 sha256=5ffddf9d494f5a3cb384db1e5c159972ca5702028f0ec0c5839b1c2da80876dc
+dev dsc_residual 7731 MAE=0.5914111235728217
+dev-dsc_joint-7391 train=14234 groups=133 inputs=61 weights=2017 batch=7731 fit_s=0.471897 infer_s=0.005919 reload_s=0.000107 bytes=43511 sha256=dd3eabae0bea74d1c03b05819f29f92ebf6f28813bc3f83fbb407c541e893a3c
+dev-dsc_joint-981 train=14234 groups=133 inputs=61 weights=2017 batch=7731 fit_s=0.473370 infer_s=0.005970 reload_s=0.000105 bytes=43517 sha256=1d048d763909bef503de473b65a243b9634f2a96a5e41ac4fcff3180b01b1721
+dev-dsc_joint-192 train=14234 groups=133 inputs=61 weights=2017 batch=7731 fit_s=0.482286 infer_s=0.005916 reload_s=0.000105 bytes=43546 sha256=6c33ae6503124e4501186fb671f727c58e007a608402657e2dde24aeb2707eb4
+dev dsc_joint 7731 MAE=0.5143033306718223
+dev-surface_control-7391 train=6184 groups=149 inputs=58 weights=1921 batch=2232 fit_s=0.190718 infer_s=0.001650 reload_s=0.000106 bytes=41359 sha256=5d7428325abca414392aa92586d46f4d546c46893b39f3aa728806c538611654
+dev-surface_control-981 train=6184 groups=149 inputs=58 weights=1921 batch=2232 fit_s=0.191963 infer_s=0.001663 reload_s=0.000100 bytes=41391 sha256=ceb1da841c21ec44f6448225dce5e32f9997b65f043724631818bd0cfcd8a98c
+dev-surface_control-192 train=6184 groups=149 inputs=58 weights=1921 batch=2232 fit_s=0.194922 infer_s=0.001655 reload_s=0.000099 bytes=41402 sha256=0b52f423ee49819e5be315e640e2ed4101350600d348c5c884042cd38ae4f913
+dev surface_control 2232 MAE=0.5500337938071296
+dev-surface_plus-981 train=6184 groups=149 inputs=85 weights=2785 batch=2232 fit_s=0.240885 infer_s=0.001982 reload_s=0.000141 bytes=60315 sha256=93a8e2765bf971df59473d950fd35700f11f7201f84dbe88e0026dd986622975
+dev-surface_plus-7391 train=6184 groups=149 inputs=85 weights=2785 batch=2232 fit_s=0.242065 infer_s=0.001995 reload_s=0.000140 bytes=60212 sha256=e2ac5edd1c150dd88f706459f120e9fca247f73751fa7b74614d88c7f9a57484
+dev-surface_plus-192 train=6184 groups=149 inputs=85 weights=2785 batch=2232 fit_s=0.249859 infer_s=0.002002 reload_s=0.000141 bytes=60283 sha256=0a1005ec773f26ece1a580ae9abf84607875046931c4ffe1f6fb4bbd0458784c
+dev surface_plus 2232 MAE=0.5441784395170717
+16.55 seconds elapsed 296060 KiB peak
+    Finished `release` profile [optimized] target(s) in 0.06s
+final-plain-7391 train=76337 groups=712 inputs=17 weights=609 batch=48466 fit_s=1.348780 infer_s=0.024709 reload_s=0.000062 bytes=12962 sha256=d27aab6af8e886450d12b25a30e671444c6b3feee6ce8972fd5c8cedae8e1ca6
+final-plain-192 train=76337 groups=712 inputs=17 weights=609 batch=48466 fit_s=1.355995 infer_s=0.024924 reload_s=0.000054 bytes=12983 sha256=2a41c53a8bd23e338bc7762a9cef8645847792ef8430814f0af3e6aa41a42ec1
+final-plain-981 train=76337 groups=712 inputs=17 weights=609 batch=48466 fit_s=1.365218 infer_s=0.025166 reload_s=0.000054 bytes=12948 sha256=8c5a88b1711273f6871ba3b8d5cc7f6e54e48a2645c5b4f2b94a064f98560862
+final plain 24129 MAE=0.7525144727807801
+final-contrast-192 train=76337 groups=712 inputs=58 weights=1921 batch=48466 fit_s=2.175310 infer_s=0.037317 reload_s=0.000131 bytes=40975 sha256=c54bc76f8ce54683634a97a5bc769ada72f1e07f74454ccca7904d373169f9da
+final-contrast-7391 train=76337 groups=712 inputs=58 weights=1921 batch=48466 fit_s=2.178011 infer_s=0.037028 reload_s=0.000133 bytes=40889 sha256=8dd1e9817027b2c48c50b218631303bac9b5fd9b057299e67d81a6ad3a2bd6a0
+final-contrast-981 train=76337 groups=712 inputs=58 weights=1921 batch=48466 fit_s=2.194652 infer_s=0.036522 reload_s=0.000141 bytes=40949 sha256=5126140aa22b249f0aec2a3608012637619e99e1c9de518b0da2ff7844415c91
+final contrast 24129 MAE=0.7286636859325477
+final-rank-7391 train=76337 groups=712 inputs=58 weights=1921 batch=48466 fit_s=2.218863 infer_s=0.035876 reload_s=0.000108 bytes=40963 sha256=2d80b8a6c5fbb132c44535be12542755cf1cbf97a1b21121be279f5646ae390d
+final-rank-981 train=76337 groups=712 inputs=58 weights=1921 batch=48466 fit_s=2.234702 infer_s=0.035886 reload_s=0.000103 bytes=40964 sha256=a8edcea9957f221ae002c41028f1db17d42cfe94234d570d1a002350633dbf23
+final-rank-192 train=76337 groups=712 inputs=58 weights=1921 batch=48466 fit_s=2.263205 infer_s=0.036632 reload_s=0.000103 bytes=41030 sha256=1ba87120869c51f09d80b5004d581bf7828f550963a95c9e98a53d63d4226e6a
+final rank 24129 MAE=0.7527377202101871
+final-dsc_control-192 train=21965 groups=209 inputs=58 weights=1921 batch=17641 fit_s=0.551819 infer_s=0.013021 reload_s=0.000101 bytes=41360 sha256=c94ff987bfc3cdda8a6c017b16a8e43d23374cf446ed27436e0ebeb7f3e68f70
+final-dsc_control-981 train=21965 groups=209 inputs=58 weights=1921 batch=17641 fit_s=0.550511 infer_s=0.013869 reload_s=0.000135 bytes=41367 sha256=4ad30a2a6040aee683cfcc419b8341549d858f267a8904145aadff1e784508b7
+final-dsc_control-7391 train=21965 groups=209 inputs=58 weights=1921 batch=17641 fit_s=0.559139 infer_s=0.013078 reload_s=0.000107 bytes=41324 sha256=8e9ced1808d3d43fa4446fd3399c129df91a635439f6bbb7038bcde4cf8d2a04
+final dsc_control 9238 MAE=0.6067880440748444
+final-dsc_residual-7391 train=21965 groups=209 inputs=58 weights=1921 batch=17641 fit_s=0.543954 infer_s=0.012968 reload_s=0.000104 bytes=41305 sha256=f667a3e91fc210c11333084bec6352071c14c7c546a208d74743bece25552d87
+final-dsc_residual-192 train=21965 groups=209 inputs=58 weights=1921 batch=17641 fit_s=0.553431 infer_s=0.012996 reload_s=0.000107 bytes=41319 sha256=83166b189f652a0caddb8309f978a4ceb28c94b956d58bd16a1ef7e91c326f7e
+final-dsc_residual-981 train=21965 groups=209 inputs=58 weights=1921 batch=17641 fit_s=0.558010 infer_s=0.013590 reload_s=0.000103 bytes=41326 sha256=e4159f43c8ccf34928266bea1d1366e5d5ef8548874b386878b4ae334a8bf0dc
+final dsc_residual 9238 MAE=0.5757061555367994
+final-dsc_joint-192 train=21965 groups=209 inputs=61 weights=2017 batch=17641 fit_s=0.567176 infer_s=0.013599 reload_s=0.000116 bytes=43458 sha256=e8feb48114e465511529a63cd344569dcfa57b7b05cd943eea5c3a18adb92392
+final-dsc_joint-7391 train=21965 groups=209 inputs=61 weights=2017 batch=17641 fit_s=0.570736 infer_s=0.013514 reload_s=0.000110 bytes=43455 sha256=5e8f50eaedf85e82bc5908719b8ee0eeeef899a08cc9494981e94a71b0416a76
+final-dsc_joint-981 train=21965 groups=209 inputs=61 weights=2017 batch=17641 fit_s=0.571483 infer_s=0.013559 reload_s=0.000108 bytes=43459 sha256=3b996e0f6ce016b5280930173332e7e3adc5dd4593fc72bb87debacdf10d5932
+final dsc_joint 9238 MAE=0.4717096219822769
+final-surface_control-981 train=8416 groups=221 inputs=58 weights=1921 batch=5213 fit_s=0.227386 infer_s=0.004151 reload_s=0.000144 bytes=41374 sha256=4d88c6a630498ecda946bc6ea04b4ecbe0613c8b852079bb06f4d33346bf6d6d
+final-surface_control-7391 train=8416 groups=221 inputs=58 weights=1921 batch=5213 fit_s=0.230088 infer_s=0.003971 reload_s=0.000102 bytes=41336 sha256=fb0b711046849a71a74581fbd5e6d98cdcc9ad9b7107ff4d94a37bf20535a730
+final-surface_control-192 train=8416 groups=221 inputs=58 weights=1921 batch=5213 fit_s=0.230256 infer_s=0.004031 reload_s=0.000101 bytes=41378 sha256=3ff4c5bbc8208f591a9dc6772526099bf51b9caee861235e8b5753d189fe5b9e
+final surface_control 2500 MAE=0.5227751171237929
+final-surface_plus-981 train=8416 groups=221 inputs=85 weights=2785 batch=5213 fit_s=0.278847 infer_s=0.004698 reload_s=0.000146 bytes=60180 sha256=8bb3c859d5ab44ffa0370b7d6ebc257be4830cbb169b1fe7877fb5abb626bd35
+final-surface_plus-192 train=8416 groups=221 inputs=85 weights=2785 batch=5213 fit_s=0.279455 infer_s=0.004715 reload_s=0.000139 bytes=60096 sha256=cc08ae3b14389999e4b8df3e976fa2467e9c236e5a8ce4ad3300a7509cf9a9dc
+final-surface_plus-7391 train=8416 groups=221 inputs=85 weights=2785 batch=5213 fit_s=0.280265 infer_s=0.004678 reload_s=0.000142 bytes=60036 sha256=110baa3d235e73c27fd44c4a17e38d58da279caa4f2834133149e84f312ac205
+final surface_plus 2500 MAE=0.48628682375961624
+9.83 seconds elapsed 330876 KiB peak
+2.94 seconds elapsed 227112 KiB peak
+final-binary-7391 train=42638 groups=203 inputs=113 weights=3681 batch=30487 fit_s=1.446114 infer_s=0.031794 reload_s=0.000231 bytes=79524 sha256=9acf2b81c849818a6cf2cad1e77ae332ae31fd0e2768b2baabe8bbc324c7929f
+final-binary-981 train=42638 groups=203 inputs=113 weights=3681 batch=30487 fit_s=1.448947 infer_s=0.031650 reload_s=0.000226 bytes=79676 sha256=614554e8783480a2f8305e8eadf7cc8d4ef64a0ccfa32f2fa3b98952b9557a6f
+final-binary-192 train=42638 groups=203 inputs=113 weights=3681 batch=30487 fit_s=1.472034 infer_s=0.031635 reload_s=0.000233 bytes=79707 sha256=a17089ad02e4a88aec3c2b98266d27a980b68dd22168f5c2886927de729aec09
+3.42 seconds elapsed 526708 KiB peak
+1.23 seconds elapsed 227120 KiB peak
+Exact archive replay of model artifacts, tables and traces passed

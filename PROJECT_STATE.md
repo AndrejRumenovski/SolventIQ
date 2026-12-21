@@ -44,3 +44,6 @@ Secondary contrast GP .39917 on exposed panels. Historical DSC .47171. Locked pr
 
 ## EF4 • 21 December 2026
 Workbench 0.4.2 adds bounded measured profiles and ideal solid references to review workflows.
+
+## EF5 • 21 December 2026
+Clean Linux release, 90 tests per profile and byte-identical retraining verified. See benchmarks/phase_4e/clean-replay.log.

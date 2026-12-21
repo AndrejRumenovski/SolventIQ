@@ -3,3 +3,4 @@ EF1,blind .7249568,failed,reports/phase_4e/SCIENTIFIC_FAILURE_ANALYSIS.md
 EF2,historical only,no promotion,benchmarks/phase_4e/dev.csv
 EF3,endpoint and decision,failed,benchmarks/phase_4e/binary.csv
 EF4,mathematical calculations only,internal test,workbench/tests/ef.rs
+EF5,workbench,internal Linux,benchmarks/phase_4e/package-test.log

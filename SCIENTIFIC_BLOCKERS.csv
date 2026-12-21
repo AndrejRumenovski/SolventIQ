@@ -11,3 +11,4 @@ EF1,no custody,blocked,reports/phase_4e/INDEPENDENT_BENCHMARK_PROTOCOL.md
 EF2,sparse profile identity,676 keys,reports/phase_4e/INDEPENDENT_BENCHMARK_PROTOCOL.md
 EF3,interval widths,failed,benchmarks/phase_4e/calibration.csv
 EF4,Linux maintenance warning,open,research/phase_4e/advisories.csv
+EF5,20 notice gaps,open,benchmarks/phase_4e/package-test.log

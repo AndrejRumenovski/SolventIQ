@@ -1,0 +1,5 @@
+rows,archived_BCD_ms,previous_ms,new_ms,speedup_ratio_medians,previous_kib,new_kib,min_pair_speedup,median_pair_speedup,max_pair_speedup,competitor_ms,agreement,conditions
+22,7.404778,7.532037,7.659247,0.9833913177104747,7448.0,7464.0,0.9137137210923593,0.9965520064140393,1.067102200789866,NA,same default outputs,warm cache tmpfs Linux CPU CLI 9 pairs after warmup including PDF and JSON
+1000,20.39327,20.597372,20.834248,0.988630451168672,11964.0,12060.0,0.9690879243634917,0.9854114499099137,1.0195272162728328,NA,same default outputs,warm cache tmpfs Linux CPU CLI 9 pairs after warmup including PDF and JSON
+5000,69.770419,69.995857,71.189672,0.9832305028740685,31156.0,31268.0,0.9583247462089463,0.9843734348078781,1.0005119750428455,NA,same default outputs,warm cache tmpfs Linux CPU CLI 9 pairs after warmup including PDF and JSON
+20000,264.369112,265.364158,268.504505,0.9883043042424929,103264.0,103252.0,0.9818929071599749,0.9924616923834936,1.0222435716439888,NA,same default outputs,warm cache tmpfs Linux CPU CLI 9 pairs after warmup including PDF and JSON

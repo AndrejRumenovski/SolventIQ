@@ -10,3 +10,4 @@ EF1,extended,reproduced,benchmarks/phase_4e/residual.log
 EF2,EF1 plain 32,locked,benchmarks/phase_4e/winner.txt
 EF3,EF1 inventories,experimental,benchmarks/phase_4e/final.csv
 EF4,segment and fusion,review,workbench/src/study.rs
+EF5,all 63 seed fits,replayed,benchmarks/phase_4e/private.sha256

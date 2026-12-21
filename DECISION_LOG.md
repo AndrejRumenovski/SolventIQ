@@ -48,3 +48,6 @@ No ML promotion. Half margin clears two point values across different scenarios 
 
 ### EF4
 Keep excess models research-only. Restrict portable model selection to exact embedded cards. Block export after changes.
+
+### EF5
+Retain CPU and measured calculations. Check calibrated candidate sets as a post hoc diagnostic without modifying any acceptance criterion.
