@@ -31,3 +31,8 @@ The locally weighted arm uses the non-shared kernel (k−0.42) to power eight, n
 
 ### 4D secondary diagnostic
 Before computing external decision metrics, use every historical zero-reference, three-query panel with all three rows supported in its exposure stratum. Report total panels lost. Compare FastSolv to extended and the locked G19 without refitting. No cap or imputation. Use first maximum, include top two and regret, resample whole components for paired differences. These secondary diagnostics are exploratory because the aggregate external MAEs are known.
+
+### Qualification • 21 December 2026
+Keep the strongest measured workflow and two embedded curve versions. No ML weight promotion. G19 lost to the historical larger fit. The equal blend improved MAE at ten references but worsened broad one-reference MAE. No credible autonomous or economic claim. Preserve no-contact and local-only limits.
+
+The first reciprocal review PDF retained a stale direct-interpolation sentence. Keep the original log and supersede that build with source 75e0fdb. Assert the exact selected description and endpoint in the test suite. The release-package review independently extracted and checked four actual PDF/JSON pairs.

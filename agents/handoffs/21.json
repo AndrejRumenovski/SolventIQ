@@ -3,7 +3,7 @@
   "responsibilities": [
     "single lead for Phases 4B-4D"
   ],
-  "status": "local qualification",
+  "status": "completed with qualification limits",
   "completed": [
     "reviewed historical evidence and isolated development",
     "pinned replay",
@@ -18,14 +18,39 @@
     "independent code-path audit",
     "clean tests and extracted Linux rehearsal",
     "prediction and reference replay",
-    "matched external triplets"
+    "matched external triplets",
+    "secondary FastSolv triplet comparison",
+    "corrected reciprocal PDF interpretation",
+    "new archive tested in both profiles",
+    "14 page PDF, guides, matrices and decision"
   ],
   "sources": [
     "https://archive.researchdata.leeds.ac.uk/1075/",
+    "https://archive.researchdata.leeds.ac.uk/1075/1/Data_for_Alkane_Crystallisation.xlsx",
+    "https://archive.researchdata.leeds.ac.uk/1075/2/readme-Jackson-etal-2023.txt",
+    "https://data.mendeley.com/datasets/g686s23sy5/1",
+    "https://data.mendeley.com/public-api/datasets/g686s23sy5/files?folder_id=root&version=1",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13103789/fullTextXML",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13691287/fullTextXML",
+    "https://zenodo.org/api/records/15255508",
+    "https://zenodo.org/api/records/15255508/files/WE-modeling_dsdh_TAGcomparison_final%20results.xlsx/content",
+    "https://zenodo.org/api/records/15255508/files/all%20experimental%20data%20WEs%20_references.xlsx/content",
+    "https://zenodo.org/api/records/15255508/files/alldata%2024-48.xlsx/content",
+    "https://zenodo.org/api/records/15604045",
+    "https://zenodo.org/api/records/15604045/files/README.md/content",
+    "https://zenodo.org/api/records/15604045/files/data.zip/content",
+    "https://zenodo.org/api/records/20609958",
+    "https://zenodo.org/api/records/20609958/files/Viscosity.xlsx/content",
+    "https://zenodo.org/api/records/20609958/files/density.xlsx/content",
+    "https://zenodo.org/api/records/20609958/files/electrical%20conductivity.xlsx/content",
+    "https://zenodo.org/api/records/20609958/files/heat_capacity.csv/content",
+    "https://zenodo.org/api/records/20609958/files/heat_of_fusion.csv/content",
+    "https://zenodo.org/api/records/20609958/files/solubility%20of%20CO2.xlsx/content",
+    "https://zenodo.org/api/records/20609958/files/thermal_conductivity_.csv/content",
     "https://zenodo.org/records/13943074",
-    "https://zenodo.org/records/20609958",
+    "https://zenodo.org/records/15255508",
     "https://zenodo.org/records/15604045",
-    "https://zenodo.org/records/15255508"
+    "https://zenodo.org/records/20609958"
   ],
   "files": [
     "benchmarks/phase_4bcd",
@@ -34,20 +59,34 @@
     "scripts/phase_4bcd",
     "workbench",
     "crates/review",
-    "crates/thermodynamics"
+    "crates/thermodynamics",
+    "reports/phase_4bcd",
+    "learning/PHASE_4BCD_GUIDE.md",
+    "output/pdf/SolventIQ-Phase-4BCD.pdf",
+    "target/phase_4bcd"
   ],
   "findings": [
-    "bd682fe product source matches 6625d40"
+    "bd682fe product source matches 6625d40",
+    "no predictive gate passed in full",
+    "7.33% lower historical ten-reference MAE vs nearest, hit difference inconclusive",
+    "264 ms vs 472 ms median at 20k after report correction",
+    "no commercial superiority established"
   ],
   "unresolved": [
     "independent group custody",
-    "deployment rights"
+    "deployment rights",
+    "new laboratories and assay error",
+    "competitor access and exposure",
+    "native platforms beyond Linux",
+    "training and notice rights",
+    "production prediction"
   ],
   "dependencies": [
-    "local pinned inputs"
+    "local pinned inputs",
+    "Rust 1.97 Linux and cached crates",
+    "optional reference environments for reproduction"
   ],
   "next_actions": [
-    "review scorecards and educational material",
-    "render and review PDF"
+    "follow reports/phase_4bcd/PHASE_5_ROADMAP.md under appropriate authorization"
   ]
 }

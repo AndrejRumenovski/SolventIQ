@@ -1,0 +1,4 @@
+paired 20k ms and speedup 260.881125 1.8088059954509932
+clean_pairs 20k ms and speedup 265.567189 1.7866332651508392
+release_pairs 20k ms and speedup 264.369112 1.786962820376686
+Local document links, tables, JSON, timing design, tests, GUI evidence and rendered report text passed.

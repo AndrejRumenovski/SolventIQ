@@ -1,0 +1,30 @@
+Isolated replay at /run/media/andrej-rumenovski/New Volume/Code/SolventIQ/tmp/replicate.d8VOGT4Y
+Legacy exact DOI match false
+dev trial 0 A: 0.7673964552196473
+dev trial 1 B: 0.749510149544228
+dev trial 2 C: 0.7545716256235054
+dev trial 3 D: 0.7573633485871315
+dev trial 4 E0: 0.7476709537706134
+dev trial 5 E: 0.7262760118492109
+dev trial 6 F: 0.7570214357927869
+dev trial 7 G: 0.7460969863466237
+dev trial 8 quality: 0.7595696266151606
+dev trial 9 A25: 0.8012799588990724
+dev trial 10 A50: 0.777749333978494
+dev trial 11 A: 0.757210040329622
+dev trial 12 A: 0.7650760727495117
+dev trial 13 A: 0.7624372160497827
+dev trial 14 A: 0.76063306989357
+dev trial 15 G: 0.7530378174606195
+dev trial 16 G: 0.7402287644592915
+dev trial 17 G: 0.7501184056657103
+dev trial 18 G: 0.7449907367308195
+score trial 0 A: 0.7997602328040581
+score trial 16 G: 0.7482306018395759
+[13:20:13] SMILES Parse Error: syntax error while parsing: -
+[13:20:13] SMILES Parse Error: check for mistakes around position 1:
+[13:20:13] -
+[13:20:13] ^
+[13:20:13] SMILES Parse Error: Failed parsing SMILES '-' for input: '-'
+All five Rust prediction traces, five tables and three reference summaries matched.
+Exposure-stratified external decision metrics matched.

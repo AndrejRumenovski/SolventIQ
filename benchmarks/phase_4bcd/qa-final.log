@@ -1,0 +1,1004 @@
+=== workbench/Cargo.toml ===
+   Compiling solventiq-workbench v0.4.1 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/workbench)
+    Finished `release` profile [optimized] target(s) in 10.58s
+   Compiling solventiq-workbench v0.4.1 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/workbench)
+    Finished `release` profile [optimized] target(s) in 1.00s
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_workbench-f09f3fd000aaa6d8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_workbench-c84a99f7a61a4d5f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/qualification.rs (target/4bcd-clean/release/deps/qualification-76aff8ecb942cfa7)
+
+running 14 tests
+test links ... ok
+test mapping ... ok
+test frozen_equivalence ... ok
+test prevent_hidden_origin_and_duplicate_json ... ok
+test evidence_gates_and_conversions ... ok
+test joint_inventory_is_distinct_from_point_feasibility ... ok
+test report_escaping ... ok
+test export_replay ... ok
+test snapshots ... ok
+test restrictions ... ok
+test profiles_roundtrip_reject_and_rollback ... ok
+test invalid_rows_never_create_balances ... ok
+test mass_property ... ok
+test coverage_limit ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+   Doc-tests solventiq_workbench
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+    Checking solventiq-workbench v0.4.1 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/workbench)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.79s
+   Compiling solventiq-workbench v0.4.1 (/run/media/andrej-rumenovski/New Volume/Code/SolventIQ/workbench)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 31.13s
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_workbench-e349657862b7dbca)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_workbench-4db57631e06ba908)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/qualification.rs (target/4bcd-clean/debug/deps/qualification-a92820bc45677738)
+
+running 14 tests
+test links ... ok
+test mapping ... ok
+test frozen_equivalence ... ok
+test prevent_hidden_origin_and_duplicate_json ... ok
+test joint_inventory_is_distinct_from_point_feasibility ... ok
+test report_escaping ... ok
+test evidence_gates_and_conversions ... ok
+test export_replay ... ok
+test snapshots ... ok
+test restrictions ... ok
+test profiles_roundtrip_reject_and_rollback ... ok
+test invalid_rows_never_create_balances ... ok
+test mass_property ... ok
+test coverage_limit ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.83s
+
+   Doc-tests solventiq_workbench
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+=== Cargo.toml ===
+    Finished `release` profile [optimized] target(s) in 0.20s
+    Finished `release` profile [optimized] target(s) in 0.24s
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_chemistry-186e5211f9010b2a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_chemistry-ea5b1e51077ad267)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/identity.rs (target/4bcd-clean/release/deps/identity-25146d88608b647f)
+
+running 4 tests
+test malformed_or_unsupported ... ok
+test solid_context_required ... ok
+test stereoisomers_isotopes_and_species ... ok
+test descriptors_and_connectivity ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_cli-1f0bd9cfc534b896)
+
+running 2 tests
+test tests::invalid ... ok
+test tests::known ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/audit_response.rs (target/4bcd-clean/release/deps/audit_response-c477bb227a86a656)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/challenge.rs (target/4bcd-clean/release/deps/challenge-9676e2697ff26481)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/economics.rs (target/4bcd-clean/release/deps/economics-e4e7351b720720c2)
+
+running 2 tests
+test tests::break_even_boundaries ... ok
+test tests::scenario_checks ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/estimate.rs (target/4bcd-clean/release/deps/estimate-e8cb4a9164e0988f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/external.rs (target/4bcd-clean/release/deps/external-d7bb7a66226152a9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/inventory.rs (target/4bcd-clean/release/deps/inventory-2e3749e32083d411)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/remeasure.rs (target/4bcd-clean/release/deps/remeasure-a0eef705d269f493)
+
+running 1 test
+test physical_bounds ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/score.rs (target/4bcd-clean/release/deps/score-d5efe6cada19a983)
+
+running 1 test
+test test::known_weights ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/solprop.rs (target/4bcd-clean/release/deps/solprop-2a81fc495006d817)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/solubench.rs (target/4bcd-clean/release/deps/solubench-0f49660f7e5c74bd)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/strict.rs (target/4bcd-clean/release/deps/strict-93cce867a106a374)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/transfer.rs (target/4bcd-clean/release/deps/transfer-aa223e77469cea73)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_core-79e14df32662eee5)
+
+running 2 tests
+test tests::known_fold ... ok
+test tests::transitive ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_crystallization-e6b033d9fcdd1c5e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_crystallization-154106b2d43b13f5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/balances.rs (target/4bcd-clean/release/deps/balances-0935e55e8ed60dd3)
+
+running 5 tests
+test analytical_balance ... ok
+test composition_and_dilution ... ok
+test conserve ... ok
+test reject ... ok
+test curve_and_bounds ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_data-022d1e75f204525a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_data-fdd7a093409ef79c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running ../../tests/ingestion/integration.rs (target/4bcd-clean/release/deps/ingestion-5d070834dbc9d4e1)
+
+running 5 tests
+test equivalent_numeric_projections ... ok
+test derived_activity_table_is_ineligible ... ok
+test archive_inspection ... ok
+test invalid_compositions_and_headers ... ok
+test provenance_quarantine_resumption_and_corruption ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_evaluation-a84974fafdbd5512)
+
+running 3 tests
+test tests::bands ... ok
+test tests::fallbacks ... ok
+test tests::ties ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_mixtures-ffc63972d3b774c0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_mixtures-cc216b620714cae9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/symmetry.rs (target/4bcd-clean/release/deps/symmetry-3cdecf0d38eb00c7)
+
+running 3 tests
+test analytical_midpoint ... ok
+test invalid_inputs ... ok
+test exchange_and_endpoints ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_ml-114dd8e9278265bb)
+
+running 2 tests
+test tests::independent_kernel ... ok
+test tests::linear_and_finite ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_ml-0a1a30acdaa00802)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_optimization-2c7d98605aaf65d1)
+
+running 6 tests
+test envelope::tests::corners_and_conservation ... ok
+test tests::balances_and_ties ... ok
+test envelope::tests::guardrails ... ok
+test envelope::tests::exclusions ... ok
+test tests::uncertainty_and_domain ... ok
+test tests::safety_required ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_optimization-a2ac378d5dabd690)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_provenance-3b07615dd0241a46)
+
+running 1 test
+test tests::known_hash_and_encoding ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_quality-eb6a73368b75a2cd)
+
+running 2 tests
+test tests::order ... ok
+test tests::physical ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_review-b5134c766209aeaa)
+
+running 1 test
+test condition::tests::guard_and_update ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_review-3840f88042f159a7)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/review.rs (target/4bcd-clean/release/deps/review-86d55392b96dc17d)
+
+running 8 tests
+test classes_and_balance ... ok
+test duplicates_and_reproducibility ... ok
+test restrictions_precede_review ... ok
+test reject_alias_and_bounds ... ok
+test malformed ... ok
+test monotone_interpolation ... ok
+test optional_console_summary ... ok
+test binary_refuses_overwrite ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_schema-3962bfa67e1ec728)
+
+running 1 test
+test tests::conversion_checks ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_solubility-8ce07ce3cf991ac7)
+
+running 3 tests
+test tests::physical ... ok
+test tests::ridge ... ok
+test tests::strings ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_solubility-be2847e7702383e3)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_thermodynamics-04eeda19ec28525b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_thermodynamics-0d6298605cc38f4e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/numerical.rs (target/4bcd-clean/release/deps/numerical-13eedfc620211652)
+
+running 6 tests
+test domain_checks ... ok
+test errors_propagate ... ok
+test fixed_temperature_curvature_and_equivalence ... ok
+test melting_and_ideal_limits ... ok
+test published_liquid_reference ... ok
+test independent_reference ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/bin/coverage.rs (target/4bcd-clean/release/deps/coverage-cf11b9fa791c67b7)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_thermophysical-42691d7de17889c6)
+
+running 2 tests
+test tests::phase_heuristic ... ok
+test tests::reaction_exclusion_and_multiresponse ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/release/deps/solventiq_uncertainty-257f1544e1777892)
+
+running 1 test
+test tests::finite_rank ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_chemistry
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_cli
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_crystallization
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_data
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_mixtures
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_ml
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_optimization
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_provenance
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_review
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_schema
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_solubility
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_thermodynamics
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_uncertainty
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.16s
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_chemistry-9ed076cdd3f77a87)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_chemistry-7b89d6fe40f8699d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/identity.rs (target/4bcd-clean/debug/deps/identity-e9c8aff32fafa576)
+
+running 4 tests
+test solid_context_required ... ok
+test malformed_or_unsupported ... ok
+test stereoisomers_isotopes_and_species ... ok
+test descriptors_and_connectivity ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_cli-5babe70f65fee100)
+
+running 2 tests
+test tests::invalid ... ok
+test tests::known ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/audit_response.rs (target/4bcd-clean/debug/deps/audit_response-cc74be82a8772097)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/challenge.rs (target/4bcd-clean/debug/deps/challenge-04249dc91b5833fb)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/economics.rs (target/4bcd-clean/debug/deps/economics-2d1850b0a4ae3a6c)
+
+running 2 tests
+test tests::break_even_boundaries ... ok
+test tests::scenario_checks ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/estimate.rs (target/4bcd-clean/debug/deps/estimate-0db58d0e17c9b6ea)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/external.rs (target/4bcd-clean/debug/deps/external-fdb7d17aabdad7ec)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/inventory.rs (target/4bcd-clean/debug/deps/inventory-a685578031bbce8d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/remeasure.rs (target/4bcd-clean/debug/deps/remeasure-8743d911675dcfbc)
+
+running 1 test
+test physical_bounds ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/score.rs (target/4bcd-clean/debug/deps/score-6d400090a5af4ad6)
+
+running 1 test
+test test::known_weights ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/solprop.rs (target/4bcd-clean/debug/deps/solprop-e08aed312bcde73d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/solubench.rs (target/4bcd-clean/debug/deps/solubench-f001802d8a993bc6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/strict.rs (target/4bcd-clean/debug/deps/strict-adbd06bd747ef993)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/transfer.rs (target/4bcd-clean/debug/deps/transfer-fc1ff10a0090fcdf)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_core-bb4c3ffdf0a7028d)
+
+running 2 tests
+test tests::transitive ... ok
+test tests::known_fold ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_crystallization-2185200ab2c3a93a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_crystallization-ce221a45bb4767b9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/balances.rs (target/4bcd-clean/debug/deps/balances-30a870003c63f0d3)
+
+running 5 tests
+test analytical_balance ... ok
+test conserve ... ok
+test reject ... ok
+test composition_and_dilution ... ok
+test curve_and_bounds ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_data-96f4ba4548b39c5e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_data-02913587e2caa704)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running ../../tests/ingestion/integration.rs (target/4bcd-clean/debug/deps/ingestion-3afd6b197d5647b0)
+
+running 5 tests
+test equivalent_numeric_projections ... ok
+test derived_activity_table_is_ineligible ... ok
+test archive_inspection ... ok
+test invalid_compositions_and_headers ... ok
+test provenance_quarantine_resumption_and_corruption ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_evaluation-1e01603cddc262c0)
+
+running 3 tests
+test tests::bands ... ok
+test tests::ties ... ok
+test tests::fallbacks ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_mixtures-2c9ab6331f9d7804)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_mixtures-0182ca512189c9d8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/symmetry.rs (target/4bcd-clean/debug/deps/symmetry-8e1ce9f4d1a810ce)
+
+running 3 tests
+test analytical_midpoint ... ok
+test invalid_inputs ... ok
+test exchange_and_endpoints ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_ml-0b3092a3c0c0f246)
+
+running 2 tests
+test tests::independent_kernel ... ok
+test tests::linear_and_finite ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_ml-4b8fda3cc472db08)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_optimization-2bda5a23434928b0)
+
+running 6 tests
+test envelope::tests::exclusions ... ok
+test envelope::tests::corners_and_conservation ... ok
+test envelope::tests::guardrails ... ok
+test tests::balances_and_ties ... ok
+test tests::safety_required ... ok
+test tests::uncertainty_and_domain ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_optimization-276f7f239de3cff9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_provenance-03f0f2403e2ac1e5)
+
+running 1 test
+test tests::known_hash_and_encoding ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_quality-8ca63c8999305410)
+
+running 2 tests
+test tests::order ... ok
+test tests::physical ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_review-f32e86052ca6262a)
+
+running 1 test
+test condition::tests::guard_and_update ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_review-fc772e015d631ad9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/review.rs (target/4bcd-clean/debug/deps/review-e9ddd68b7778d551)
+
+running 8 tests
+test classes_and_balance ... ok
+test optional_console_summary ... ok
+test duplicates_and_reproducibility ... ok
+test binary_refuses_overwrite ... ok
+test reject_alias_and_bounds ... ok
+test restrictions_precede_review ... ok
+test malformed ... ok
+test monotone_interpolation ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_schema-11279777eb5c6615)
+
+running 1 test
+test tests::conversion_checks ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_solubility-928403436d24c38f)
+
+running 3 tests
+test tests::physical ... ok
+test tests::ridge ... ok
+test tests::strings ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_solubility-ff81f85e4635614b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_thermodynamics-25d51517d950fa66)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_thermodynamics-558e0241028084bb)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/numerical.rs (target/4bcd-clean/debug/deps/numerical-918278394b9cb351)
+
+running 6 tests
+test domain_checks ... ok
+test errors_propagate ... ok
+test melting_and_ideal_limits ... ok
+test published_liquid_reference ... ok
+test fixed_temperature_curvature_and_equivalence ... ok
+test independent_reference ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/coverage.rs (target/4bcd-clean/debug/deps/coverage-f30c79064bda8fad)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_thermophysical-18d794406ca3f5f3)
+
+running 2 tests
+test tests::phase_heuristic ... ok
+test tests::reaction_exclusion_and_multiresponse ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/4bcd-clean/debug/deps/solventiq_uncertainty-ab63dca4b9f1429b)
+
+running 1 test
+test tests::finite_rank ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_chemistry
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_cli
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_crystallization
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_data
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_mixtures
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_ml
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_optimization
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_provenance
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_review
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_schema
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_solubility
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_thermodynamics
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests solventiq_uncertainty
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+=== experiments/phase_4bcd/Cargo.toml ===
+    Finished `release` profile [optimized] target(s) in 0.06s
+    Finished `release` profile [optimized] target(s) in 0.07s
+     Running unittests src/bin/decisions.rs (target/4bcd-clean/release/deps/decisions-7d193ec0aa6d0131)
+
+running 1 test
+test reflected_and_exact ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/ingestion.rs (target/4bcd-clean/release/deps/ingestion-f384f1a8c12f4c4c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/kernels.rs (target/4bcd-clean/release/deps/kernels-9d89711f5997c817)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/panels.rs (target/4bcd-clean/release/deps/panels-6836c9c0f80f2795)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/schema.rs (target/4bcd-clean/release/deps/schema-2778ca646059b9fe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/release/deps/solventiq_campaign-93bdac53175e1c54)
+
+running 3 tests
+test data::tests::doi ... ok
+test forest::graph_invariance ... ok
+test data::tests::mobile_hydrogen ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running unittests src/bin/decisions.rs (target/4bcd-clean/debug/deps/decisions-0daef10754ee69a7)
+
+running 1 test
+test reflected_and_exact ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/ingestion.rs (target/4bcd-clean/debug/deps/ingestion-cc3d1d83397df683)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/kernels.rs (target/4bcd-clean/debug/deps/kernels-bbac507fc792219e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/panels.rs (target/4bcd-clean/debug/deps/panels-dc6f652469a29c01)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/schema.rs (target/4bcd-clean/debug/deps/schema-d7587ee504622680)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/4bcd-clean/debug/deps/solventiq_campaign-c4edfd9d8caa0d4d)
+
+running 3 tests
+test data::tests::doi ... ok
+test forest::graph_invariance ... ok
+test data::tests::mobile_hydrogen ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s

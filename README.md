@@ -1,5 +1,13 @@
 # SolventIQ
 
+## Workbench 0.4.1 • Phases 4B–4D
+
+[Decision and limits](reports/phase_4bcd/PHASE_4BCD_FINAL_REPORT.md) · [Illustrated report](output/pdf/SolventIQ-Phase-4BCD.pdf) · [Installation](reports/phase_4bcd/INSTALLATION_GUIDE.md) · [User guide](reports/phase_4bcd/USER_GUIDE.md) · [Verification](reports/phase_4bcd/REPRODUCING.md) · [Learning guide](learning/PHASE_4BCD_GUIDE.md)
+
+Local Linux interactive prototype for synthetic reviews. Two versioned interpolation rules share the scientific engine. A joint-bound inventory check distinguishes maximum from point charge. Predictive research models remain offline. No customer data, automated recommendations or release approval.
+
+[Scientific gates](reports/phase_4bcd/SCIENTIFIC_ACCEPTANCE_MATRIX.csv) · [Performance](reports/phase_4bcd/PERFORMANCE_REGRESSION_MATRIX.csv) · [Competition](reports/phase_4bcd/COMPETITIVE_SUPERIORITY_MATRIX.csv) · [Phase 4A history](reports/phase_4/PHASE_4_FINAL_REPORT.md)
+
 ## Phase 3 · measurement-analysis prototype
 
 [Decision and evidence](reports/phase_3/PHASE_3_FINAL_REPORT.md) · [13-page study](output/pdf/SolventIQ-Phase-3.pdf) · [Workflow](reports/phase_3/PRODUCT_WORKFLOW_GUIDE.md) · [Learning guide](learning/phase_3/LEARNING_GUIDE.md) · [Reproduction](reports/phase_3/REPRODUCING.md)

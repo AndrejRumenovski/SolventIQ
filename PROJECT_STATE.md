@@ -1,5 +1,11 @@
 # SolventIQ | local campaign state
 
+## 21 December 2026 • Workbench 0.4.1 • phase-4bcd
+
+[Current decision](reports/phase_4bcd/PHASE_4BCD_FINAL_REPORT.md) · [Run locally](reports/phase_4bcd/INSTALLATION_GUIDE.md) · [Evidence check](reports/phase_4bcd/REPRODUCING.md). Prior state entries are retained chronologically within their original sections.
+
+Interactive prototype only. Source 75e0fdb passed 79 tests per profile and both synthetic workflows in the extracted Linux package. Use target/phase_4bcd for the corrected internal rehearsal. The report label correction and final release performance checks supersede the earlier package. A clean repeat reproduced the selected fits, predictions and external diagnostic tables. No protected cohort, new industrial data or release authorization. No supported predictive weights.
+
 ## Current as of 20 December 2026 · Phase 2
 
 Single-agent retrospective campaign evaluated. Starting HEAD and cached origin/main were 317d221. This supersedes the earlier remote-state snapshot below. Phase 2 remained local. No contact, purchases or external publication. Read [the decision](reports/phase_2/README.md), [checks](reports/phase_2/verification.md), [blockers](reports/phase_2/blockers.csv) and [handoff](reports/phase_2/phase_3.md). The 65 new files have separate internal archive and checksum records. The initial 73-payload archive remains intact. All 44 frozen scientific result digests reproduced. The optional external model audit has its own environment and hashes. No held-out population in this study is untouched for future work.

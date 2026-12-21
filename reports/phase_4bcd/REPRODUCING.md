@@ -8,7 +8,7 @@ Use only the existing authorized local research cache. Commands assume Bash, GNU
 set -euo pipefail
 umask 077
 root=$PWD
-mkdir -p tmp
+mkdir -p tmp target
 base=$(mktemp -d "$root/tmp/historical.XXXXXXXX")
 git archive bd682fe7b988defb4086678c854691ab0b0a7806 | tar xf - -C "$base"
 ln -s "$root"/data/{raw,processed,archives} "$base/data/"
@@ -52,13 +52,19 @@ bash "$s/hardware.sh" "$run/accelerator"
 bash "$s/competitor.sh"
 bash "$s/probes.sh"
 bash "$s/package.sh" "$run/dist"
-bash "$s/desktop.sh" "$run/reciprocal"
+bash "$s/package_test.sh" "$run/dist"
 ```
 
-Do timing runs alone on a comparable idle host. Pairs require both release binaries and temporary output space. hardware.sh requires the optional cached benchmark sources, NVIDIA driver and compatible device. competitor.sh uses the local locked FastSolv environment, source and descriptor cache in tmp/phase2. probes.sh expects the cached isolated StericX example in the same folder and FeOs parameters. See [earlier setup](../phase_2/REPRODUCING.md). No separate source checkout is required here. GUI automation needs the Xvfb, xdotool and X libraries staged under tmp/phase_4/x plus ImageMagick. For the original direct profile use scripts/phase_4/screens.sh with the same environment paths as desktop.sh. Double-check the output counts and the selected profile in saved JSON.
+Do timing runs alone on a comparable idle host. Pairs require both release binaries and temporary output space. hardware.sh requires the optional cached benchmark sources, NVIDIA driver and compatible device. competitor.sh uses the local locked FastSolv environment, source and descriptor cache in tmp/phase2. probes.sh expects the cached isolated StericX example in the same folder and FeOs parameters. See [earlier setup](../phase_2/README.md). No separate source checkout is required here. GUI automation needs the Xvfb, xdotool and X libraries staged under tmp/phase_4/x plus ImageMagick. For the original direct profile use scripts/phase_4/screens.sh with the same environment paths as desktop.sh. Double-check the output counts and the selected profile in saved JSON.
 
 For the worksheet use a new, existing directory as the argument to scripts/phase_4/worksheet.py with the same B, CALC pointing to the isolated tmp/phase_4/lo executable and PYTHONPATH set to tmp/phase_4/py. It also requires the original release CLI in target/p3/release/solventiq-review. Do not compare unequal report workloads as speed trials.
 
 ## 4. Review and regenerate documents
 
 In a separate export of HEAD, use the same .venv interpreter to run scripts/phase_4bcd/tables.py and scripts/phase_4bcd/report.py. The scripts read the preserved benchmark summaries. The latter writes output/pdf/SolventIQ-Phase-4BCD.pdf. Render with pdftoppm and check all pages. Logs contain local paths and variable timings. Rebuilt example files contain timestamps so the tarball digest can change. Check deterministic scientific fields, manifests, test counts and the >15% repeat alert, not a universal wall time.
+
+The final archive test calls both GUI workflows and check_reports.py on their four new PDF/JSON pairs. Use [package-final.log](../../benchmarks/phase_4bcd/package-final.log) for the local hashes. The initial package was preserved privately after its stale interpolation label was detected. Only the corrected build in target/phase_4bcd is intended for rehearsal.
+
+To check the tracked evidence set on the recorded revision, run `sha256sum --quiet -c benchmarks/phase_4bcd/artifacts.sha256` from the project root. The recorded checksums are for this local snapshot. Independent numerical reproduction still requires the private caches.
+
+Run `.venv/bin/python scripts/phase_4bcd/audit.py` to validate dossier links, table widths, timing design, finite JSON values, QA counts, GUI evidence and selected PDF text including signs and thresholds.
