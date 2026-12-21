@@ -1,0 +1,42 @@
+{
+  "daptomycin": {
+    "cold": {
+      "carry": {
+        "hit": true,
+        "mae": 0.1265216905359251
+      },
+      "inverse": {
+        "hit": true,
+        "mae": 0.03085626268288283
+      },
+      "observed": {
+        "hit": true,
+        "mae": 0.0
+      },
+      "worksheet": {
+        "hit": true,
+        "mae": 0.04154855064346552
+      }
+    },
+    "interior": {
+      "carry": {
+        "hit": true,
+        "mae": 0.1265216905359251
+      },
+      "inverse": {
+        "hit": true,
+        "mae": 0.016729942185120084
+      },
+      "observed": {
+        "hit": true,
+        "mae": 0.0
+      },
+      "worksheet": {
+        "hit": true,
+        "mae": 0.023742028939123305
+      }
+    }
+  },
+  "meropenem_rows": 298,
+  "unique_meropenem": 298
+}

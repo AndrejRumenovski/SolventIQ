@@ -1,0 +1,327 @@
+{
+  "candidates": [
+    {
+      "class": "MEASURED",
+      "cold": {
+        "class": "MEASURED",
+        "k": 280.0,
+        "rows": [
+          1
+        ],
+        "x": 0.01
+      },
+      "decision": "Scientist review only",
+      "diagnostics": [],
+      "equilibrium": {
+        "basis": "one mol initial solute, log x linear in K for interpolation",
+        "gross_kg_kg": 2.802181049880921,
+        "point_floor_met": true,
+        "point_gross_within_limit": true,
+        "recovery": 0.8080808080808081
+      },
+      "hot": {
+        "class": "MEASURED",
+        "k": 320.0,
+        "rows": [
+          2
+        ],
+        "x": 0.05
+      },
+      "id": "A",
+      "uncertainty": {
+        "max_gross_kg_kg": 2.949786577659085,
+        "recovery": [
+          0.7841356967458369,
+          0.8310084881581291
+        ],
+        "source": "user joint bounds, coverage unverified"
+      }
+    },
+    {
+      "class": "INTERPOLATED",
+      "cold": {
+        "class": "INTERPOLATED",
+        "k": 280.0,
+        "linear_T_x": 0.007578582832551987,
+        "linear_inverse_T_x": 0.008042490800314895,
+        "rows": [
+          3,
+          4
+        ],
+        "spread_is_interval": false,
+        "spread_log10": 0.02580257105691297
+      },
+      "decision": "Scientist review only",
+      "diagnostics": [],
+      "equilibrium": {
+        "basis": "one mol initial solute, log x linear in K for interpolation",
+        "gross_kg_kg": 8.956053842505163,
+        "point_floor_met": true,
+        "point_gross_within_limit": true,
+        "recovery": 0.8167250476109399
+      },
+      "hot": {
+        "class": "MEASURED",
+        "k": 320.0,
+        "rows": [
+          4
+        ],
+        "x": 0.04
+      },
+      "id": "B",
+      "next_measurement": {
+        "k": 280.0,
+        "why": "Missing measured endpoint. Confirm before interpreting the balance."
+      },
+      "uncertainty": "No validated joint interval"
+    },
+    {
+      "class": "EXTRAPOLATED",
+      "cold": {
+        "class": "EXTRAPOLATED",
+        "k": 280.0,
+        "linear_T_x": 0.018,
+        "linear_inverse_T_x": 0.016733231774978062,
+        "rows": [
+          5,
+          6
+        ],
+        "spread_is_interval": false,
+        "spread_log10": 0.031692678516622275
+      },
+      "decision": "Scientist review only",
+      "diagnostics": [],
+      "hot": {
+        "class": "MEASURED",
+        "k": 320.0,
+        "rows": [
+          6
+        ],
+        "x": 0.05
+      },
+      "id": "C",
+      "next_measurement": {
+        "k": 280.0,
+        "why": "Missing measured endpoint. Confirm before interpreting the balance."
+      },
+      "uncertainty": "No validated joint interval"
+    },
+    {
+      "class": "INSUFFICIENT EVIDENCE",
+      "cold": {
+        "class": "INSUFFICIENT EVIDENCE",
+        "k": 280.0
+      },
+      "decision": "Scientist review only",
+      "diagnostics": [],
+      "hot": {
+        "class": "MEASURED",
+        "k": 320.0,
+        "rows": [
+          7
+        ],
+        "x": 0.05449359487590072
+      },
+      "id": "D",
+      "next_measurement": {
+        "k": 280.0,
+        "why": "Missing measured endpoint. Confirm before interpreting the balance."
+      },
+      "uncertainty": "No validated joint interval"
+    },
+    {
+      "class": "EXCLUDED BY USER RESTRICTION",
+      "diagnostics": [],
+      "id": "E",
+      "reason": "NOT_PERMITTED"
+    },
+    {
+      "class": "UNRESOLVED SCIENTIFIC ASSUMPTION",
+      "diagnostics": [],
+      "id": "F",
+      "reason": "MISSING_EVIDENCE"
+    },
+    {
+      "class": "INVALID SCIENTIFIC INPUT",
+      "diagnostics": [
+        {
+          "code": "CONFLICT",
+          "rows": [
+            8,
+            9
+          ]
+        }
+      ],
+      "id": "G",
+      "reason": "REVIEW_SOURCE"
+    }
+  ],
+  "config_sha256": "34d191d1542b3c4b694b6f89eead09accc3c738f7130011626d73ef70e4af291",
+  "configuration": {
+    "batch": "SIM01",
+    "candidates": [
+      {
+        "allowed": true,
+        "bounds": {
+          "cold_x": [
+            0.009,
+            0.011
+          ],
+          "hot_x": [
+            0.049,
+            0.051
+          ],
+          "max_log10_width": 0.15,
+          "record": "ILLUSTRATION-ONLY"
+        },
+        "evidence": {
+          "compatibility": true,
+          "environmental": true,
+          "equilibrium": true,
+          "identity": true,
+          "record": "SYNTHETIC-DO-NOT-USE",
+          "safety": true,
+          "single_liquid": true,
+          "site": true,
+          "unchanged_unsolvated_solid": true,
+          "window_k": [
+            265,
+            325
+          ]
+        },
+        "g_mol": 18.015,
+        "id": "A",
+        "smiles": "O"
+      },
+      {
+        "allowed": true,
+        "evidence": {
+          "compatibility": true,
+          "environmental": true,
+          "equilibrium": true,
+          "identity": true,
+          "record": "SYNTHETIC-DO-NOT-USE",
+          "safety": true,
+          "single_liquid": true,
+          "site": true,
+          "unchanged_unsolvated_solid": true,
+          "window_k": [
+            265,
+            325
+          ]
+        },
+        "g_mol": 46.07,
+        "id": "B",
+        "smiles": "CCO"
+      },
+      {
+        "allowed": true,
+        "evidence": {
+          "compatibility": true,
+          "environmental": true,
+          "equilibrium": true,
+          "identity": true,
+          "record": "SYNTHETIC-DO-NOT-USE",
+          "safety": true,
+          "single_liquid": true,
+          "site": true,
+          "unchanged_unsolvated_solid": true,
+          "window_k": [
+            265,
+            325
+          ]
+        },
+        "g_mol": 32.04,
+        "id": "C",
+        "smiles": "CO"
+      },
+      {
+        "allowed": true,
+        "evidence": {
+          "compatibility": true,
+          "environmental": true,
+          "equilibrium": true,
+          "identity": true,
+          "record": "SYNTHETIC-DO-NOT-USE",
+          "safety": true,
+          "single_liquid": true,
+          "site": true,
+          "unchanged_unsolvated_solid": true,
+          "window_k": [
+            265,
+            325
+          ]
+        },
+        "g_mol": 58.08,
+        "id": "D",
+        "smiles": "CC(C)=O"
+      },
+      {
+        "allowed": false,
+        "evidence": {
+          "compatibility": true,
+          "environmental": true,
+          "equilibrium": true,
+          "identity": true,
+          "record": "SYNTHETIC-DO-NOT-USE",
+          "safety": true,
+          "single_liquid": true,
+          "site": true,
+          "unchanged_unsolvated_solid": true,
+          "window_k": [
+            265,
+            325
+          ]
+        },
+        "g_mol": 60.1,
+        "id": "E",
+        "smiles": "CCCO"
+      },
+      {
+        "allowed": true,
+        "evidence": null,
+        "g_mol": 74.12,
+        "id": "F",
+        "smiles": "CCCCO"
+      },
+      {
+        "allowed": true,
+        "evidence": {
+          "compatibility": true,
+          "environmental": true,
+          "equilibrium": true,
+          "identity": true,
+          "record": "SYNTHETIC-DO-NOT-USE",
+          "safety": true,
+          "single_liquid": true,
+          "site": true,
+          "unchanged_unsolvated_solid": true,
+          "window_k": [
+            265,
+            325
+          ]
+        },
+        "g_mol": 41.05,
+        "id": "G",
+        "smiles": "CC#N"
+      }
+    ],
+    "cold_k": 280,
+    "floor": 0.75,
+    "form": "alpha",
+    "hot_k": 320,
+    "loading": 1,
+    "max_gross_kg_kg": 10,
+    "method": "gravimetry",
+    "schema": "solventiq/review/1",
+    "solute": "CC(=O)Nc1ccc(O)cc1",
+    "solute_g_mol": 151.16
+  },
+  "csv_sha256": "17c67d9ef17a325df10fb762128375f844e01c640c8655f5c02b0c40a4c06e06",
+  "curve": "local-logx/1",
+  "engine": "0.3.0",
+  "original_config": "{\n  \"schema\": \"solventiq/review/1\",\n  \"solute\": \"CC(=O)Nc1ccc(O)cc1\",\n  \"solute_g_mol\": 151.16,\n  \"form\": \"alpha\",\n  \"batch\": \"SIM01\",\n  \"method\": \"gravimetry\",\n  \"cold_k\": 280,\n  \"hot_k\": 320,\n  \"loading\": 1,\n  \"floor\": 0.75,\n  \"max_gross_kg_kg\": 10,\n  \"candidates\": [\n    {\n      \"id\": \"A\",\n      \"smiles\": \"O\",\n      \"g_mol\": 18.015,\n      \"allowed\": true,\n      \"evidence\": {\n        \"record\": \"SYNTHETIC-DO-NOT-USE\",\n        \"identity\": true,\n        \"unchanged_unsolvated_solid\": true,\n        \"equilibrium\": true,\n        \"single_liquid\": true,\n        \"safety\": true,\n        \"environmental\": true,\n        \"compatibility\": true,\n        \"site\": true,\n        \"window_k\": [\n          265,\n          325\n        ]\n      },\n      \"bounds\": {\n        \"record\": \"ILLUSTRATION-ONLY\",\n        \"cold_x\": [\n          0.009,\n          0.011\n        ],\n        \"hot_x\": [\n          0.049,\n          0.051\n        ],\n        \"max_log10_width\": 0.15\n      }\n    },\n    {\n      \"id\": \"B\",\n      \"smiles\": \"CCO\",\n      \"g_mol\": 46.07,\n      \"allowed\": true,\n      \"evidence\": {\n        \"record\": \"SYNTHETIC-DO-NOT-USE\",\n        \"identity\": true,\n        \"unchanged_unsolvated_solid\": true,\n        \"equilibrium\": true,\n        \"single_liquid\": true,\n        \"safety\": true,\n        \"environmental\": true,\n        \"compatibility\": true,\n        \"site\": true,\n        \"window_k\": [\n          265,\n          325\n        ]\n      }\n    },\n    {\n      \"id\": \"C\",\n      \"smiles\": \"CO\",\n      \"g_mol\": 32.04,\n      \"allowed\": true,\n      \"evidence\": {\n        \"record\": \"SYNTHETIC-DO-NOT-USE\",\n        \"identity\": true,\n        \"unchanged_unsolvated_solid\": true,\n        \"equilibrium\": true,\n        \"single_liquid\": true,\n        \"safety\": true,\n        \"environmental\": true,\n        \"compatibility\": true,\n        \"site\": true,\n        \"window_k\": [\n          265,\n          325\n        ]\n      }\n    },\n    {\n      \"id\": \"D\",\n      \"smiles\": \"CC(C)=O\",\n      \"g_mol\": 58.08,\n      \"allowed\": true,\n      \"evidence\": {\n        \"record\": \"SYNTHETIC-DO-NOT-USE\",\n        \"identity\": true,\n        \"unchanged_unsolvated_solid\": true,\n        \"equilibrium\": true,\n        \"single_liquid\": true,\n        \"safety\": true,\n        \"environmental\": true,\n        \"compatibility\": true,\n        \"site\": true,\n        \"window_k\": [\n          265,\n          325\n        ]\n      }\n    },\n    {\n      \"id\": \"E\",\n      \"smiles\": \"CCCO\",\n      \"g_mol\": 60.1,\n      \"allowed\": false,\n      \"evidence\": {\n        \"record\": \"SYNTHETIC-DO-NOT-USE\",\n        \"identity\": true,\n        \"unchanged_unsolvated_solid\": true,\n        \"equilibrium\": true,\n        \"single_liquid\": true,\n        \"safety\": true,\n        \"environmental\": true,\n        \"compatibility\": true,\n        \"site\": true,\n        \"window_k\": [\n          265,\n          325\n        ]\n      }\n    },\n    {\n      \"id\": \"F\",\n      \"smiles\": \"CCCCO\",\n      \"g_mol\": 74.12,\n      \"allowed\": true,\n      \"evidence\": null\n    },\n    {\n      \"id\": \"G\",\n      \"smiles\": \"CC#N\",\n      \"g_mol\": 41.05,\n      \"allowed\": true,\n      \"evidence\": {\n        \"record\": \"SYNTHETIC-DO-NOT-USE\",\n        \"identity\": true,\n        \"unchanged_unsolvated_solid\": true,\n        \"equilibrium\": true,\n        \"single_liquid\": true,\n        \"safety\": true,\n        \"environmental\": true,\n        \"compatibility\": true,\n        \"site\": true,\n        \"window_k\": [\n          265,\n          325\n        ]\n      }\n    }\n  ]\n}\n",
+  "original_csv": "source_id,solute,solvent_id,solvent,form,batch,method,temperature,temperature_unit,value,unit,qualifier\nr1,CC(=O)Nc1ccc(O)cc1,A,O,alpha,SIM01,gravimetry,6.85,degC,0.01,x,=\nr2,CC(=O)Nc1ccc(O)cc1,A,O,alpha,SIM01,gravimetry,320,K,0.05,x,=\nr3,CC(=O)Nc1ccc(O)cc1,B,CCO,alpha,SIM01,gravimetry,270,K,0.005,x,=\nr4,CC(=O)Nc1ccc(O)cc1,B,CCO,alpha,SIM01,gravimetry,320,K,0.04,x,=\nr5,CC(=O)Nc1ccc(O)cc1,C,CO,alpha,SIM01,gravimetry,300,K,0.03,x,=\nr6,CC(=O)Nc1ccc(O)cc1,C,CO,alpha,SIM01,gravimetry,320,K,0.05,x,=\nr7,CC(=O)Nc1ccc(O)cc1,D,CC(C)=O,alpha,SIM01,gravimetry,320,K,150,g/kg_solvent,=\nr8,CC(=O)Nc1ccc(O)cc1,G,CC#N,alpha,SIM01,gravimetry,280,K,0.01,x,=\nr9,CC(=O)Nc1ccc(O)cc1,G,CC#N,alpha,SIM01,gravimetry,280,K,0.02,x,=\n",
+  "schema": "solventiq/report/1",
+  "scope": "Confidential review. Equilibrium only. No recommendation, isolated yield, process safety or phase certification."
+}

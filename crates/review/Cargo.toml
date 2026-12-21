@@ -1,0 +1,15 @@
+[package]
+name="solventiq-review"
+edition.workspace=true
+version="0.3.0"
+publish=false
+
+[dependencies]
+anyhow.workspace=true
+serde.workspace=true
+serde_json={workspace=true,features=["float_roundtrip"]}
+csv.workspace=true
+sha2.workspace=true
+solventiq-chemistry={path="../chemistry"}
+solventiq-optimization={path="../optimization"}
+solventiq-crystallization={path="../crystallization"}

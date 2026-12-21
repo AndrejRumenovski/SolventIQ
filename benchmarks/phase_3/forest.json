@@ -1,0 +1,443 @@
+{
+  "A": {
+    "bands": {
+      "abstention": 1.0,
+      "accepted_mae": null,
+      "cal_groups": 254,
+      "group_coverage": 0.8663967611336032,
+      "median": 5.0992218352163965,
+      "q": 2.5496109176081982,
+      "rejected_mae": 0.7505355360970201,
+      "width": 5.099221835217748,
+      "worst": 0.0
+    },
+    "evaluation": {
+      "all": {
+        "groups": 247,
+        "mae": 0.7505355360970201,
+        "rows": 24129
+      },
+      "quality": {
+        "groups": 147,
+        "mae": 0.7251487947917861,
+        "rows": 15289
+      },
+      "scaffold": {
+        "groups": 120,
+        "mae": 0.685251834748076,
+        "rows": 10170
+      },
+      "solvent": {
+        "groups": 8,
+        "mae": 0.9565736329322958,
+        "rows": 69
+      }
+    },
+    "features": 25,
+    "json_bytes": 15128885,
+    "nodes": 102977,
+    "paired_vs_A": {
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "estimate": 0.0,
+      "groups": 247,
+      "sd_numerator_residual": 0.0
+    },
+    "train_groups": 712,
+    "train_rows": 76337
+  },
+  "A25": {
+    "bands": {
+      "abstention": 1.0,
+      "accepted_mae": null,
+      "cal_groups": 254,
+      "group_coverage": 0.8906882591093117,
+      "median": 5.705963235953922,
+      "q": 2.852981617976961,
+      "rejected_mae": 0.8388937081782442,
+      "width": 5.705963235956386,
+      "worst": 0.0
+    },
+    "evaluation": {
+      "all": {
+        "groups": 247,
+        "mae": 0.8388937081782442,
+        "rows": 24129
+      },
+      "quality": {
+        "groups": 147,
+        "mae": 0.8222787353011946,
+        "rows": 15289
+      },
+      "scaffold": {
+        "groups": 150,
+        "mae": 0.8357062374813814,
+        "rows": 12898
+      },
+      "solvent": {
+        "groups": 14,
+        "mae": 1.1346156774309306,
+        "rows": 131
+      }
+    },
+    "features": 25,
+    "json_bytes": 8014303,
+    "nodes": 54344,
+    "paired_vs_A": {
+      "ci": [
+        0.04425683239812366,
+        0.12313916014446051
+      ],
+      "estimate": 0.08269706505529616,
+      "groups": 247,
+      "sd_numerator_residual": 0.30892551014235503
+    },
+    "train_groups": 178,
+    "train_rows": 24302
+  },
+  "A3d": {
+    "bands": {
+      "abstention": 1.0,
+      "accepted_mae": null,
+      "cal_groups": 190,
+      "group_coverage": 0.8958333333333334,
+      "median": 5.07072615159843,
+      "q": 2.535363075799215,
+      "rejected_mae": 0.7099128736736726,
+      "width": 5.070726151597272,
+      "worst": 0.09523809523809523
+    },
+    "evaluation": {
+      "all": {
+        "groups": 192,
+        "mae": 0.7099128736736726,
+        "rows": 19260
+      },
+      "quality": {
+        "groups": 118,
+        "mae": 0.6985492038533417,
+        "rows": 12324
+      },
+      "scaffold": {
+        "groups": 90,
+        "mae": 0.6565887639551038,
+        "rows": 7686
+      },
+      "solvent": {
+        "groups": 6,
+        "mae": 0.42528571512629637,
+        "rows": 55
+      }
+    },
+    "features": 25,
+    "json_bytes": 13484032,
+    "nodes": 91763,
+    "paired_vs_A": {
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "estimate": 0.0,
+      "groups": 192,
+      "sd_numerator_residual": 0.0
+    },
+    "train_groups": 547,
+    "train_rows": 61177
+  },
+  "A50": {
+    "bands": {
+      "abstention": 1.0,
+      "accepted_mae": null,
+      "cal_groups": 254,
+      "group_coverage": 0.8785425101214575,
+      "median": 5.377888452160732,
+      "q": 2.688944226080366,
+      "rejected_mae": 0.8180054937862424,
+      "width": 5.377888452159881,
+      "worst": 0.0
+    },
+    "evaluation": {
+      "all": {
+        "groups": 247,
+        "mae": 0.8180054937862424,
+        "rows": 24129
+      },
+      "quality": {
+        "groups": 147,
+        "mae": 0.81256542871936,
+        "rows": 15289
+      },
+      "scaffold": {
+        "groups": 135,
+        "mae": 0.7661556483020988,
+        "rows": 11465
+      },
+      "solvent": {
+        "groups": 12,
+        "mae": 1.0670513629983882,
+        "rows": 115
+      }
+    },
+    "features": 25,
+    "json_bytes": 10353629,
+    "nodes": 70347,
+    "paired_vs_A": {
+      "ci": [
+        0.02405083468349131,
+        0.08289164181912764
+      ],
+      "estimate": 0.053282731292815605,
+      "groups": 247,
+      "sd_numerator_residual": 0.23367829895855763
+    },
+    "train_groups": 356,
+    "train_rows": 40818
+  },
+  "B": {
+    "bands": {
+      "abstention": 1.0,
+      "accepted_mae": null,
+      "cal_groups": 254,
+      "group_coverage": 0.8906882591093117,
+      "median": 5.124489711443964,
+      "q": 2.562244855721982,
+      "rejected_mae": 0.7260174825622321,
+      "width": 5.124489711441288,
+      "worst": 0.0
+    },
+    "evaluation": {
+      "all": {
+        "groups": 247,
+        "mae": 0.7260174825622321,
+        "rows": 24129
+      },
+      "quality": {
+        "groups": 147,
+        "mae": 0.6997912092270108,
+        "rows": 15289
+      },
+      "scaffold": {
+        "groups": 120,
+        "mae": 0.6641369520914293,
+        "rows": 10170
+      },
+      "solvent": {
+        "groups": 8,
+        "mae": 0.8944519403782608,
+        "rows": 69
+      }
+    },
+    "features": 43,
+    "json_bytes": 13553889,
+    "nodes": 93252,
+    "paired_vs_A": {
+      "ci": [
+        -0.04984963471977634,
+        -0.004177704044253605
+      ],
+      "estimate": -0.02641194712510751,
+      "groups": 247,
+      "sd_numerator_residual": 0.18084952433505713
+    },
+    "train_groups": 712,
+    "train_rows": 76337
+  },
+  "C": {
+    "bands": {
+      "abstention": 1.0,
+      "accepted_mae": null,
+      "cal_groups": 254,
+      "group_coverage": 0.8785425101214575,
+      "median": 5.1151430335112185,
+      "q": 2.5575715167556092,
+      "rejected_mae": 0.7528624652981143,
+      "width": 5.1151430335127,
+      "worst": 0.0
+    },
+    "evaluation": {
+      "all": {
+        "groups": 247,
+        "mae": 0.7528624652981143,
+        "rows": 24129
+      },
+      "quality": {
+        "groups": 147,
+        "mae": 0.7233311642076496,
+        "rows": 15289
+      },
+      "scaffold": {
+        "groups": 120,
+        "mae": 0.6865318785996651,
+        "rows": 10170
+      },
+      "solvent": {
+        "groups": 8,
+        "mae": 0.8900454561264982,
+        "rows": 69
+      }
+    },
+    "features": 32,
+    "json_bytes": 14641576,
+    "nodes": 98526,
+    "paired_vs_A": {
+      "ci": [
+        -0.020413049528701287,
+        0.009820825580988407
+      ],
+      "estimate": -0.005107746744592136,
+      "groups": 247,
+      "sd_numerator_residual": 0.12431368958474923
+    },
+    "train_groups": 712,
+    "train_rows": 76337
+  },
+  "D": {
+    "bands": {
+      "abstention": 1.0,
+      "accepted_mae": null,
+      "cal_groups": 254,
+      "group_coverage": 0.9068825910931174,
+      "median": 5.4922370969234375,
+      "q": 2.7461185484617188,
+      "rejected_mae": 0.796224935810161,
+      "width": 5.492237096925793,
+      "worst": 0.0
+    },
+    "evaluation": {
+      "all": {
+        "groups": 247,
+        "mae": 0.796224935810161,
+        "rows": 24129
+      },
+      "quality": {
+        "groups": 147,
+        "mae": 0.7787788825762374,
+        "rows": 15289
+      },
+      "scaffold": {
+        "groups": 120,
+        "mae": 0.7277344761266524,
+        "rows": 10170
+      },
+      "solvent": {
+        "groups": 8,
+        "mae": 0.8083842445942284,
+        "rows": 69
+      }
+    },
+    "features": 281,
+    "json_bytes": 9243985,
+    "nodes": 65343,
+    "paired_vs_A": {
+      "ci": [
+        -0.003921780619967668,
+        0.05985955325779508
+      ],
+      "estimate": 0.028449298359788697,
+      "groups": 247,
+      "sd_numerator_residual": 0.24912744943229256
+    },
+    "train_groups": 712,
+    "train_rows": 76337
+  },
+  "E": {
+    "bands": {
+      "abstention": 1.0,
+      "accepted_mae": null,
+      "cal_groups": 190,
+      "group_coverage": 0.9270833333333334,
+      "median": 4.825707732246658,
+      "q": 2.412853866123329,
+      "rejected_mae": 0.7249503516026665,
+      "width": 4.825707732247735,
+      "worst": 0.08571428571428572
+    },
+    "evaluation": {
+      "all": {
+        "groups": 192,
+        "mae": 0.7249503516026665,
+        "rows": 19260
+      },
+      "quality": {
+        "groups": 118,
+        "mae": 0.6984823914647605,
+        "rows": 12324
+      },
+      "scaffold": {
+        "groups": 90,
+        "mae": 0.6744330054432754,
+        "rows": 7686
+      },
+      "solvent": {
+        "groups": 6,
+        "mae": 0.608826340143609,
+        "rows": 55
+      }
+    },
+    "features": 35,
+    "json_bytes": 13199601,
+    "nodes": 88416,
+    "paired_vs_A": {
+      "ci": [
+        -0.019338197566984034,
+        0.02926900613846017
+      ],
+      "estimate": 0.004871493673424105,
+      "groups": 192,
+      "sd_numerator_residual": 0.17240505640867473
+    },
+    "train_groups": 547,
+    "train_rows": 61177
+  },
+  "G": {
+    "bands": {
+      "abstention": 1.0,
+      "accepted_mae": null,
+      "cal_groups": 254,
+      "group_coverage": 0.8987854251012146,
+      "median": 5.0923493292035005,
+      "q": 2.5461746646017502,
+      "rejected_mae": 0.7249567993500221,
+      "width": 5.092349329205702,
+      "worst": 0.0
+    },
+    "evaluation": {
+      "all": {
+        "groups": 247,
+        "mae": 0.7249567993500221,
+        "rows": 24129
+      },
+      "quality": {
+        "groups": 147,
+        "mae": 0.7058696375822758,
+        "rows": 15289
+      },
+      "scaffold": {
+        "groups": 120,
+        "mae": 0.6448678981187759,
+        "rows": 10170
+      },
+      "solvent": {
+        "groups": 8,
+        "mae": 0.9160792745279596,
+        "rows": 69
+      }
+    },
+    "features": 50,
+    "json_bytes": 13783491,
+    "nodes": 93681,
+    "paired_vs_A": {
+      "ci": [
+        -0.051732319610231385,
+        -0.007844289647695835
+      ],
+      "estimate": -0.03006500721720448,
+      "groups": 247,
+      "sd_numerator_residual": 0.17990569144756172
+    },
+    "train_groups": 712,
+    "train_rows": 76337
+  }
+}

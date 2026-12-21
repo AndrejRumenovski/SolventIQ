@@ -1722,6 +1722,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "solventiq-review"
+version = "0.3.0"
+dependencies = [
+ "anyhow",
+ "csv",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "solventiq-chemistry",
+ "solventiq-crystallization",
+ "solventiq-optimization",
+]
+
+[[package]]
 name = "solventiq-schema"
 version = "0.1.0"
 dependencies = [

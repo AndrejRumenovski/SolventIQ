@@ -1,1 +1,39 @@
-{"id":"19","responsibilities":"Phase 3 sole lead, local science, prototype and qualification","status":"baseline","completed":["history, source, protocols and evidence review"],"sources":[],"files":["reports/phase_3/PROJECT_STATE.md"],"findings":["Historical panels exhausted"],"unresolved":["external evidence","customer authorization"],"dependencies":["local snapshots"],"next_actions":["isolated replay","pre-register experiments"]}
+{
+  "id": "19",
+  "responsibilities": "Phase 3 sole lead, local science, prototype and qualification",
+  "status": "registered and implemented",
+  "completed": [
+    "history, source, protocols and evidence review",
+    "two supplemental archives",
+    "65 baseline tests and 44 replay digests",
+    "matched Rust experiments",
+    "local review CLI"
+  ],
+  "sources": [
+    "https://doi.org/10.3390/pharmaceutics18060657",
+    "https://doi.org/10.3390/molecules31111855"
+  ],
+  "files": [
+    "reports/phase_3/PROJECT_STATE.md",
+    "crates/review",
+    "experiments/phase_3",
+    "benchmarks/phase_3"
+  ],
+  "findings": [
+    "Historical panels exhausted",
+    "Six-choice accuracy moves little despite MAE gain",
+    "Perfect confirmation is a different task"
+  ],
+  "unresolved": [
+    "external evidence",
+    "customer authorization"
+  ],
+  "dependencies": [
+    "local snapshots"
+  ],
+  "next_actions": [
+    "clean verification",
+    "economic and competitor evidence",
+    "report"
+  ]
+}
