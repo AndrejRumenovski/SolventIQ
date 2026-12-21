@@ -1,0 +1,6 @@
+# Why rerun a calculation twice?
+A program can save an incorrect number perfectly. The UI and CLI therefore share one Rust analysis, and an independently expressed control challenges it. The shared approach tests consistency. The spreadsheet, NumPy and algebra test arithmetic.
+
+In the spreadsheet a 280 K value between 270 and 290 K is the geometric mean of x at those anchors. For .005 and .013 this is .0080623. It should match the program's linear interpolation in log x. The spreadsheet initially supplied cached zeros. Forcing recalculation exposed why we reject formula-dependent input. Assertions check file hashes, 22 normalized values and four balances. A complete test also interrupts saves, rejects corrupt bytes, exercises one future version and reopens after process termination. Screening 20,000 repeated observations stresses memory and export. It adds no new chemistry. At about 305 ms for reports versus 85 ms for analysis, rendering matters more than the solver on this fixture.
+
+A dependency graph can contain a flagged library without executing a vulnerable operation. The Rust advisory checker joins crate versions to affected ranges, then a person reviews reachability. Maintenance, rights and security still require judgment. Ask for initial and final findings, positive and negative test controls and the precise independence limits.

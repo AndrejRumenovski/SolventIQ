@@ -1,0 +1,7 @@
+# Usefulness before nominal coverage
+For Gaussian residual scores the calibration denominator changes with availability. At k=0,1,2,3,5,10 the mean widths on the fixed cohort are 4.58,4.08,3.55,3.33,3.05,2.88 log10 x units. Complete coverage is 33,33,32,32,32,31 of 33 components. At ten, 31 calibration groups support the quantile. Coverage in novel scaffolds was 13/14 and known scaffolds 18/19. The novelty flag is a coarse proxy. No named families or laboratories can be qualified.
+
+The exploratory one-log cap rejected all 258 panels at every budget. Accepted error and selective coverage are undefined, not perfect. At ten references the rejected MAE was .2180 and 175 top hits were forgone. A width 2.884 spans about 766-fold. All calibration is retrospective. No external useful-width threshold approved. Do not replace intervals with model spread. See width.csv for nonempty strata. The application displays supplied u_x and conditional user bounds only.
+
+## Evidence search
+A targeted query for equilibrium replicate panels with verified forms, laboratory metadata and decision truth returned [BigSolDB 2.2](https://zenodo.org/records/22648301) already used and [COSMOSol](https://zenodo.org/records/22206951) for computational polymer additive screening. Neither establishes the independently held decision outcomes needed here. No new scientific archive acquired. This limited search does not establish that no qualifying records exist. An authorized site must provide paired repeats, joint error evidence and use criteria before any external scoring.

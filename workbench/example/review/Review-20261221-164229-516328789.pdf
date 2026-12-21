@@ -1,0 +1,1480 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 7 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R ] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4477 >>
+stream
+0.06 0.16 0.23 rg 0 770 595 72 re f
+0.02 0.69 0.61 rg 0 766 595 4 re f
+BT /F2 11 Tf 1 1 1 rg 36.0 813.0 Td (SolventIQ     /     WORKBENCH) Tj ET
+BT /F2 17 Tf 1 1 1 rg 36.0 785.0 Td (01    /    Solvent comparison) Tj ET
+BT /F2 9 Tf 0.5 0.97 0.89 rg 396.0 813.0 Td (SIMULATED   /   TRAINING ONLY) Tj ET
+BT /F1 9 Tf 0.06 0.16 0.23 rg 36.0 26.0 Td (Equilibrium only. No yield, safety or process recommendation. See paired JSON for exact records.) Tj ET
+BT /F2 9 Tf 0.01 0.46 0.45 rg 532.0 26.0 Td (01) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 731.0 Td (Campaign) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 711.0 Td (Cooling screen 01    /    Paracetamol    /    Pilot bench  /  SIM01) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 698.0 Td (Synthetic temperature series for review training only) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 685.0 Td (UTC 2026-12-21T16:42:29.516329781Z   Workbench 0.4.0   Review "0.3.0"   local-logx/1   global OLS/1) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 672.0 Td (Solute "CC\(=O\)Nc1ccc\(O\)cc1"   151.16 g/mol   Form "alpha"   Batch "SIM01"   Method "gravimetry") Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 659.0 Td (Review constraints    320 to 280 K    10 mol    Loading 1    Inventory 20.0000000 kg) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 646.0 Td (Recovery floor 0.75     Gross ceiling 10 kg solvent/kg crystal) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 626.0 Td (Equilibrium    /    derived point estimates) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 606.0 Td (ID           Endpoint support                   Recovery    Gross kg/kg    Charge kg    Within limits) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 593.0 Td (A            MEASURED                             80.81%         2.8022        3.423     true) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 580.0 Td (B            INTERPOLATED                         80.49%         9.0873       11.057     true) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 567.0 Td (C            EXTRAPOLATED                       withheld) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 554.0 Td (D            INSUFFICIENT EVIDENCE              withheld) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 541.0 Td (E            EXCLUDED BY USER RESTRICTION       withheld) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 528.0 Td (F            UNRESOLVED SCIENTIFIC ASSUMPTION   withheld) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 515.0 Td (G            INVALID SCIENTIFIC INPUT           withheld) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 502.0 Td (H            MEASURED                             88.23%        19.3587       25.819     false) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 489.0 Td (I            MEASURED                             63.65%        12.3898       11.920     false) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 469.0 Td (Interpretation) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 449.0 Td (MEASURED means an exact input location. In training all observations and permissions are simulated.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 436.0 Td (Closed system. One unchanged unsolvated solid, single liquid, equilibrium, no workup losses.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 423.0 Td (Use q=x/\(1-x\), solvent=feed/\(loading*q_hot\), crystals=max\(0,feed-solvent*q_cold\).) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 410.0 Td (Local interpolation uses log10 x linear in K. Extrapolations never enter balances.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 397.0 Td (OLS fits use all distinct temperatures. Scatter and supplied bounds have no coverage guarantee.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 384.0 Td (The inventory limit applies to each scenario separately. Cost means charge times price only.) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 364.0 Td (Findings) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 344.0 Td (Review   A   DUPLICATE [11,13]   Matching condition counted once. Check replicate IDs.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 331.0 Td (Limit   E   NOT_PERMITTED   Excluded. Respect the approved site window and restrictions.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 318.0 Td (Block   F   MISSING_EVIDENCE   Document identity, form, equilibrium and phase evidence.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 305.0 Td (Block   G   CONFLICT [8,9]   Resolve different results at the same temperature before fitting.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 292.0 Td (Block   G   REVIEW_SOURCE   Inspect source and approval records.) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 272.0 Td (Reviewer notes) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 12533 >>
+stream
+0.06 0.16 0.23 rg 0 770 595 72 re f
+0.02 0.69 0.61 rg 0 766 595 4 re f
+BT /F2 11 Tf 1 1 1 rg 36.0 813.0 Td (SolventIQ     /     WORKBENCH) Tj ET
+BT /F2 17 Tf 1 1 1 rg 36.0 785.0 Td (Review record   /   continued) Tj ET
+BT /F2 9 Tf 0.5 0.97 0.89 rg 396.0 813.0 Td (SIMULATED   /   TRAINING ONLY) Tj ET
+BT /F1 9 Tf 0.06 0.16 0.23 rg 36.0 26.0 Td (Equilibrium only. No yield, safety or process recommendation. See paired JSON for exact records.) Tj ET
+BT /F2 9 Tf 0.01 0.46 0.45 rg 532.0 26.0 Td (02) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 731.0 Td (Candidate    /    A) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 711.0 Td (A   Water     MEASURED) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 698.0 Td (Structure "O"    18.015 g/mol   Listed true   Source rows 6) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 685.0 Td (Review "SYNTHETIC-DO-NOT-USE"    Permitted window [265,325] K) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 542 m 550 542 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 539.0 Td (0.000e0) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 100.0 528.0 Td (280.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 572.5 m 550 572.5 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 569.5 Td (1.329e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 210.0 528.0 Td (290.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 603 m 550 603 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 600.0 Td (2.658e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 320.0 528.0 Td (300.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 633.5 m 550 633.5 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 630.5 Td (3.986e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 430.0 528.0 Td (310.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 664 m 550 664 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 661.0 Td (5.315e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 540.0 528.0 Td (320.0) Tj ET
+0.01 0.46 0.45 RG 1.5 w
+110.00 565.72 m
+114.40 566.10 l
+118.80 566.48 l
+123.20 566.87 l
+127.60 567.27 l
+132.00 567.68 l
+136.40 568.09 l
+140.80 568.51 l
+145.20 568.93 l
+149.60 569.36 l
+154.00 569.80 l
+158.40 570.25 l
+162.80 570.70 l
+167.20 571.16 l
+171.60 571.63 l
+176.00 572.10 l
+180.40 572.58 l
+184.80 573.07 l
+189.20 573.57 l
+193.60 574.08 l
+198.00 574.59 l
+202.40 575.11 l
+206.80 575.64 l
+211.20 576.18 l
+215.60 576.73 l
+220.00 577.28 l
+224.40 577.85 l
+228.80 578.42 l
+233.20 579.01 l
+237.60 579.60 l
+242.00 580.20 l
+246.40 580.81 l
+250.80 581.44 l
+255.20 582.07 l
+259.60 582.71 l
+264.00 583.36 l
+268.40 584.02 l
+272.80 584.70 l
+277.20 585.38 l
+281.60 586.08 l
+286.00 586.78 l
+290.40 587.50 l
+294.80 588.23 l
+299.20 588.97 l
+303.60 589.72 l
+308.00 590.48 l
+312.40 591.26 l
+316.80 592.05 l
+321.20 592.85 l
+325.60 593.67 l
+330.00 594.49 l
+334.40 595.33 l
+338.80 596.19 l
+343.20 597.06 l
+347.60 597.94 l
+352.00 598.84 l
+356.40 599.75 l
+360.80 600.67 l
+365.20 601.61 l
+369.60 602.56 l
+374.00 603.54 l
+378.40 604.52 l
+382.80 605.52 l
+387.20 606.54 l
+391.60 607.57 l
+396.00 608.62 l
+400.40 609.69 l
+404.80 610.78 l
+409.20 611.88 l
+413.60 613.00 l
+418.00 614.13 l
+422.40 615.29 l
+426.80 616.46 l
+431.20 617.66 l
+435.60 618.87 l
+440.00 620.10 l
+444.40 621.35 l
+448.80 622.62 l
+453.20 623.91 l
+457.60 625.22 l
+462.00 626.56 l
+466.40 627.91 l
+470.80 629.29 l
+475.20 630.69 l
+479.60 632.11 l
+484.00 633.55 l
+488.40 635.02 l
+492.80 636.51 l
+497.20 638.02 l
+501.60 639.56 l
+506.00 641.12 l
+510.40 642.71 l
+514.80 644.32 l
+519.20 645.96 l
+523.60 647.62 l
+528.00 649.32 l
+532.40 651.03 l
+536.80 652.78 l
+541.20 654.56 l
+545.60 656.36 l
+550.00 658.19 l
+S
+0.23 0.37 0.85 RG 1.5 w
+110.00 565.09 m
+114.40 565.51 l
+118.80 565.94 l
+123.20 566.38 l
+127.60 566.82 l
+132.00 567.27 l
+136.40 567.73 l
+140.80 568.19 l
+145.20 568.66 l
+149.60 569.14 l
+154.00 569.62 l
+158.40 570.11 l
+162.80 570.61 l
+167.20 571.12 l
+171.60 571.63 l
+176.00 572.15 l
+180.40 572.68 l
+184.80 573.22 l
+189.20 573.76 l
+193.60 574.31 l
+198.00 574.87 l
+202.40 575.44 l
+206.80 576.02 l
+211.20 576.60 l
+215.60 577.20 l
+220.00 577.80 l
+224.40 578.41 l
+228.80 579.03 l
+233.20 579.66 l
+237.60 580.29 l
+242.00 580.94 l
+246.40 581.59 l
+250.80 582.26 l
+255.20 582.93 l
+259.60 583.61 l
+264.00 584.31 l
+268.40 585.01 l
+272.80 585.72 l
+277.20 586.44 l
+281.60 587.17 l
+286.00 587.91 l
+290.40 588.67 l
+294.80 589.43 l
+299.20 590.20 l
+303.60 590.98 l
+308.00 591.78 l
+312.40 592.58 l
+316.80 593.39 l
+321.20 594.22 l
+325.60 595.06 l
+330.00 595.90 l
+334.40 596.76 l
+338.80 597.63 l
+343.20 598.51 l
+347.60 599.41 l
+352.00 600.31 l
+356.40 601.23 l
+360.80 602.16 l
+365.20 603.10 l
+369.60 604.05 l
+374.00 605.01 l
+378.40 605.99 l
+382.80 606.98 l
+387.20 607.98 l
+391.60 609.00 l
+396.00 610.03 l
+400.40 611.07 l
+404.80 612.12 l
+409.20 613.19 l
+413.60 614.27 l
+418.00 615.37 l
+422.40 616.47 l
+426.80 617.60 l
+431.20 618.73 l
+435.60 619.88 l
+440.00 621.05 l
+444.40 622.23 l
+448.80 623.42 l
+453.20 624.63 l
+457.60 625.85 l
+462.00 627.09 l
+466.40 628.34 l
+470.80 629.61 l
+475.20 630.89 l
+479.60 632.19 l
+484.00 633.50 l
+488.40 634.83 l
+492.80 636.18 l
+497.20 637.54 l
+501.60 638.92 l
+506.00 640.31 l
+510.40 641.72 l
+514.80 643.15 l
+519.20 644.59 l
+523.60 646.05 l
+528.00 647.53 l
+532.40 649.03 l
+536.80 650.54 l
+541.20 652.07 l
+545.60 653.61 l
+550.00 655.18 l
+S
+0.06 0.16 0.23 rg 107.50 562.45 5 5 re f
+0.06 0.16 0.23 rg 217.50 576.23 5 5 re f
+0.06 0.16 0.23 rg 327.50 592.29 5 5 re f
+0.06 0.16 0.23 rg 437.50 617.54 5 5 re f
+0.06 0.16 0.23 rg 547.50 654.27 5 5 re f
+BT /F1 9 Tf 0.06 0.16 0.23 rg 36.0 511.0 Td (Solute x vs T \(K\)    /    Squares = inputs) Tj ET
+BT /F2 9 Tf 0.01 0.46 0.45 rg 241.0 511.0 Td (log x vs T) Tj ET
+BT /F2 9 Tf 0.23 0.37 0.85 rg 340.0 511.0 Td (log x vs 1/T     \(diagnostic fits\)) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 495.0 Td (cold  280.0 K    MEASURED                  x 0.0100000    Input rows [1]) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 482.0 Td (hot   320.0 K    MEASURED                  x 0.0500000    Input rows [2]) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 469.0 Td (User bounds "ILLUSTRATION-ONLY"    Recovery 0.7841357 to 0.8310085   Coverage unverified) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 456.0 Td (OLS K    intercept -6.816637    slope 0.017253    residual RMS 0.01038 log10) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 443.0 Td (OLS 1/K    intercept 3.525321    slope -1546.368960    residual RMS 0.00747 log10) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 430.0 Td (Base then sensitivities   Load      Hot x     Cold x   Crystal mol   Dissolved mol    Recovery) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 417.0 Td (Point                     1.000    5.000e-2   1.000e-2      8.08081        1.91919      80.81%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 404.0 Td (Loading -10%              0.900    5.000e-2   1.000e-2      7.86756        2.13244      78.68%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 391.0 Td (Hot x -1%                 1.000    4.950e-2   1.000e-2      8.06040        1.93960      80.60%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 378.0 Td (Cold x +1%                1.000    5.000e-2   1.010e-2      8.06142        1.93858      80.61%) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 358.0 Td (Candidate    /    B) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 338.0 Td (B   Ethanol     INTERPOLATED) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 325.0 Td (Structure "CCO"    46.07 g/mol   Listed true   Source rows 5) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 312.0 Td (Review "SYNTHETIC-DO-NOT-USE"    Permitted window [265,325] K) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 169 m 550 169 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 166.0 Td (0.000e0) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 100.0 155.0 Td (270.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 199.5 m 550 199.5 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 196.5 Td (1.117e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 210.0 155.0 Td (282.5) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 230 m 550 230 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 227.0 Td (2.234e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 320.0 155.0 Td (295.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 260.5 m 550 260.5 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 257.5 Td (3.351e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 430.0 155.0 Td (307.5) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 291 m 550 291 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 288.0 Td (4.467e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 540.0 155.0 Td (320.0) Tj ET
+0.01 0.46 0.45 RG 1.5 w
+110.00 183.69 m
+114.40 184.00 l
+118.80 184.31 l
+123.20 184.63 l
+127.60 184.96 l
+132.00 185.29 l
+136.40 185.63 l
+140.80 185.98 l
+145.20 186.34 l
+149.60 186.70 l
+154.00 187.07 l
+158.40 187.44 l
+162.80 187.83 l
+167.20 188.22 l
+171.60 188.63 l
+176.00 189.04 l
+180.40 189.45 l
+184.80 189.88 l
+189.20 190.32 l
+193.60 190.76 l
+198.00 191.22 l
+202.40 191.68 l
+206.80 192.16 l
+211.20 192.64 l
+215.60 193.13 l
+220.00 193.64 l
+224.40 194.15 l
+228.80 194.68 l
+233.20 195.21 l
+237.60 195.76 l
+242.00 196.32 l
+246.40 196.89 l
+250.80 197.48 l
+255.20 198.07 l
+259.60 198.68 l
+264.00 199.30 l
+268.40 199.93 l
+272.80 200.58 l
+277.20 201.24 l
+281.60 201.91 l
+286.00 202.60 l
+290.40 203.30 l
+294.80 204.02 l
+299.20 204.75 l
+303.60 205.50 l
+308.00 206.26 l
+312.40 207.04 l
+316.80 207.83 l
+321.20 208.64 l
+325.60 209.47 l
+330.00 210.32 l
+334.40 211.18 l
+338.80 212.06 l
+343.20 212.96 l
+347.60 213.88 l
+352.00 214.82 l
+356.40 215.77 l
+360.80 216.75 l
+365.20 217.75 l
+369.60 218.77 l
+374.00 219.81 l
+378.40 220.87 l
+382.80 221.95 l
+387.20 223.06 l
+391.60 224.19 l
+396.00 225.34 l
+400.40 226.52 l
+404.80 227.72 l
+409.20 228.95 l
+413.60 230.20 l
+418.00 231.48 l
+422.40 232.79 l
+426.80 234.12 l
+431.20 235.48 l
+435.60 236.87 l
+440.00 238.29 l
+444.40 239.73 l
+448.80 241.21 l
+453.20 242.72 l
+457.60 244.26 l
+462.00 245.83 l
+466.40 247.44 l
+470.80 249.08 l
+475.20 250.75 l
+479.60 252.46 l
+484.00 254.20 l
+488.40 255.98 l
+492.80 257.80 l
+497.20 259.66 l
+501.60 261.55 l
+506.00 263.48 l
+510.40 265.46 l
+514.80 267.47 l
+519.20 269.53 l
+523.60 271.63 l
+528.00 273.78 l
+532.40 275.97 l
+536.80 278.20 l
+541.20 280.48 l
+545.60 282.81 l
+550.00 285.19 l
+S
+0.23 0.37 0.85 RG 1.5 w
+110.00 183.05 m
+114.40 183.40 l
+118.80 183.76 l
+123.20 184.12 l
+127.60 184.49 l
+132.00 184.87 l
+136.40 185.25 l
+140.80 185.65 l
+145.20 186.05 l
+149.60 186.46 l
+154.00 186.88 l
+158.40 187.30 l
+162.80 187.74 l
+167.20 188.18 l
+171.60 188.64 l
+176.00 189.10 l
+180.40 189.57 l
+184.80 190.05 l
+189.20 190.54 l
+193.60 191.04 l
+198.00 191.55 l
+202.40 192.06 l
+206.80 192.59 l
+211.20 193.13 l
+215.60 193.68 l
+220.00 194.24 l
+224.40 194.81 l
+228.80 195.39 l
+233.20 195.99 l
+237.60 196.59 l
+242.00 197.20 l
+246.40 197.83 l
+250.80 198.47 l
+255.20 199.12 l
+259.60 199.78 l
+264.00 200.45 l
+268.40 201.14 l
+272.80 201.84 l
+277.20 202.55 l
+281.60 203.27 l
+286.00 204.01 l
+290.40 204.76 l
+294.80 205.53 l
+299.20 206.30 l
+303.60 207.10 l
+308.00 207.90 l
+312.40 208.72 l
+316.80 209.55 l
+321.20 210.40 l
+325.60 211.27 l
+330.00 212.14 l
+334.40 213.04 l
+338.80 213.95 l
+343.20 214.87 l
+347.60 215.81 l
+352.00 216.77 l
+356.40 217.74 l
+360.80 218.73 l
+365.20 219.74 l
+369.60 220.76 l
+374.00 221.80 l
+378.40 222.85 l
+382.80 223.93 l
+387.20 225.02 l
+391.60 226.13 l
+396.00 227.26 l
+400.40 228.41 l
+404.80 229.57 l
+409.20 230.76 l
+413.60 231.96 l
+418.00 233.18 l
+422.40 234.43 l
+426.80 235.69 l
+431.20 236.97 l
+435.60 238.28 l
+440.00 239.60 l
+444.40 240.94 l
+448.80 242.31 l
+453.20 243.70 l
+457.60 245.11 l
+462.00 246.54 l
+466.40 247.99 l
+470.80 249.46 l
+475.20 250.96 l
+479.60 252.48 l
+484.00 254.03 l
+488.40 255.60 l
+492.80 257.19 l
+497.20 258.80 l
+501.60 260.44 l
+506.00 262.11 l
+510.40 263.80 l
+514.80 265.51 l
+519.20 267.25 l
+523.60 269.01 l
+528.00 270.81 l
+532.40 272.62 l
+536.80 274.47 l
+541.20 276.34 l
+545.60 278.24 l
+550.00 280.16 l
+S
+0.06 0.16 0.23 rg 107.50 180.15 5 5 re f
+0.06 0.16 0.23 rg 283.50 202.00 5 5 re f
+0.06 0.16 0.23 rg 371.50 223.85 5 5 re f
+0.06 0.16 0.23 rg 459.50 240.23 5 5 re f
+0.06 0.16 0.23 rg 547.50 275.73 5 5 re f
+BT /F1 9 Tf 0.06 0.16 0.23 rg 36.0 138.0 Td (Solute x vs T \(K\)    /    Squares = inputs) Tj ET
+BT /F2 9 Tf 0.01 0.46 0.45 rg 241.0 138.0 Td (log x vs T) Tj ET
+BT /F2 9 Tf 0.23 0.37 0.85 rg 340.0 138.0 Td (log x vs 1/T     \(diagnostic fits\)) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 122.0 Td (cold  280.0 K    INTERPOLATED              x 0.0080623    Input rows [3,14]) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 109.0 Td (      Alternative reciprocal estimate 8.2010020e-3. Model spread is not a confidence interval.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 96.0 Td (hot   320.0 K    MEASURED                  x 0.0400000    Input rows [4]) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 83.0 Td (No validated joint interval. ) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 70.0 Td (OLS K    intercept -7.118896    slope 0.017962    residual RMS 0.03283 log10) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 57.0 Td (OLS 1/K    intercept 3.459971    slope -1552.097523    residual RMS 0.02008 log10) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 8744 >>
+stream
+0.06 0.16 0.23 rg 0 770 595 72 re f
+0.02 0.69 0.61 rg 0 766 595 4 re f
+BT /F2 11 Tf 1 1 1 rg 36.0 813.0 Td (SolventIQ     /     WORKBENCH) Tj ET
+BT /F2 17 Tf 1 1 1 rg 36.0 785.0 Td (Review record   /   continued) Tj ET
+BT /F2 9 Tf 0.5 0.97 0.89 rg 396.0 813.0 Td (SIMULATED   /   TRAINING ONLY) Tj ET
+BT /F1 9 Tf 0.06 0.16 0.23 rg 36.0 26.0 Td (Equilibrium only. No yield, safety or process recommendation. See paired JSON for exact records.) Tj ET
+BT /F2 9 Tf 0.01 0.46 0.45 rg 532.0 26.0 Td (03) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 738.0 Td (Base then sensitivities   Load      Hot x     Cold x   Crystal mol   Dissolved mol    Recovery) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 725.0 Td (Point                     1.000    4.000e-2   8.062e-3      8.04933        1.95067      80.49%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 712.0 Td (Loading -10%              0.900    4.000e-2   8.062e-3      7.83259        2.16741      78.33%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 699.0 Td (Hot x -1%                 1.000    3.960e-2   8.062e-3      8.02881        1.97119      80.29%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 686.0 Td (Cold x +1%                1.000    4.000e-2   8.143e-3      8.02966        1.97034      80.30%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 673.0 Td (Confirm cold x at 280.0 K to check the recovery floor and remove dependence on the curve.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 660.0 Td (Obtain joint hot and cold bounds before judging sensitivity to assay error.) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 640.0 Td (Candidate    /    C) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 620.0 Td (C   Methanol     EXTRAPOLATED) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 607.0 Td (Structure "CO"    32.04 g/mol   Listed true   Source rows 2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 594.0 Td (Review "SYNTHETIC-DO-NOT-USE"    Permitted window [265,325] K) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 451 m 550 451 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 448.0 Td (0.000e0) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 100.0 437.0 Td (300.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 481.5 m 550 481.5 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 478.5 Td (1.313e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 210.0 437.0 Td (305.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 512 m 550 512 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 509.0 Td (2.625e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 320.0 437.0 Td (310.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 542.5 m 550 542.5 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 539.5 Td (3.938e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 430.0 437.0 Td (315.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 573 m 550 573 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 570.0 Td (5.250e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 540.0 437.0 Td (320.0) Tj ET
+0.01 0.46 0.45 RG 1.5 w
+110.00 520.71 m
+114.40 521.07 l
+118.80 521.43 l
+123.20 521.79 l
+127.60 522.15 l
+132.00 522.52 l
+136.40 522.88 l
+140.80 523.25 l
+145.20 523.62 l
+149.60 523.99 l
+154.00 524.37 l
+158.40 524.74 l
+162.80 525.12 l
+167.20 525.50 l
+171.60 525.88 l
+176.00 526.27 l
+180.40 526.65 l
+184.80 527.04 l
+189.20 527.43 l
+193.60 527.82 l
+198.00 528.21 l
+202.40 528.61 l
+206.80 529.01 l
+211.20 529.41 l
+215.60 529.81 l
+220.00 530.21 l
+224.40 530.62 l
+228.80 531.02 l
+233.20 531.43 l
+237.60 531.85 l
+242.00 532.26 l
+246.40 532.68 l
+250.80 533.09 l
+255.20 533.51 l
+259.60 533.94 l
+264.00 534.36 l
+268.40 534.79 l
+272.80 535.22 l
+277.20 535.65 l
+281.60 536.08 l
+286.00 536.52 l
+290.40 536.96 l
+294.80 537.40 l
+299.20 537.84 l
+303.60 538.28 l
+308.00 538.73 l
+312.40 539.18 l
+316.80 539.63 l
+321.20 540.09 l
+325.60 540.54 l
+330.00 541.00 l
+334.40 541.46 l
+338.80 541.92 l
+343.20 542.39 l
+347.60 542.86 l
+352.00 543.33 l
+356.40 543.80 l
+360.80 544.28 l
+365.20 544.75 l
+369.60 545.24 l
+374.00 545.72 l
+378.40 546.20 l
+382.80 546.69 l
+387.20 547.18 l
+391.60 547.67 l
+396.00 548.17 l
+400.40 548.67 l
+404.80 549.17 l
+409.20 549.67 l
+413.60 550.17 l
+418.00 550.68 l
+422.40 551.19 l
+426.80 551.71 l
+431.20 552.22 l
+435.60 552.74 l
+440.00 553.26 l
+444.40 553.78 l
+448.80 554.31 l
+453.20 554.84 l
+457.60 555.37 l
+462.00 555.91 l
+466.40 556.44 l
+470.80 556.98 l
+475.20 557.53 l
+479.60 558.07 l
+484.00 558.62 l
+488.40 559.17 l
+492.80 559.73 l
+497.20 560.28 l
+501.60 560.84 l
+506.00 561.40 l
+510.40 561.97 l
+514.80 562.54 l
+519.20 563.11 l
+523.60 563.68 l
+528.00 564.26 l
+532.40 564.84 l
+536.80 565.42 l
+541.20 566.01 l
+545.60 566.60 l
+550.00 567.19 l
+S
+0.23 0.37 0.85 RG 1.5 w
+110.00 520.71 m
+114.40 521.09 l
+118.80 521.48 l
+123.20 521.86 l
+127.60 522.25 l
+132.00 522.63 l
+136.40 523.02 l
+140.80 523.41 l
+145.20 523.80 l
+149.60 524.20 l
+154.00 524.59 l
+158.40 524.99 l
+162.80 525.39 l
+167.20 525.79 l
+171.60 526.19 l
+176.00 526.59 l
+180.40 526.99 l
+184.80 527.40 l
+189.20 527.81 l
+193.60 528.22 l
+198.00 528.63 l
+202.40 529.04 l
+206.80 529.46 l
+211.20 529.87 l
+215.60 530.29 l
+220.00 530.71 l
+224.40 531.13 l
+228.80 531.55 l
+233.20 531.98 l
+237.60 532.40 l
+242.00 532.83 l
+246.40 533.26 l
+250.80 533.69 l
+255.20 534.12 l
+259.60 534.56 l
+264.00 535.00 l
+268.40 535.43 l
+272.80 535.87 l
+277.20 536.31 l
+281.60 536.76 l
+286.00 537.20 l
+290.40 537.65 l
+294.80 538.10 l
+299.20 538.55 l
+303.60 539.00 l
+308.00 539.45 l
+312.40 539.91 l
+316.80 540.36 l
+321.20 540.82 l
+325.60 541.28 l
+330.00 541.75 l
+334.40 542.21 l
+338.80 542.68 l
+343.20 543.14 l
+347.60 543.61 l
+352.00 544.08 l
+356.40 544.56 l
+360.80 545.03 l
+365.20 545.51 l
+369.60 545.98 l
+374.00 546.46 l
+378.40 546.95 l
+382.80 547.43 l
+387.20 547.92 l
+391.60 548.40 l
+396.00 548.89 l
+400.40 549.38 l
+404.80 549.88 l
+409.20 550.37 l
+413.60 550.87 l
+418.00 551.37 l
+422.40 551.87 l
+426.80 552.37 l
+431.20 552.87 l
+435.60 553.38 l
+440.00 553.88 l
+444.40 554.39 l
+448.80 554.91 l
+453.20 555.42 l
+457.60 555.93 l
+462.00 556.45 l
+466.40 556.97 l
+470.80 557.49 l
+475.20 558.01 l
+479.60 558.54 l
+484.00 559.06 l
+488.40 559.59 l
+492.80 560.12 l
+497.20 560.65 l
+501.60 561.19 l
+506.00 561.72 l
+510.40 562.26 l
+514.80 562.80 l
+519.20 563.34 l
+523.60 563.89 l
+528.00 564.43 l
+532.40 564.98 l
+536.80 565.53 l
+541.20 566.08 l
+545.60 566.64 l
+550.00 567.19 l
+S
+0.06 0.16 0.23 rg 107.50 518.21 5 5 re f
+0.06 0.16 0.23 rg 547.50 564.69 5 5 re f
+BT /F1 9 Tf 0.06 0.16 0.23 rg 36.0 420.0 Td (Solute x vs T \(K\)    /    Squares = inputs) Tj ET
+BT /F2 9 Tf 0.01 0.46 0.45 rg 241.0 420.0 Td (log x vs T) Tj ET
+BT /F2 9 Tf 0.23 0.37 0.85 rg 340.0 420.0 Td (log x vs 1/T     \(diagnostic fits\)) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 404.0 Td (cold  280.0 K    EXTRAPOLATED              x 0.0180000    Input rows [5,6]) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 391.0 Td (      Alternative reciprocal estimate 1.6733232e-2. Model spread is not a confidence interval.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 378.0 Td (hot   320.0 K    MEASURED                  x 0.0500000    Input rows [6]) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 365.0 Td (OLS K    intercept -4.850610    slope 0.011092    residual RMS 0.00000 log10) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 352.0 Td (OLS 1/K    intercept 2.026701    slope -1064.873998    residual RMS 0.00000 log10) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 339.0 Td (Confirm cold x at 280.0 K to check the recovery floor and remove dependence on the curve.) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 319.0 Td (Candidate    /    D) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 299.0 Td (D   Acetone     INSUFFICIENT EVIDENCE) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 286.0 Td (Structure "CC\(C\)=O"    58.08 g/mol   Listed true   Source rows 1) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 273.0 Td (Review "SYNTHETIC-DO-NOT-USE"    Permitted window [265,325] K) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 260.0 Td (cold  280.0 K    INSUFFICIENT EVIDENCE     x -    Input rows null) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 247.0 Td (hot   320.0 K    MEASURED                  x 0.0544936    Input rows [7]) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 234.0 Td (Confirm cold x at 280.0 K to check the recovery floor and remove dependence on the curve.) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 214.0 Td (Candidate    /    E) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 194.0 Td (E   1-Propanol     EXCLUDED BY USER RESTRICTION) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 181.0 Td (Structure "CCCO"    60.1 g/mol   Listed false   Source rows 0) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 168.0 Td (Review "SYNTHETIC-DO-NOT-USE"    Permitted window [265,325] K) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 148.0 Td (Candidate    /    F) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 128.0 Td (F   1-Butanol     UNRESOLVED SCIENTIFIC ASSUMPTION) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 115.0 Td (Structure "CCCCO"    74.12 g/mol   Listed true   Source rows 0) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 102.0 Td (MISSING_EVIDENCE   Document identity, form, equilibrium and phase evidence.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 7482 >>
+stream
+0.06 0.16 0.23 rg 0 770 595 72 re f
+0.02 0.69 0.61 rg 0 766 595 4 re f
+BT /F2 11 Tf 1 1 1 rg 36.0 813.0 Td (SolventIQ     /     WORKBENCH) Tj ET
+BT /F2 17 Tf 1 1 1 rg 36.0 785.0 Td (Review record   /   continued) Tj ET
+BT /F2 9 Tf 0.5 0.97 0.89 rg 396.0 813.0 Td (SIMULATED   /   TRAINING ONLY) Tj ET
+BT /F1 9 Tf 0.06 0.16 0.23 rg 36.0 26.0 Td (Equilibrium only. No yield, safety or process recommendation. See paired JSON for exact records.) Tj ET
+BT /F2 9 Tf 0.01 0.46 0.45 rg 532.0 26.0 Td (04) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 731.0 Td (Candidate    /    G) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 711.0 Td (G   Acetonitrile     INVALID SCIENTIFIC INPUT) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 698.0 Td (Structure "CC#N"    41.05 g/mol   Listed true   Source rows 2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 685.0 Td (Review "SYNTHETIC-DO-NOT-USE"    Permitted window [265,325] K) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 672.0 Td (Reconcile conflicting replicates against the lab record before using this curve.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 659.0 Td (REVIEW_SOURCE   Inspect source and approval records.) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 639.0 Td (Candidate    /    H) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 619.0 Td (H   Ethyl acetate     MEASURED) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 606.0 Td (Structure "CCOC\(C\)=O"    88.11 g/mol   Listed true   Source rows 3) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 593.0 Td (Review "SYNTHETIC-DO-NOT-USE"    Permitted window [265,325] K) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 450 m 550 450 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 447.0 Td (0.000e0) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 100.0 436.0 Td (280.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 480.5 m 550 480.5 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 477.5 Td (1.006e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 210.0 436.0 Td (290.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 511 m 550 511 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 508.0 Td (2.012e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 320.0 436.0 Td (300.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 541.5 m 550 541.5 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 538.5 Td (3.018e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 430.0 436.0 Td (310.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 572 m 550 572 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 569.0 Td (4.024e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 540.0 436.0 Td (320.0) Tj ET
+0.01 0.46 0.45 RG 1.5 w
+110.00 464.08 m
+114.40 464.38 l
+118.80 464.69 l
+123.20 465.00 l
+127.60 465.32 l
+132.00 465.65 l
+136.40 465.98 l
+140.80 466.33 l
+145.20 466.67 l
+149.60 467.03 l
+154.00 467.39 l
+158.40 467.76 l
+162.80 468.14 l
+167.20 468.53 l
+171.60 468.92 l
+176.00 469.33 l
+180.40 469.74 l
+184.80 470.16 l
+189.20 470.59 l
+193.60 471.03 l
+198.00 471.48 l
+202.40 471.94 l
+206.80 472.40 l
+211.20 472.88 l
+215.60 473.37 l
+220.00 473.87 l
+224.40 474.38 l
+228.80 474.90 l
+233.20 475.43 l
+237.60 475.97 l
+242.00 476.52 l
+246.40 477.09 l
+250.80 477.67 l
+255.20 478.26 l
+259.60 478.86 l
+264.00 479.48 l
+268.40 480.11 l
+272.80 480.75 l
+277.20 481.40 l
+281.60 482.07 l
+286.00 482.76 l
+290.40 483.46 l
+294.80 484.17 l
+299.20 484.90 l
+303.60 485.64 l
+308.00 486.40 l
+312.40 487.18 l
+316.80 487.97 l
+321.20 488.78 l
+325.60 489.61 l
+330.00 490.45 l
+334.40 491.32 l
+338.80 492.20 l
+343.20 493.10 l
+347.60 494.02 l
+352.00 494.95 l
+356.40 495.91 l
+360.80 496.89 l
+365.20 497.89 l
+369.60 498.91 l
+374.00 499.96 l
+378.40 501.02 l
+382.80 502.11 l
+387.20 503.22 l
+391.60 504.36 l
+396.00 505.52 l
+400.40 506.70 l
+404.80 507.91 l
+409.20 509.14 l
+413.60 510.40 l
+418.00 511.69 l
+422.40 513.01 l
+426.80 514.35 l
+431.20 515.72 l
+435.60 517.13 l
+440.00 518.56 l
+444.40 520.02 l
+448.80 521.51 l
+453.20 523.04 l
+457.60 524.60 l
+462.00 526.19 l
+466.40 527.81 l
+470.80 529.47 l
+475.20 531.17 l
+479.60 532.90 l
+484.00 534.66 l
+488.40 536.47 l
+492.80 538.31 l
+497.20 540.20 l
+501.60 542.12 l
+506.00 544.09 l
+510.40 546.09 l
+514.80 548.14 l
+519.20 550.23 l
+523.60 552.37 l
+528.00 554.56 l
+532.40 556.79 l
+536.80 559.06 l
+541.20 561.39 l
+545.60 563.76 l
+550.00 566.19 l
+S
+0.23 0.37 0.85 RG 1.5 w
+110.00 463.64 m
+114.40 463.97 l
+118.80 464.32 l
+123.20 464.67 l
+127.60 465.02 l
+132.00 465.39 l
+136.40 465.76 l
+140.80 466.14 l
+145.20 466.53 l
+149.60 466.93 l
+154.00 467.33 l
+158.40 467.75 l
+162.80 468.17 l
+167.20 468.60 l
+171.60 469.04 l
+176.00 469.49 l
+180.40 469.95 l
+184.80 470.42 l
+189.20 470.90 l
+193.60 471.38 l
+198.00 471.88 l
+202.40 472.39 l
+206.80 472.91 l
+211.20 473.44 l
+215.60 473.98 l
+220.00 474.53 l
+224.40 475.09 l
+228.80 475.66 l
+233.20 476.24 l
+237.60 476.84 l
+242.00 477.45 l
+246.40 478.07 l
+250.80 478.70 l
+255.20 479.34 l
+259.60 480.00 l
+264.00 480.67 l
+268.40 481.35 l
+272.80 482.05 l
+277.20 482.76 l
+281.60 483.48 l
+286.00 484.22 l
+290.40 484.97 l
+294.80 485.74 l
+299.20 486.52 l
+303.60 487.31 l
+308.00 488.12 l
+312.40 488.95 l
+316.80 489.79 l
+321.20 490.65 l
+325.60 491.52 l
+330.00 492.41 l
+334.40 493.32 l
+338.80 494.24 l
+343.20 495.18 l
+347.60 496.14 l
+352.00 497.11 l
+356.40 498.11 l
+360.80 499.12 l
+365.20 500.15 l
+369.60 501.20 l
+374.00 502.27 l
+378.40 503.35 l
+382.80 504.46 l
+387.20 505.59 l
+391.60 506.74 l
+396.00 507.90 l
+400.40 509.09 l
+404.80 510.30 l
+409.20 511.54 l
+413.60 512.79 l
+418.00 514.07 l
+422.40 515.36 l
+426.80 516.68 l
+431.20 518.03 l
+435.60 519.40 l
+440.00 520.79 l
+444.40 522.21 l
+448.80 523.65 l
+453.20 525.11 l
+457.60 526.60 l
+462.00 528.12 l
+466.40 529.66 l
+470.80 531.23 l
+475.20 532.83 l
+479.60 534.45 l
+484.00 536.10 l
+488.40 537.78 l
+492.80 539.48 l
+497.20 541.22 l
+501.60 542.98 l
+506.00 544.78 l
+510.40 546.60 l
+514.80 548.46 l
+519.20 550.34 l
+523.60 552.26 l
+528.00 554.20 l
+532.40 556.18 l
+536.80 558.20 l
+541.20 560.24 l
+545.60 562.32 l
+550.00 564.43 l
+S
+0.06 0.16 0.23 rg 107.50 459.63 5 5 re f
+0.06 0.16 0.23 rg 327.50 502.07 5 5 re f
+0.06 0.16 0.23 rg 547.50 547.54 5 5 re f
+BT /F1 9 Tf 0.06 0.16 0.23 rg 36.0 419.0 Td (Solute x vs T \(K\)    /    Squares = inputs) Tj ET
+BT /F2 9 Tf 0.01 0.46 0.45 rg 241.0 419.0 Td (log x vs T) Tj ET
+BT /F2 9 Tf 0.23 0.37 0.85 rg 340.0 419.0 Td (log x vs 1/T     \(diagnostic fits\)) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 403.0 Td (cold  280.0 K    MEASURED                  x 0.0040000    Input rows [17]) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 390.0 Td (hot   320.0 K    MEASURED                  x 0.0330000    Input rows [19]) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 377.0 Td (No validated joint interval. ) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 364.0 Td (OLS K    intercept -8.748122    slope 0.022911    residual RMS 0.09192 log10) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 351.0 Td (OLS 1/K    intercept 5.043154    slope -2069.203252    residual RMS 0.07746 log10) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 338.0 Td (Base then sensitivities   Load      Hot x     Cold x   Crystal mol   Dissolved mol    Recovery) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 325.0 Td (Point                     1.000    3.300e-2   4.000e-3      8.82317        1.17683      88.23%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 312.0 Td (Loading -10%              0.900    3.300e-2   4.000e-3      8.69241        1.30759      86.92%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 299.0 Td (Hot x -1%                 1.000    3.267e-2   4.000e-3      8.81088        1.18912      88.11%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 286.0 Td (Cold x +1%                1.000    3.300e-2   4.040e-3      8.81136        1.18864      88.11%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 273.0 Td (Obtain joint hot and cold bounds before judging sensitivity to assay error.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 6837 >>
+stream
+0.06 0.16 0.23 rg 0 770 595 72 re f
+0.02 0.69 0.61 rg 0 766 595 4 re f
+BT /F2 11 Tf 1 1 1 rg 36.0 813.0 Td (SolventIQ     /     WORKBENCH) Tj ET
+BT /F2 17 Tf 1 1 1 rg 36.0 785.0 Td (Review record   /   continued) Tj ET
+BT /F2 9 Tf 0.5 0.97 0.89 rg 396.0 813.0 Td (SIMULATED   /   TRAINING ONLY) Tj ET
+BT /F1 9 Tf 0.06 0.16 0.23 rg 36.0 26.0 Td (Equilibrium only. No yield, safety or process recommendation. See paired JSON for exact records.) Tj ET
+BT /F2 9 Tf 0.01 0.46 0.45 rg 532.0 26.0 Td (05) Tj ET
+BT /F2 13 Tf 0.01 0.46 0.45 rg 36.0 731.0 Td (Candidate    /    I) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 711.0 Td (I   2-Propanol     MEASURED) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 698.0 Td (Structure "CC\(C\)O"    60.1 g/mol   Listed true   Source rows 3) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 685.0 Td (Review "SYNTHETIC-DO-NOT-USE"    Permitted window [265,325] K) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 542 m 550 542 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 539.0 Td (0.000e0) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 100.0 528.0 Td (280.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 572.5 m 550 572.5 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 569.5 Td (1.296e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 210.0 528.0 Td (290.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 603 m 550 603 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 600.0 Td (2.592e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 320.0 528.0 Td (300.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 633.5 m 550 633.5 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 630.5 Td (3.889e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 430.0 528.0 Td (310.0) Tj ET
+0.84 0.88 0.9 RG 0.5 w 110 664 m 550 664 l S
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 661.0 Td (5.185e-2) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 540.0 528.0 Td (320.0) Tj ET
+0.01 0.46 0.45 RG 1.5 w
+110.00 585.57 m
+114.40 586.00 l
+118.80 586.43 l
+123.20 586.87 l
+127.60 587.31 l
+132.00 587.76 l
+136.40 588.21 l
+140.80 588.67 l
+145.20 589.13 l
+149.60 589.59 l
+154.00 590.06 l
+158.40 590.54 l
+162.80 591.01 l
+167.20 591.50 l
+171.60 591.98 l
+176.00 592.48 l
+180.40 592.97 l
+184.80 593.48 l
+189.20 593.98 l
+193.60 594.50 l
+198.00 595.01 l
+202.40 595.54 l
+206.80 596.06 l
+211.20 596.60 l
+215.60 597.14 l
+220.00 597.68 l
+224.40 598.23 l
+228.80 598.78 l
+233.20 599.34 l
+237.60 599.91 l
+242.00 600.48 l
+246.40 601.05 l
+250.80 601.64 l
+255.20 602.22 l
+259.60 602.82 l
+264.00 603.42 l
+268.40 604.02 l
+272.80 604.63 l
+277.20 605.25 l
+281.60 605.87 l
+286.00 606.50 l
+290.40 607.14 l
+294.80 607.78 l
+299.20 608.43 l
+303.60 609.09 l
+308.00 609.75 l
+312.40 610.41 l
+316.80 611.09 l
+321.20 611.77 l
+325.60 612.46 l
+330.00 613.15 l
+334.40 613.85 l
+338.80 614.56 l
+343.20 615.28 l
+347.60 616.00 l
+352.00 616.73 l
+356.40 617.46 l
+360.80 618.21 l
+365.20 618.96 l
+369.60 619.72 l
+374.00 620.48 l
+378.40 621.26 l
+382.80 622.04 l
+387.20 622.83 l
+391.60 623.62 l
+396.00 624.43 l
+400.40 625.24 l
+404.80 626.06 l
+409.20 626.89 l
+413.60 627.73 l
+418.00 628.57 l
+422.40 629.43 l
+426.80 630.29 l
+431.20 631.16 l
+435.60 632.04 l
+440.00 632.92 l
+444.40 633.82 l
+448.80 634.73 l
+453.20 635.64 l
+457.60 636.56 l
+462.00 637.49 l
+466.40 638.44 l
+470.80 639.39 l
+475.20 640.35 l
+479.60 641.32 l
+484.00 642.29 l
+488.40 643.28 l
+492.80 644.28 l
+497.20 645.29 l
+501.60 646.31 l
+506.00 647.34 l
+510.40 648.37 l
+514.80 649.42 l
+519.20 650.48 l
+523.60 651.55 l
+528.00 652.63 l
+532.40 653.72 l
+536.80 654.82 l
+541.20 655.93 l
+545.60 657.06 l
+550.00 658.19 l
+S
+0.23 0.37 0.85 RG 1.5 w
+110.00 585.05 m
+114.40 585.53 l
+118.80 586.02 l
+123.20 586.52 l
+127.60 587.02 l
+132.00 587.52 l
+136.40 588.02 l
+140.80 588.53 l
+145.20 589.05 l
+149.60 589.57 l
+154.00 590.09 l
+158.40 590.62 l
+162.80 591.15 l
+167.20 591.69 l
+171.60 592.23 l
+176.00 592.77 l
+180.40 593.32 l
+184.80 593.87 l
+189.20 594.43 l
+193.60 594.99 l
+198.00 595.56 l
+202.40 596.13 l
+206.80 596.71 l
+211.20 597.29 l
+215.60 597.87 l
+220.00 598.46 l
+224.40 599.05 l
+228.80 599.65 l
+233.20 600.25 l
+237.60 600.86 l
+242.00 601.47 l
+246.40 602.09 l
+250.80 602.71 l
+255.20 603.34 l
+259.60 603.97 l
+264.00 604.61 l
+268.40 605.25 l
+272.80 605.89 l
+277.20 606.54 l
+281.60 607.20 l
+286.00 607.86 l
+290.40 608.52 l
+294.80 609.19 l
+299.20 609.86 l
+303.60 610.54 l
+308.00 611.23 l
+312.40 611.92 l
+316.80 612.61 l
+321.20 613.31 l
+325.60 614.01 l
+330.00 614.72 l
+334.40 615.44 l
+338.80 616.16 l
+343.20 616.88 l
+347.60 617.61 l
+352.00 618.35 l
+356.40 619.09 l
+360.80 619.83 l
+365.20 620.58 l
+369.60 621.34 l
+374.00 622.10 l
+378.40 622.86 l
+382.80 623.64 l
+387.20 624.41 l
+391.60 625.19 l
+396.00 625.98 l
+400.40 626.77 l
+404.80 627.57 l
+409.20 628.38 l
+413.60 629.19 l
+418.00 630.00 l
+422.40 630.82 l
+426.80 631.65 l
+431.20 632.48 l
+435.60 633.31 l
+440.00 634.15 l
+444.40 635.00 l
+448.80 635.86 l
+453.20 636.71 l
+457.60 637.58 l
+462.00 638.45 l
+466.40 639.32 l
+470.80 640.20 l
+475.20 641.09 l
+479.60 641.98 l
+484.00 642.88 l
+488.40 643.79 l
+492.80 644.70 l
+497.20 645.61 l
+501.60 646.53 l
+506.00 647.46 l
+510.40 648.40 l
+514.80 649.33 l
+519.20 650.28 l
+523.60 651.23 l
+528.00 652.19 l
+532.40 653.15 l
+536.80 654.12 l
+541.20 655.09 l
+545.60 656.07 l
+550.00 657.06 l
+S
+0.06 0.16 0.23 rg 107.50 581.85 5 5 re f
+0.06 0.16 0.23 rg 327.50 614.80 5 5 re f
+0.06 0.16 0.23 rg 547.50 652.45 5 5 re f
+BT /F1 9 Tf 0.06 0.16 0.23 rg 36.0 511.0 Td (Solute x vs T \(K\)    /    Squares = inputs) Tj ET
+BT /F2 9 Tf 0.01 0.46 0.45 rg 241.0 511.0 Td (log x vs T) Tj ET
+BT /F2 9 Tf 0.23 0.37 0.85 rg 340.0 511.0 Td (log x vs 1/T     \(diagnostic fits\)) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 495.0 Td (cold  280.0 K    MEASURED                  x 0.0180000    Input rows [20]) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 482.0 Td (hot   320.0 K    MEASURED                  x 0.0480000    Input rows [22]) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 469.0 Td (No validated joint interval. ) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 456.0 Td (OLS K    intercept -4.714211    slope 0.010649    residual RMS 0.01739 log10) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 443.0 Td (OLS 1/K    intercept 1.678129    slope -956.425947    residual RMS 0.01069 log10) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 430.0 Td (Base then sensitivities   Load      Hot x     Cold x   Crystal mol   Dissolved mol    Recovery) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 417.0 Td (Point                     1.000    4.800e-2   1.800e-2      6.36456        3.63544      63.65%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 404.0 Td (Loading -10%              0.900    4.800e-2   1.800e-2      5.96062        4.03938      59.61%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 391.0 Td (Hot x -1%                 1.000    4.752e-2   1.800e-2      6.32599        3.67401      63.26%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 378.0 Td (Cold x +1%                1.000    4.800e-2   1.818e-2      6.32753        3.67247      63.28%) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 365.0 Td (Obtain joint hot and cold bounds before judging sensitivity to assay error.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 6927 >>
+stream
+0.06 0.16 0.23 rg 0 770 595 72 re f
+0.02 0.69 0.61 rg 0 766 595 4 re f
+BT /F2 11 Tf 1 1 1 rg 36.0 813.0 Td (SolventIQ     /     WORKBENCH) Tj ET
+BT /F2 17 Tf 1 1 1 rg 36.0 785.0 Td (02    /    Source ledger) Tj ET
+BT /F2 9 Tf 0.5 0.97 0.89 rg 396.0 813.0 Td (SIMULATED   /   TRAINING ONLY) Tj ET
+BT /F1 9 Tf 0.06 0.16 0.23 rg 36.0 26.0 Td (Equilibrium only. No yield, safety or process recommendation. See paired JSON for exact records.) Tj ET
+BT /F2 9 Tf 0.01 0.46 0.45 rg 532.0 26.0 Td (06) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 738.0 Td (Global row -> source file and data record \(one based\). u_x is supplied absolute uncertainty in x.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 725.0 Td (Normalized values are arithmetic only. Refer to candidate eligibility before interpretation.) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 712.0 Td (File 1   measurements.csv   SHA256 62125204aa6ba1d905132cb119688f4561913ae0a554b894afd4257be51aec94) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 699.0 Td (Row   File/line   Source   ID     Temperature    Original value     Derived K and x      u_x) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 686.0 Td (1     1/1     r1    A    6.85 degC    0.01 x   ->   280.0000000  0.0100000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 673.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  O   alpha  SIM01  gravimetry   Rep 1    Simulated series   illustration   synt) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 660.0 Td (hetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 647.0 Td (2     1/2     r2    A    320 K    0.05 x   ->   320.0000000  0.0500000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 634.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  O   alpha  SIM01  gravimetry   Rep 2    Simulated series   illustration   synt) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 621.0 Td (hetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 608.0 Td (3     1/3     r3    B    270 K    0.005 x   ->   270.0000000  0.0050000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 595.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CCO   alpha  SIM01  gravimetry   Rep 3    Simulated series   illustration   sy) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 582.0 Td (nthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 569.0 Td (4     1/4     r4    B    320 K    0.04 x   ->   320.0000000  0.0400000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 556.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CCO   alpha  SIM01  gravimetry   Rep 4    Simulated series   illustration   sy) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 543.0 Td (nthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 530.0 Td (5     1/5     r5    C    300 K    0.03 x   ->   300.0000000  0.0300000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 517.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CO   alpha  SIM01  gravimetry   Rep 5    Simulated series   illustration   syn) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 504.0 Td (thetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 491.0 Td (6     1/6     r6    C    320 K    0.05 x   ->   320.0000000  0.0500000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 478.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CO   alpha  SIM01  gravimetry   Rep 6    Simulated series   illustration   syn) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 465.0 Td (thetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 452.0 Td (7     1/7     r7    D    320 K    150 g/kg_solvent   ->   320.0000000  0.0544936    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 439.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CC\(C\)=O   alpha  SIM01  gravimetry   Rep 7    Simulated series   illustration ) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 426.0 Td (  synthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 413.0 Td (8     1/8     r8    G    280 K    0.01 x   ->   280.0000000  0.0100000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 400.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CC#N   alpha  SIM01  gravimetry   Rep 8    Simulated series   illustration   s) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 387.0 Td (ynthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 374.0 Td (9     1/9     r9    G    280 K    0.02 x   ->   280.0000000  0.0200000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 361.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CC#N   alpha  SIM01  gravimetry   Rep 9    Simulated series   illustration   s) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 348.0 Td (ynthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 335.0 Td (10    1/10     r10    A    290 K    0.016 x   ->   290.0000000  0.0160000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 322.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  O   alpha  SIM01  gravimetry   Rep 10    Simulated series   illustration   syn) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 309.0 Td (thetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 296.0 Td (11    1/11     r11    A    300 K    0.023 x   ->   300.0000000  0.0230000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 283.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  O   alpha  SIM01  gravimetry   Rep 11    Simulated series   illustration   syn) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 270.0 Td (thetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 257.0 Td (12    1/12     r12    A    310 K    0.034 x   ->   310.0000000  0.0340000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 244.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  O   alpha  SIM01  gravimetry   Rep 12    Simulated series   illustration   syn) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 231.0 Td (thetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 218.0 Td (13    1/13     r13    A    300 K    0.023 x   ->   300.0000000  0.0230000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 205.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  O   alpha  SIM01  gravimetry   Rep 13    Simulated series   illustration   syn) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 192.0 Td (thetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 179.0 Td (14    1/14     r14    B    290 K    0.013 x   ->   290.0000000  0.0130000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 166.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CCO   alpha  SIM01  gravimetry   Rep 14    Simulated series   illustration   s) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 153.0 Td (ynthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 140.0 Td (15    1/15     r15    B    300 K    0.021 x   ->   300.0000000  0.0210000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 127.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CCO   alpha  SIM01  gravimetry   Rep 15    Simulated series   illustration   s) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 114.0 Td (ynthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 101.0 Td (16    1/16     r16    B    310 K    0.027 x   ->   310.0000000  0.0270000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 88.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CCO   alpha  SIM01  gravimetry   Rep 16    Simulated series   illustration   s) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 75.0 Td (ynthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 62.0 Td (17    1/17     r17    H    280 K    0.004 x   ->   280.0000000  0.0040000    0.0006) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 2555 >>
+stream
+0.06 0.16 0.23 rg 0 770 595 72 re f
+0.02 0.69 0.61 rg 0 766 595 4 re f
+BT /F2 11 Tf 1 1 1 rg 36.0 813.0 Td (SolventIQ     /     WORKBENCH) Tj ET
+BT /F2 17 Tf 1 1 1 rg 36.0 785.0 Td (Review record   /   continued) Tj ET
+BT /F2 9 Tf 0.5 0.97 0.89 rg 396.0 813.0 Td (SIMULATED   /   TRAINING ONLY) Tj ET
+BT /F1 9 Tf 0.06 0.16 0.23 rg 36.0 26.0 Td (Equilibrium only. No yield, safety or process recommendation. See paired JSON for exact records.) Tj ET
+BT /F2 9 Tf 0.01 0.46 0.45 rg 532.0 26.0 Td (07) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 738.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CCOC\(C\)=O   alpha  SIM01  gravimetry   Rep 17    Simulated series   illustrati) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 725.0 Td (on   synthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 712.0 Td (18    1/18     r18    H    300 K    0.018 x   ->   300.0000000  0.0180000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 699.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CCOC\(C\)=O   alpha  SIM01  gravimetry   Rep 18    Simulated series   illustrati) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 686.0 Td (on   synthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 673.0 Td (19    1/19     r19    H    320 K    0.033 x   ->   320.0000000  0.0330000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 660.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CCOC\(C\)=O   alpha  SIM01  gravimetry   Rep 19    Simulated series   illustrati) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 647.0 Td (on   synthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 634.0 Td (20    1/20     r20    I    280 K    0.018 x   ->   280.0000000  0.0180000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 621.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CC\(C\)O   alpha  SIM01  gravimetry   Rep 20    Simulated series   illustration ) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 608.0 Td (  synthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 595.0 Td (21    1/21     r21    I    300 K    0.032 x   ->   300.0000000  0.0320000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 582.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CC\(C\)O   alpha  SIM01  gravimetry   Rep 21    Simulated series   illustration ) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 569.0 Td (  synthetic) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 556.0 Td (22    1/22     r22    I    320 K    0.048 x   ->   320.0000000  0.0480000    0.0006) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 543.0 Td (      CC\(=O\)Nc1ccc\(O\)cc1  CC\(C\)O   alpha  SIM01  gravimetry   Rep 22    Simulated series   illustration ) Tj ET
+BT /F3 8 Tf 0.06 0.16 0.23 rg 36.0 530.0 Td (  synthetic) Tj ET
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000157 00000 n 
+0000000227 00000 n 
+0000000302 00000 n 
+0000000370 00000 n 
+0000000516 00000 n 
+0000005044 00000 n 
+0000005190 00000 n 
+0000017775 00000 n 
+0000017923 00000 n 
+0000026719 00000 n 
+0000026867 00000 n 
+0000034401 00000 n 
+0000034549 00000 n 
+0000041438 00000 n 
+0000041586 00000 n 
+0000048565 00000 n 
+0000048713 00000 n 
+trailer
+<< /Size 20 /Root 1 0 R >>
+startxref
+51320
+%%EOF

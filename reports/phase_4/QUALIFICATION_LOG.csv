@@ -1,0 +1,18 @@
+stage,operation,outcome,scope
+baseline,Phase 3 check validate replay auxiliary and separate reference,pass,64 overlapping predecessor tests and 13 replay digests
+inputs,archive data package and external hashes,pass,staged prior snapshots
+prototype,earlier native screen review,corrected,false edit on entering Crystallization and stale preview
+dependency refresh,upgrade ZIP API,corrected,first build required fallible filename handling
+lint,research integer remainder lint,corrected,use is_multiple_of and rerun
+spreadsheet,headless initialization and first formula import,corrected,initialize private runtime and discard stale formula cache
+verification,first Python recovery comparison,corrected,perturbed x outside domain and missing full box guard
+baseline product,clean c9a25e9,pass,first clean debug suite and release
+final product,clean 6625d40,pass,debug integration tests and locked optimized build
+desktop,screens.sh with new library,pass,8 views plus mapping restart and CLI parity
+package,extract verify and repeat screens.sh,pass,local Linux Xvfb and software GL
+offline,strace network on extracted demo,pass,zero captured network calls in batch only
+control,Calc plus legacy JSON plus desktop,pass,common arithmetic only
+retrospective,replay.sh checks all numeric CSVs and semver tables,pass,local restricted traces
+security,OSV range scan,open,15 original matches and one final maintenance flag
+platform,Windows executable,blocked,no Windows target linker or runtime
+external,independent human and laboratory evaluation,blocked,no authorization or sponsor

@@ -105,4 +105,3 @@ def run(out):
         writer=csv.writer(f);writer.writerow(['arm','first_ms','median_5_ms','min_ms','max_ms','sheet_generation_ms','human_effort']);writer.writerows(times)
     shutil.copy(root/'calc5/screen.xlsx',out/'worksheet.xlsx')
 if __name__=='__main__':run(Path(sys.argv[1]))
-

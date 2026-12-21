@@ -1,0 +1,12 @@
+id,severity,risk,control,residual_owner
+1,critical,wrong species or phase,require attestation and consistent batch,site scientist
+2,critical,unit or repeated source error,require mapping and reject ambiguity,analytical lead
+3,critical,equilibrium mistaken for yield,withhold unsupported balances and flag scope,scientific reviewer
+4,high,assay error,keep optimization disabled,independent evaluator
+5,high,proprietary exports,offline directory and approval,IT and custodian
+6,high,hostile files or corrupt storage,size controls checksum and restore drill,security lead
+7,high,component or patent uncertainty,hold redistribution,counsel
+8,high,shared test exposure,independent prospective custody,study lead
+9,high,small time savings,paired incumbent study,sponsor
+10,high,unsustainable support,observe first-year hours,founder
+11,medium,dense tables or unfamiliar OS,human trial and platform tests,product owner

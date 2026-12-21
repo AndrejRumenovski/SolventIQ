@@ -1,0 +1,4 @@
+# Internal evaluation copy • do not distribute
+The local Linux build uses open-source Rust components. See dependencies.csv for the selected target graph (includes build tools), upstream source locations, versions and declared license alternatives. notices/ contains discovered copyright and license texts. Any entries in notices/unresolved.txt need separate collection. The inventory is preliminary. No grant to redistribute SolventIQ is included.
+
+Retain applicable copyright, permissions, disclaimer and attribution notices. Confirm license choices and NOTICE files, any modified source obligations, font and Unicode data licenses and OS-provided dynamic dependencies before any release. SolventIQ's example data and site approvals are artificial. Do not redistribute scientific archives, article supplements, external model weights or customer files. This package is for internal review only.

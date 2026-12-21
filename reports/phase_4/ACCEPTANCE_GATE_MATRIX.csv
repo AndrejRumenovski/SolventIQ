@@ -1,0 +1,13 @@
+gate,status,evidence,remaining
+A technical,internal Linux pass,clean build 11 tests and extracted GUI workflow,one host only and no binary identity guarantee
+B scientific,limited mathematical review,Calc parity closure and OLS,site verification and actual chemistry absent
+C workflow,unproven,scripted control and exact restart,no analyst effort or complete incumbent timing
+D paid pilot,blocked,draft package,no deployment agreement permissions named evaluator or sponsor
+E commercial,blocked,scenario grid only,no buyer evidence margins rights or agreement
+blind MAE <0.50,failed,0.724957 historical,disabled
+broad one reference MAE <0.40,failed,0.450895 historical,disabled
+mixture MAE <0.15,failed,0.190995 mole and 0.203859 mass,disabled
+mixture recall >70% and precision >=50%,failed,mole 62.94% and 40.48% and mass 32.90% and 32.58%,disabled
+external simultaneous >=90% at useful width,unproven,historical 136 of 151 unapproved width,no qualification
+invalid <5% and retention >=90%,failed,historical margin retained 151 of 189 and new stress inconclusive,disabled
+active gain >=1pp hit or >=0.1pp regret with positive paired evidence and acceptable feasibility,failed,historical inconclusive,disabled

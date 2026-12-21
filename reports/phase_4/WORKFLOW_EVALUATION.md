@@ -1,0 +1,12 @@
+# Recalculated control • 22 inputs, nine solvents
+The same CSV and permission file drive all three arms. Legacy review needs a projection to its 12-field schema and reports per mol. Compare recovery and kg/kg, both invariant to feed scale. The purpose-built worksheet references source positions after sorting by temperature, uses supplied masses, COUNTIFS and log interpolation, contains an XY chart, and relies on a human to verify method, site and form. It is a synthetic benchmark, never a generic file parser. Formula caches were cleared after a first run returned placeholder zeros. Recalculation by LibreOffice Calc 26.2.7.3 was independently read back. See benchmarks/phase_4/worksheet.xlsx and workflow.csv.
+
+| Arm | First process ms | Median of five ms | Work left to a scientist |
+|---|---:|---:|---|
+| Workbench batch | 4.363 | 3.885 | Declare assumptions, map, inspect evidence, sign off |
+| Legacy CLI | 2.030 | 2.264 | Prepare schema, scale feed, add charts, notes and review document |
+| Calc | 256.162 | 252.417 | Confirm lookup ranges, restrictions, basis, uncertainty, narrative and trace |
+
+This timing run predates final PDF typography and input hardening changes. Setup for the generated sheet was 9.191 ms of scripting. Compiler, template development, analyst effort, corrections on site and human review were unmeasured. One headless process per run on temporary local storage. These are different output workloads. No comparable human end-to-end result, productivity ratio or claim of superiority. Automated checks compared all 22 x values and four supported recoveries and gross demands, verified the duplicate, conflict and chart, and checked legacy candidate objects against the application. One corrected formula-cache configuration and the first-start Calc restart were needed. No additional installed licensed simulator qualified as a matched control.
+
+The final executable's separate synthetic scaling test (profile.csv) duplicates the series with new IDs. At 20,000 rows analysis took 84.9 ms, snapshot 29.3 ms and reports 304.6 ms, 160252 KiB peak process RSS and 0.46 s elapsed. These repeated rows are a parser and reporting load test, not new experiments. File synchronization on the external volume can dominate. No GUI latency guarantee. Report rendering is a worker job. Large views, particularly dense individual traces and warnings, still need user testing. No reason to invest in GPU work.

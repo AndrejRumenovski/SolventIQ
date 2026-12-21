@@ -94,3 +94,14 @@ for c in a['cases']:
 assert len(a['rows'])==22 and len(a['issues'])==5
 print(json.dumps(dict(menu_components=len(g),optimistic=list(map(int,v.sum(0))),bootstrap_samples=len(roll),groups_eval=len(groups[0]),groups_cal=len(groups[1]),fixed_panels=len(p[10]),pricing_matches=fits,pdf_pages=len(pdf.pages),rows=len(a['rows'])),sort_keys=True))
 
+# Confirm every corner is within (0,1) before evaluating the adverse extreme.
+for name,sign in [('box_exact',0),('box_optimistic',1)]:
+    choices=[]
+    for rows in menus.values():
+        r=max(rows,key=lambda r:float(r['pred']))
+        h=float(r['hot_x'])*10**(.05*sign)
+        c=10**(float(r['y'])-.05*sign)
+        if max(h,c)*10**.05>=1:continue
+        if rec(h/10**.05,c*10**.05)>=.75:choices.append(float(r['truth'])>=.75)
+    score=next(z for z in read(D/'robustness.csv') if z['scenario']==name)
+    assert len(choices)==int(score['selected']) and sum(choices)==int(score['valid'])

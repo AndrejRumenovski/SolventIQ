@@ -1,0 +1,4 @@
+# Why prediction gains rarely translate directly
+A shared additive offset preserves every pairwise order unless clipping creates ties. In this replay offset hit remained 54.65% at every reference count. With one reference Gaussian MAE improved by .2634 versus zero but top choice rose only 1.55 percentage points. At five references, among 72 true gaps at most .10 log unit, hit was 48.61%, versus 73.66% among the other 186 panels. The .10 log predicted shortlist retained a true maximum in 86.82%, averaging 1.56 of three candidates. The first maximum tie convention is specific to this diagnostic. No group significance or utility claim.
+
+The concentration task does not know mandatory solvents, site restrictions or economic losses. The equilibrium task uses its original recovery floor. Desktop dominance is descriptive on permitted, point-feasible balances only. No ranker, adaptive policy or unmeasured feasibility probability promoted.

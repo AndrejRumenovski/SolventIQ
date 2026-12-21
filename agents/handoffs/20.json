@@ -8,12 +8,20 @@
     "64 tests and 13 scientific digests matched with archives and numerical reference intact",
     "Imported original bytes and mapped rows feed the existing review and balance engines with separate diagnostic fits and snapshots",
     "Eight workspaces rendered and Linux GUI import replacement matched CLI results on reopen",
-    "Opposing errors caused 15 invalid choices among 201 and Calc reproduced four balances"
+    "Opposing errors caused 15 invalid choices among 201 and Calc reproduced four balances",
+    "Clean locked build and second desktop restart passed with identical analysis and a seven-page report",
+    "Level 3 interactive prototype verified after extraction with 11 tests and identical desktop and CLI analysis"
   ],
   "sources": [
     "https://docs.rs/eframe/0.32.3/eframe/",
     "https://docs.rs/iced/latest/iced/",
-    "https://docs.rs/calamine/latest/calamine/"
+    "https://docs.rs/calamine/latest/calamine/",
+    "https://rustsec.org/advisories/RUSTSEC-2026-0192.html",
+    "https://ardena.com/services/solid-state/solid-state-research-quote/",
+    "https://www.processium.com/en/expertise/crystallization-processes/",
+    "https://www.carbogen-amcis.com/crystallization",
+    "https://storage.googleapis.com/osv-vulnerabilities/crates.io/all.zip",
+    "https://www.libreoffice.org/discover/calc/"
   ],
   "files": [
     "workbench/",
@@ -23,24 +31,29 @@
     "commercial/phase_4/",
     "experiments/phase_4/",
     "research/phase_4/",
-    "scripts/phase_4/"
+    "scripts/phase_4/",
+    "output/pdf/SolventIQ-Phase-4.pdf",
+    "target/phase_4/"
   ],
   "findings": [
     "Reviewed repository and predecessor reports and isolated the development branch",
     "64 tests and 13 scientific digests matched with archives and numerical reference intact",
     "Imported original bytes and mapped rows feed the existing review and balance engines with separate diagnostic fits and snapshots",
     "Eight workspaces rendered and Linux GUI import replacement matched CLI results on reopen",
-    "Opposing errors caused 15 invalid choices among 201 and Calc reproduced four balances"
+    "Opposing errors caused 15 invalid choices among 201 and Calc reproduced four balances",
+    "Clean locked build and second desktop restart passed with identical analysis and a seven-page report",
+    "Level 3 interactive prototype verified after extraction with 11 tests and identical desktop and CLI analysis"
   ],
   "unresolved": [
-    "Independent truth, site deployment, counsel, measured effort and sponsor"
+    "Independent truth, site deployment, counsel, measured effort and sponsor",
+    "20 notice sets, graphics font dependency, Windows runtime, site authorization and labor economics"
   ],
   "dependencies": [
     "f71a623",
     "Local staging for historical replays"
   ],
-  "status": "Scientific stress and automated workflow complete",
+  "status": "Complete for local evaluation",
   "next_actions": [
-    "perform a clean release build and qualification audit"
+    "obtain separate authority for interviews then assess sponsor interest before any pilot"
   ]
 }

@@ -1,0 +1,6 @@
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.82s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:53.31
+	Maximum resident set size (kbytes): 1537224
+	Exit status: 0
+6625d40ac62d5e70128746b50e99252e998080b8
+667b22ef027f392fe40d2f47d3428debee27b8a93a127b578fc0a777e6dd750d

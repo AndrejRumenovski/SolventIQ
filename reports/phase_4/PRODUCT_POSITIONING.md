@@ -1,0 +1,2 @@
+# Proposed offer
+For solid-state laboratories repeatedly converting single-form solubility measurements into reviewed reports, Workbench keeps the imported evidence, site restrictions, curve comparisons and equilibrium arithmetic in a local case file. Evaluate whether this reduces the burden of explaining exceptions and reconstructing reports. A mature spreadsheet may already suffice. Limit the first offer to a documented import template and an offline review package. No custom LIMS, clinical, safety, regulatory or prediction claim.

@@ -1,0 +1,6 @@
+# Recovery checklist
+- Startup failure. Check display, OpenGL, shared libraries with ldd and permissions on SOLVENTIQ_HOME. Run from a terminal in a private directory. Check the monitor's logical size. Scroll long tables horizontally and screens vertically.
+- Import fails. Check the required fields, source keys across files and field names. Export spreadsheet values only. For an unknown candidate, define its identity and site state first. When appending creates conflicts, recheck replicates. Replace only with a fully reconciled source set.
+- No results. Complete Settings and rerun after edits. Verify units, effective molecular species, method, phase evidence and window. Unsupported extrapolation never supplies a balance. Do not relax permission checks.
+- Interrupted save. Keep any .part file private. Open the most recent intact revision and compare hashes and observations. A checksum failure, unsupported schema, missing PDF half or insufficient space requires a verified backup or fresh export. No automated repair.
+- Slow UI. Restrict the session to a single campaign. Keep data on local storage. Stop waiting will not cancel a pending filesystem write. Inspect the folder before repeating. Large reports may exceed export limits.

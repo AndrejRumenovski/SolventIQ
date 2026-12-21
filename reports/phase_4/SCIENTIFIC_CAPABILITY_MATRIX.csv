@@ -1,0 +1,13 @@
+feature,tier,purpose,inputs_and_assumptions,numerical_evidence,experimental_evidence,uncertainty_and_failure,use
+Import,A,normalize input,K or degC and x or grams per kg solvent and exact IDs,22 worksheet checks,synthetic only,wrong declaration can pass,review
+Identity,A,reject mismatch,neutral SMILES with declared masses and same solid,invalid input tests,no independent identification,attestation required,review
+Curves,A,estimate between anchors,unchanged solid and equilibrium log x,geometric mean and regression tests,historical curve studies,model bias and no calibrated interval,review only
+Fit comparison,B,diagnose temperature shape,distinct T and same inputs,NumPy agreement,historical only,unweighted RMS can mislead,diagnostic
+Cooling,A,material balance,closed saturated ratio and fixed phase,worksheet and conservation grid,no isolated yield validation,sensitive to phase change,conditional
+Pareto,A,compare constrained points,positive crystals and approved floor and inventory,synthetic checks,none,point estimates ignore joint errors,review only
+Bounds,B,conditional sensitivity,valid user rectangle,legacy fixture,unverified joint coverage,wrong bounds can hide failure,scenario only
+Planning,B,explain gaps,approved menu and support state,GUI example,none,no validated policy benefit,checklist
+Cross-solvent,C,unseen solubility,trained weights,historical miss,broad one reference 0.4509,unusable widths,disabled
+Mixtures,C,enhancement and maximum,endpoints and phase evidence,prior failed gates,none qualifying,composition basis and stability,disabled
+Selection,C,choose a process,joint uncertainty and policy,stress failure,none qualifying,simulated errors,disabled
+Yield,C,isolated product,kinetics and workup absent,none,none,unsupported,disabled

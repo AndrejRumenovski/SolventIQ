@@ -12,3 +12,7 @@ The 16 libraries and tools cover ingestion, provenance, chemistry, quality, sche
 - Interactive workflow. Eight workspaces rendered and Linux GUI import replacement matched CLI results on reopen. Next, test failures and historical sensitivity.
 
 - Scientific stress and automated workflow complete. Opposing errors caused 15 invalid choices among 201 and Calc reproduced four balances. Next, perform a clean release build and qualification audit.
+
+- Release rehearsal. Clean locked build and second desktop restart passed with identical analysis and a seven-page report. Next, finish the internal package and require an independent study.
+
+- Complete for local evaluation. Level 3 interactive prototype verified after extraction with 11 tests and identical desktop and CLI analysis. Next, obtain separate authority for interviews then assess sponsor interest before any pilot.
