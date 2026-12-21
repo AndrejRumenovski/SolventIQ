@@ -216,6 +216,15 @@ impl Doc {
         pdf.into_bytes()
     }
 }
+fn decimal(x: Option<f64>) -> String {
+    x.map_or("-".into(), |v| {
+        if v.abs() < 1e-5 {
+            format!("{v:.6e}")
+        } else {
+            format!("{v:.7}")
+        }
+    })
+}
 pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
     let mut d = Doc {
         pages: vec![],
@@ -239,8 +248,13 @@ pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
         config["solute"], config["solute_g_mol"], config["form"], config["batch"], config["method"]
     ));
     d.line(format!(
-        "{}    {} to {} K    {} mol    Loading {}    Inventory {:?} kg",
-        p.goal, config["hot_k"], config["cold_k"], p.feed_mol, config["loading"], p.inventory_kg
+        "{}    {} to {} K    {} mol    Loading {}    Inventory {} kg",
+        p.goal,
+        config["hot_k"],
+        config["cold_k"],
+        p.feed_mol,
+        config["loading"],
+        decimal(p.inventory_kg)
     ));
     d.line(format!(
         "Recovery floor {}     Gross ceiling {} kg solvent/kg crystal",
@@ -273,21 +287,72 @@ pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
     d.line(&p.notes);
     for (c, v) in a.cases.iter().zip(a.core["candidates"].as_array().unwrap()) {
         d.space(if c.fits.len() == 2 { 310. } else { 110. });
-        d.section("Candidate record");
+        d.section(&format!(
+            "Candidate    /    {}",
+            safe(&c.id).chars().take(28).collect::<String>()
+        ));
         d.line(format!("{}     {}", p.label(&c.id), c.class));
-        d.line(
-            config["candidates"]
-                .as_array()
-                .unwrap()
-                .iter()
-                .find(|s| s["id"] == c.id)
-                .unwrap()
-                .to_string(),
-        );
+        let s = config["candidates"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|s| s["id"] == c.id)
+            .unwrap();
+        d.line(format!(
+            "Structure {}    {} g/mol   Listed {}   Source rows {}",
+            s["smiles"],
+            s["g_mol"],
+            s["allowed"],
+            c.rows.len()
+        ));
+        let e = &s["evidence"];
+        if e.is_object() {
+            d.line(format!(
+                "Review {}    Permitted window {} K",
+                e["record"], e["window_k"]
+            ));
+            for (name, value) in e.as_object().unwrap() {
+                if value == false {
+                    d.line(format!("Unconfirmed or denied   {name}"))
+                }
+            }
+        }
         d.curve(c);
-        for k in ["cold", "hot", "uncertainty"] {
+        for k in ["cold", "hot"] {
             if !v[k].is_null() {
-                d.line(format!("{k}   {}", v[k]))
+                let q = &v[k];
+                d.line(format!(
+                    "{k:4}  {} K    {:24}  x {}    Input rows {}",
+                    q["k"],
+                    q["class"].as_str().unwrap_or("-"),
+                    decimal(endpoint(q)),
+                    q["rows"]
+                ));
+                if let Some(x) = q["linear_inverse_T_x"].as_f64() {
+                    d.line(format!("      Alternative reciprocal estimate {x:.7e}. Model spread is not a confidence interval."))
+                }
+            }
+        }
+        if let Some(m) = c.base() {
+            let q = &v["uncertainty"];
+            if let Some(b) = q["recovery"].as_array() {
+                d.line(format!(
+                    "User bounds {}    Recovery {} to {}   Coverage unverified",
+                    s["bounds"]["record"],
+                    decimal(b[0].as_f64()),
+                    decimal(b[1].as_f64())
+                ));
+            } else {
+                d.line(format!(
+                    "No validated joint interval. {}",
+                    q["reason"].as_str().unwrap_or("")
+                ))
+            }
+            if let Some(cost) = m.cost {
+                d.line(format!(
+                    "Solvent charge cost {cost:.3} local units at {} per kg",
+                    p.prices[&c.id]
+                ))
             }
         }
         for f in &c.fits {
@@ -333,7 +398,7 @@ pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
     for (i, r) in a.rows.iter().enumerate() {
         let t = &r.fields;
         d.line(format!(
-            "{:<5} {}/{}     {}    {}    {} {}    {} {}   ->   {:?}  {:?}    {}",
+            "{:<5} {}/{}     {}    {}    {} {}    {} {}   ->   {}  {}    {}",
             i + 1,
             r.file,
             r.line,
@@ -343,8 +408,8 @@ pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
             t[8],
             t[9],
             t[10],
-            r.k,
-            r.x,
+            decimal(r.k),
+            decimal(r.x),
             t[14]
         ));
         d.line(format!(

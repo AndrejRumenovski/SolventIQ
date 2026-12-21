@@ -84,6 +84,8 @@ fn stress(dir: &str) -> Result<(), Error> {
             let observed = hot * 10f64.powf(dh - pad);
             let cold = 10f64.powf(f(r, 6) + dc + pad);
             let selected = !(mode == "missing" && n(r, 2).is_multiple_of(5))
+                && hot * 10f64.powf(dh + pad) < 1.
+                && 10f64.powf(f(r, 6) + dc) < 1.
                 && observed < 1.
                 && cold < 1.
                 && cooling(observed, cold, 1., 1.)?.recovery >= 0.75;
