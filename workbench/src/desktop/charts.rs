@@ -103,6 +103,7 @@ pub fn nav(ui: &mut Ui, s: &str, i: usize, active: bool) -> bool {
             (-6, 2),
             (3, 2),
         ],
+        8 => &[(-8, 6), (-5, 0), (0, -6), (4, -2), (8, 6)],
         _ => &[(-8, -4), (8, -4), (8, -3), (-8, -3), (-8, 4), (8, 4)],
     };
     for pair in sections.windows(2) {

@@ -144,6 +144,9 @@ pub fn open(path: &Path) -> Result<Project> {
         "Unsupported version. Use matching Workbench"
     );
     snap.project.structural()?;
+    for source in &snap.project.sources {
+        source.file.bytes()?;
+    }
     snap.project.parent = Some(hash(b));
     // Stored numerical results are history, never trusted for a new calculation.
     Ok(snap.project)

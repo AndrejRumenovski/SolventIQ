@@ -1,6 +1,7 @@
 //! One pure crystal in equilibrium with one homogeneous binary liquid.
 //! A zero residual alone gives no guarantee of phase stability or uniqueness.
 //! See research/thermodynamics/engine/verification_report.md.
+pub mod excess;
 use roots::{find_root_brent, SearchError, SimpleConvergency};
 
 pub const R: f64 = 8.314_462_618_153_24;

@@ -13,3 +13,4 @@ B10,debug and release,passed,benchmarks/phase_4bcd/qa.log
 EF1,extended residual,verified,benchmarks/phase_4e/residuals.csv
 EF2,twelve development arms,trained,benchmarks/phase_4e/dev.csv
 EF3,EF1 refit and stress,completed,benchmarks/phase_4e/menus.csv
+EF4,new equations,numerical fixtures,crates/thermodynamics/src/excess.rs

@@ -45,3 +45,6 @@ Lock mean of three seeded fits at epoch 20. Test DSC and surface inputs only on 
 
 ### EF3
 No ML promotion. Half margin clears two point values across different scenarios but fails adverse retention. Separate sensitivity from robust guarantees.
+
+### EF4
+Keep excess models research-only. Restrict portable model selection to exact embedded cards. Block export after changes.

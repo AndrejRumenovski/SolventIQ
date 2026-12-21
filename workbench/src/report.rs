@@ -396,6 +396,15 @@ pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
             ))
         }
         if !c.scenarios.is_empty() {
+            if let Some(v) = a.core["candidates"]
+                .as_array()
+                .and_then(|rows| rows.iter().find(|r| r["id"] == c.id))
+            {
+                d.line(format!(
+                    "Joint limits including inventory   {}   (unverified coverage)",
+                    c.joint_status(v, &p.config)
+                ));
+            }
             d.line("Base then sensitivities   Load      Hot x     Cold x   Crystal mol   Dissolved mol    Recovery")
         }
         for (i, m) in c.scenarios.iter().enumerate() {
@@ -412,6 +421,37 @@ pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
         }
         for s in &c.tasks {
             d.line(s)
+        }
+    }
+    if let Some(s) = &a.study {
+        d.section("Mixture and fusion review");
+        d.line(&s.profile);
+        if let Some([l, h]) = s.ideal {
+            d.line(format!("DERIVED ideal x cold {l:.8e}, hot {h:.8e}. Reference only, no activity correction."));
+            d.line(format!(
+                "Tm {} K, heat {} J/mol, liquid-solid Cp {} J/mol/K. {}",
+                p.study.melting, p.study.heat, p.study.cp, p.study.thermal_record
+            ));
+        }
+        if !s.knots.is_empty() {
+            d.line(format!(
+                "{} K. {} fraction of {} in {} + {} (solvent only). {}",
+                p.config["hot_k"], p.study.basis, p.study.a, p.study.a, p.study.b, p.study.source
+            ));
+            d.line(
+                "Local log x segments. Input bounds only. No model error, phase or optimum claim.",
+            );
+            for row in s.knots.iter().chain(
+                s.grid
+                    .iter()
+                    .step_by(10)
+                    .filter(|x| x.class == "INTERPOLATED"),
+            ) {
+                d.line(format!(
+                    "{:14} z={:.6} x={:.8e}   bounds {:?}",
+                    row.class, row.z, row.x, row.bounds
+                ));
+            }
         }
     }
     d.page("02    /    Source ledger");
@@ -452,6 +492,7 @@ pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
 }
 pub fn export(dir: &std::path::Path, p: &Project, a: &Analysis) -> Result<String> {
     let stamp = store::stamp();
+    a.validate_inputs(p)?;
     let title = format!("Review-{stamp}");
     let utc =
         time::OffsetDateTime::now_utc().format(&time::format_description::well_known::Rfc3339)?;

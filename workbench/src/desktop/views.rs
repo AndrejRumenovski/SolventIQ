@@ -181,6 +181,7 @@ impl App {
                         if !append {
                             p.sources.clear()
                         }
+                        if !p.study.empty(){anyhow::bail!("Clear Mixture and fusion before replacing measurements. Prior inputs saved to a before revision.")}
                         p.sources.push(src);
                         let a = Arc::new(analyze(&p)?);
                         store::save(&d, &p, Some(a.clone()), "review")?;
@@ -399,6 +400,7 @@ impl App {
                             if u.selectable_value(&mut self.p.goal, s.to_owned(), s)
                                 .clicked()
                             {
+                                self.dirty = true;
                                 self.order = match s {
                                     "Higher hot x" => 4,
                                     "Higher recovery" => 5,
@@ -453,7 +455,7 @@ impl App {
                     "Recovery",
                     "kg/kg",
                     "Cost",
-                    "Point limits",
+                    "Point  /  Box",
                 ]
                 .iter()
                 .enumerate()
@@ -464,6 +466,7 @@ impl App {
                     }
                 }
                 u.end_row();
+
                 for i in indices {
                     let c = &a.cases[i];
                     let v = &a.core["candidates"][i];
@@ -483,11 +486,14 @@ impl App {
                     ] {
                         u.label(s);
                     }
-                    u.label(b.map_or("—", |m| if m.within { "Within" } else { "Outside" }));
+                    u.vertical(|u| {
+                        u.label(b.map_or("—", |m| if m.within { "Within" } else { "Outside" }));
+                        u.label(small(c.joint_status(v, &self.p.config)));
+                    });
                     u.end_row();
                 }
             });
-            u.label(small("Gross kg solvent/kg crystal. Cost covers the solvent charge only. No joint confidence guarantee. Click a candidate to inspect."));
+            u.label(small("Point limits and joint box include inventory. Unresolved means missing bounds. No confidence guarantee. Click a candidate to inspect."));
         });
         panel(ui, |u| {
             u.horizontal_wrapped(|u| {
@@ -666,6 +672,15 @@ impl App {
                         Ok(Done::Report(report::export(&d, &p, &a)?))
                     })
                 }
+                if u.button("Export profile").clicked() {
+                    let d = self.folder.clone();
+                    let c = registry::Curve::load(&self.p.config).unwrap();
+                    self.job("Exporting profile", move || {
+                        let name = format!("Profile-{}.siqm", store::stamp());
+                        store::publish(&d.join(&name), &registry::portable(c)?)?;
+                        Ok(Done::ProfileWritten(name))
+                    });
+                }
                 if u.button("Export portable project").clicked() {
                     self.save("backup")
                 }
@@ -689,11 +704,15 @@ impl App {
             }
             u.separator();
             u.label("Notes and open questions");
-            u.add(
+            if u.add(
                 TextEdit::multiline(&mut self.p.notes)
                     .desired_width(f32::INFINITY)
                     .desired_rows(3),
-            );
+            )
+            .changed()
+            {
+                self.dirty = true;
+            }
         });
     }
     pub fn settings(&mut self, ui: &mut Ui) {

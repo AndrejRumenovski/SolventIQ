@@ -12,6 +12,7 @@ pub mod input;
 pub use solventiq_review::registry;
 pub mod report;
 pub mod store;
+pub mod study;
 pub use input::*;
 
 pub fn hash(b: &[u8]) -> String {
@@ -28,6 +29,8 @@ pub const GOALS: [&str; 5] = [
 #[derive(Clone, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct Project {
+    #[serde(default, skip_serializing_if = "study::Study::empty")]
+    pub study: study::Study,
     pub name: String,
     pub compound: String,
     pub description: String,
@@ -48,6 +51,7 @@ impl Default for Project {
     fn default() -> Self {
         Self {
             name: "New campaign".into(),
+            study: Default::default(),
             compound: String::new(),
             description: String::new(),
             notes: String::new(),
@@ -112,6 +116,13 @@ impl Project {
             .unwrap_or_else(|| id.to_owned())
     }
     pub fn structural(&self) -> Result<()> {
+        ensure!(
+            self.study.values.len() <= 65536
+                && self.config["solute"]
+                    .as_str()
+                    .is_some_and(|s| s.len() <= 512),
+            "Invalid study or structure size"
+        );
         registry::Curve::load(&self.config)?;
         ensure!(
             self.config["candidates"].is_array()
@@ -122,6 +133,10 @@ impl Project {
         );
         for s in self.config["candidates"].as_array().unwrap() {
             ensure!(s.is_object(), "Invalid candidate record");
+            ensure!(
+                s["smiles"].as_str().is_some_and(|s| s.len() <= 512),
+                "Invalid solvent structure"
+            );
             for (k, fields) in [
                 ("evidence", vec!["window_k"]),
                 ("bounds", vec!["hot_x", "cold_x"]),
@@ -240,12 +255,38 @@ pub struct Case {
     pub inventory_robust: Option<bool>,
 }
 impl Case {
+    pub fn joint_status(&self, core: &Value, config: &Value) -> &'static str {
+        if self.class.starts_with("EXCLUDED") {
+            return "Excluded";
+        }
+        if self.base().is_none() {
+            return "No balance";
+        }
+        let u = &core["uncertainty"];
+        let (Some(lo), Some(d), Some(f), Some(m)) = (
+            u["recovery"][0].as_f64(),
+            u["max_gross_kg_kg"].as_f64(),
+            config["floor"].as_f64(),
+            config["max_gross_kg_kg"].as_f64(),
+        ) else {
+            return "Unresolved";
+        };
+        if lo >= f && d <= m && self.inventory_robust != Some(false) {
+            "Within box"
+        } else {
+            "At risk"
+        }
+    }
     pub fn base(&self) -> Option<&Mass> {
         self.scenarios.first()
     }
 }
 #[derive(Serialize, Deserialize, Clone, Debug)]
 pub struct Analysis {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub study: Option<study::ResultSet>,
+    #[serde(skip)]
+    stamp: String,
     pub version: String,
     pub core: Value,
     pub rows: Vec<Reading>,
@@ -577,6 +618,8 @@ pub fn analyze_with_progress(
         a.pareto = flag
     }
     Ok(Analysis {
+        study: p.study.calculate(p, &cases)?,
+        stamp: p.scientific_stamp()?,
         version: env!("CARGO_PKG_VERSION").into(),
         core,
         rows,
@@ -586,4 +629,36 @@ pub fn analyze_with_progress(
 }
 pub fn segment(x: f64, y: f64, f: f64) -> f64 {
     (x.ln() * (1. - f) + y.ln() * f).exp()
+}
+
+impl Project {
+    fn scientific_stamp(&self) -> Result<String> {
+        // Notes can be edited after analysis. Bind everything else including mapping and source digests.
+        Ok(hash(&serde_json::to_vec(&(
+            &self.config,
+            &self.study,
+            &self.prices,
+            self.feed_mol,
+            self.inventory_kg,
+            &self.campaign,
+            &self.compound,
+            self.synthetic,
+            self.sources
+                .iter()
+                .map(|s| (&s.file.name, &s.file.sha256, &s.mapping))
+                .collect::<Vec<_>>(),
+        ))?))
+    }
+}
+impl Analysis {
+    pub fn validate_inputs(&self, p: &Project) -> Result<()> {
+        ensure!(
+            self.stamp == p.scientific_stamp()?,
+            "Recalculate after input changes"
+        );
+        for s in &p.sources {
+            s.file.bytes()?;
+        }
+        Ok(())
+    }
 }

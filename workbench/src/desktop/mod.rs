@@ -7,6 +7,7 @@ use std::{
     time::Duration,
 };
 mod charts;
+mod studies;
 mod views;
 use charts::*;
 const INK: Color32 = Color32::from_rgb(23, 46, 66);
@@ -19,7 +20,7 @@ const BLUE: Color32 = Color32::from_rgb(65, 89, 197);
 const AMBER: Color32 = Color32::from_rgb(159, 82, 14);
 const RED: Color32 = Color32::from_rgb(164, 53, 50);
 const WHITE: Color32 = Color32::WHITE;
-const NAV: [&str; 8] = [
+const NAV: [&str; 9] = [
     "Projects",
     "Experimental data",
     "Solubility analysis",
@@ -28,8 +29,9 @@ const NAV: [&str; 8] = [
     "Experimental planning",
     "Reports",
     "Settings",
+    "Mixture and fusion",
 ];
-const SUB: [&str; 8] = [
+const SUB: [&str; 9] = [
     "Open a saved revision or start a local screening campaign.",
     "Map source columns and inspect records before interpreting the data.",
     "Inspect measurements, local interpolation and diagnostic fits.",
@@ -38,6 +40,7 @@ const SUB: [&str; 8] = [
     "Resolve evidence gaps before drawing conclusions.",
     "Preserve the calculation record and a readable review copy.",
     "Define campaign, chemical identities and site restrictions.",
+    "Interpolate a measured binary series or calculate an ideal solid reference. Neither calculation selects a solvent.",
 ];
 fn small(s: impl Into<String>) -> RichText {
     RichText::new(s).size(13.).color(MUTED)
@@ -151,16 +154,17 @@ fn key(p: &Project) -> String {
             &p.name,
             &p.compound,
             &p.campaign,
-            &p.goal,
             p.synthetic,
             &p.description,
-            &p.notes,
+            &p.study,
             &p.names,
         ))
         .expect("serializable settings"),
     )
 }
 enum Done {
+    ProfileWritten(String),
+    Profile(registry::Curve),
     Open(Box<Project>, Option<Arc<Analysis>>, String),
     Saved(String),
     Table(Table),
@@ -322,7 +326,20 @@ impl App {
                 self.tab = 1;
                 self.msg = "Check field mapping before applying".into()
             }
+            Ok(Done::Profile(curve)) => {
+                self.p.config["curve"] = serde_json::json!(curve);
+                self.invalidate();
+                self.tab = 7;
+                self.msg = "Verified embedded profile selected. Run analysis.".into();
+            }
+            Ok(Done::ProfileWritten(name)) => {
+                self.msg = format!("Created {name}");
+            }
             Ok(Done::Attachment(f)) => {
+                if self.p.attachments.len() >= 64 {
+                    self.fail("Attachment limit reached");
+                    return;
+                }
                 self.p.attachments.push(f);
                 self.dirty = true;
                 self.msg = "Attached. Save a revision to retain the file.".into()
@@ -334,6 +351,11 @@ impl App {
         self.job("Reading local file", move || {
             if attachment {
                 return Ok(Done::Attachment(store::import(&path)?));
+            }
+            if path.extension().is_some_and(|x| x == "siqm") {
+                return Ok(Done::Profile(registry::import(
+                    &store::import(&path)?.bytes()?,
+                )?));
             }
             if path.extension().is_some_and(|x| x == "siq") {
                 return Ok(Done::Open(
@@ -407,7 +429,7 @@ impl eframe::App for App {
                 }
                 ui.with_layout(Layout::bottom_up(Align::LEFT), |u| {
                     u.label(
-                        RichText::new("   v0.4    /    Local session")
+                        RichText::new("   v0.4.2  /    Local session")
                             .size(13.)
                             .color(AQUA),
                     );
@@ -468,7 +490,7 @@ impl eframe::App for App {
  u.add_enabled_ui(!busy,|u|{
  let old=key(&self.p);
  let a=self.a.clone();
- match self.tab{0=>self.projects(u),1=>self.data(u),7=>self.settings(u),i=>if let Some(a)=a{
+ match self.tab{0=>self.projects(u),1=>self.data(u),7=>self.settings(u),8=>self.studies(u,a.as_deref()),i=>if let Some(a)=a{
  match i{2=>self.curves(u,&a),3=>self.compare(u,&a),4=>self.balance(u,&a),5=>self.plan(u,&a),6=>self.reports(u,&a),_=>{}}
  }else{panel(u,|u|{title(u,"No current results");u.label("Check Settings and Experimental data, then run analysis. Previous results are hidden after edits.");if u.button("Review settings").clicked(){self.tab=7}})}}
  if key(&self.p)!=old{self.invalidate()}

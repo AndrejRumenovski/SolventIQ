@@ -41,3 +41,6 @@ Local phase-4ef from e530b6c. Original release retained. Locked EF1 after residu
 
 ## EF3 • 21 December 2026
 Secondary contrast GP .39917 on exposed panels. Historical DSC .47171. Locked primary conditional .41087.
+
+## EF4 • 21 December 2026
+Workbench 0.4.2 adds bounded measured profiles and ideal solid references to review workflows.

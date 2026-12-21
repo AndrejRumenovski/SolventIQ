@@ -63,3 +63,21 @@ impl Curve {
 pub fn profiles() -> [Profile; 2] {
     [Curve::Kelvin.profile(), Curve::Reciprocal.profile()]
 }
+
+/// Portable profiles are a selector for compiled equations, never executable files.
+pub fn portable(curve: Curve) -> Result<Vec<u8>> {
+    Ok(serde_json::to_vec_pretty(
+        &serde_json::json!({"format":"solventiq/profile/1","model":curve.profile()}),
+    )?)
+}
+pub fn import(bytes: &[u8]) -> Result<Curve> {
+    ensure!(bytes.len() <= 16384, "Profile exceeds 16 KiB");
+    for p in profiles() {
+        if portable(p.id)? == bytes {
+            return Ok(p.id);
+        }
+    }
+    anyhow::bail!(
+        "Unrecognized, altered or incompatible profile. Use a file exported by this version."
+    )
+}

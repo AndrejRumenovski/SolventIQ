@@ -3,7 +3,7 @@ resolver = "2"
 
 [package]
 name = "solventiq-workbench"
-version = "0.4.1"
+version = "0.4.2"
 edition = "2021"
 publish = false
 default-run = "solventiq-workbench"
@@ -11,6 +11,7 @@ default-run = "solventiq-workbench"
 [dependencies]
 solventiq-review = { path = "../crates/review" }
 solventiq-crystallization = { path = "../crates/crystallization" }
+solventiq-thermodynamics = { path = "../crates/thermodynamics" }
 anyhow = "1"
 serde = { version="1", features=["derive","rc"] }
 serde_json = {version="1", features=["float_roundtrip"]}
