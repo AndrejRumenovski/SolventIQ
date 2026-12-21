@@ -1,0 +1,202 @@
+{
+  "schema": "solventiq/review/1",
+  "solute": "CC(=O)Nc1ccc(O)cc1",
+  "solute_g_mol": 151.16,
+  "form": "alpha",
+  "batch": "SIM01",
+  "method": "gravimetry",
+  "cold_k": 280,
+  "hot_k": 320,
+  "loading": 1,
+  "floor": 0.75,
+  "max_gross_kg_kg": 10,
+  "candidates": [
+    {
+      "id": "A",
+      "smiles": "O",
+      "g_mol": 18.015,
+      "allowed": true,
+      "evidence": {
+        "record": "SYNTHETIC-DO-NOT-USE",
+        "identity": true,
+        "unchanged_unsolvated_solid": true,
+        "equilibrium": true,
+        "single_liquid": true,
+        "safety": true,
+        "environmental": true,
+        "compatibility": true,
+        "site": true,
+        "window_k": [
+          265,
+          325
+        ]
+      },
+      "bounds": {
+        "record": "ILLUSTRATION-ONLY",
+        "cold_x": [
+          0.009,
+          0.011
+        ],
+        "hot_x": [
+          0.049,
+          0.051
+        ],
+        "max_log10_width": 0.15
+      }
+    },
+    {
+      "id": "B",
+      "smiles": "CCO",
+      "g_mol": 46.07,
+      "allowed": true,
+      "evidence": {
+        "record": "SYNTHETIC-DO-NOT-USE",
+        "identity": true,
+        "unchanged_unsolvated_solid": true,
+        "equilibrium": true,
+        "single_liquid": true,
+        "safety": true,
+        "environmental": true,
+        "compatibility": true,
+        "site": true,
+        "window_k": [
+          265,
+          325
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "smiles": "CO",
+      "g_mol": 32.04,
+      "allowed": true,
+      "evidence": {
+        "record": "SYNTHETIC-DO-NOT-USE",
+        "identity": true,
+        "unchanged_unsolvated_solid": true,
+        "equilibrium": true,
+        "single_liquid": true,
+        "safety": true,
+        "environmental": true,
+        "compatibility": true,
+        "site": true,
+        "window_k": [
+          265,
+          325
+        ]
+      }
+    },
+    {
+      "id": "D",
+      "smiles": "CC(C)=O",
+      "g_mol": 58.08,
+      "allowed": true,
+      "evidence": {
+        "record": "SYNTHETIC-DO-NOT-USE",
+        "identity": true,
+        "unchanged_unsolvated_solid": true,
+        "equilibrium": true,
+        "single_liquid": true,
+        "safety": true,
+        "environmental": true,
+        "compatibility": true,
+        "site": true,
+        "window_k": [
+          265,
+          325
+        ]
+      }
+    },
+    {
+      "id": "E",
+      "smiles": "CCCO",
+      "g_mol": 60.1,
+      "allowed": false,
+      "evidence": {
+        "record": "SYNTHETIC-DO-NOT-USE",
+        "identity": true,
+        "unchanged_unsolvated_solid": true,
+        "equilibrium": true,
+        "single_liquid": true,
+        "safety": true,
+        "environmental": true,
+        "compatibility": true,
+        "site": true,
+        "window_k": [
+          265,
+          325
+        ]
+      }
+    },
+    {
+      "id": "F",
+      "smiles": "CCCCO",
+      "g_mol": 74.12,
+      "allowed": true,
+      "evidence": null
+    },
+    {
+      "id": "G",
+      "smiles": "CC#N",
+      "g_mol": 41.05,
+      "allowed": true,
+      "evidence": {
+        "record": "SYNTHETIC-DO-NOT-USE",
+        "identity": true,
+        "unchanged_unsolvated_solid": true,
+        "equilibrium": true,
+        "single_liquid": true,
+        "safety": true,
+        "environmental": true,
+        "compatibility": true,
+        "site": true,
+        "window_k": [
+          265,
+          325
+        ]
+      }
+    },
+    {
+      "id": "H",
+      "smiles": "CCOC(C)=O",
+      "g_mol": 88.11,
+      "allowed": true,
+      "evidence": {
+        "record": "SYNTHETIC-DO-NOT-USE",
+        "identity": true,
+        "unchanged_unsolvated_solid": true,
+        "equilibrium": true,
+        "single_liquid": true,
+        "safety": true,
+        "environmental": true,
+        "compatibility": true,
+        "site": true,
+        "window_k": [
+          265,
+          325
+        ]
+      }
+    },
+    {
+      "id": "I",
+      "smiles": "CC(C)O",
+      "g_mol": 60.1,
+      "allowed": true,
+      "evidence": {
+        "record": "SYNTHETIC-DO-NOT-USE",
+        "identity": true,
+        "unchanged_unsolvated_solid": true,
+        "equilibrium": true,
+        "single_liquid": true,
+        "safety": true,
+        "environmental": true,
+        "compatibility": true,
+        "site": true,
+        "window_k": [
+          265,
+          325
+        ]
+      }
+    }
+  ]
+}

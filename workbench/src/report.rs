@@ -1,0 +1,366 @@
+//! Paginated vector report. ASCII plus explicit Unicode escapes keep base-font output portable.
+use super::*;
+use std::fmt::Write;
+const NAVY: &str = "0.06 0.16 0.23";
+const TEAL: &str = "0.01 0.46 0.45";
+const BLUE: &str = "0.23 0.37 0.85";
+fn safe(s: &str) -> String {
+    s.chars()
+        .map(|c| {
+            if c.is_ascii_graphic() || c == ' ' {
+                c.to_string()
+            } else {
+                c.escape_unicode().to_string()
+            }
+        })
+        .collect()
+}
+fn label(page: &mut String, x: f64, y: f64, size: usize, color: &str, font: usize, s: &str) {
+    let text = safe(s)
+        .replace('\\', "\\\\")
+        .replace('(', "\\(")
+        .replace(')', "\\)");
+    writeln!(
+        page,
+        "BT /F{font} {size} Tf {color} rg {x:.1} {y:.1} Td ({text}) Tj ET"
+    )
+    .unwrap()
+}
+struct Doc {
+    pages: Vec<String>,
+    y: f64,
+    synthetic: bool,
+}
+impl Doc {
+    fn page(&mut self, title: &str) {
+        let mut page = String::from(
+            "0.06 0.16 0.23 rg 0 770 595 72 re f\n0.02 0.69 0.61 rg 0 766 595 4 re f\n",
+        );
+        label(
+            &mut page,
+            36.,
+            813.,
+            11,
+            "1 1 1",
+            2,
+            "SolventIQ     /     WORKBENCH",
+        );
+        label(&mut page, 36., 785., 17, "1 1 1", 2, title);
+        label(
+            &mut page,
+            396.,
+            813.,
+            9,
+            "0.5 0.97 0.89",
+            2,
+            if self.synthetic {
+                "SIMULATED   /   TRAINING ONLY"
+            } else {
+                "CONFIDENTIAL   /   REVIEW"
+            },
+        );
+        label(&mut page,36.,26.,9,NAVY,1,"Equilibrium only. No yield, safety or process recommendation. See paired JSON for exact records.");
+        label(
+            &mut page,
+            532.,
+            26.,
+            9,
+            TEAL,
+            2,
+            &format!("{:02}", self.pages.len() + 1),
+        );
+        self.pages.push(page);
+        self.y = 738.;
+    }
+    fn space(&mut self, n: f64) {
+        if self.y - n < 44. {
+            self.page("Review record   /   continued")
+        }
+    }
+    fn section(&mut self, t: &str) {
+        self.space(51.);
+        self.y -= 7.;
+        label(self.pages.last_mut().unwrap(), 36., self.y, 13, TEAL, 2, t);
+        self.y -= 20.;
+    }
+    fn line(&mut self, t: impl AsRef<str>) {
+        let z = safe(t.as_ref());
+        for chunk in z.as_bytes().chunks(104) {
+            self.space(13.);
+            label(
+                self.pages.last_mut().unwrap(),
+                36.,
+                self.y,
+                8,
+                NAVY,
+                3,
+                std::str::from_utf8(chunk).unwrap(),
+            );
+            self.y -= 13.;
+        }
+    }
+    fn curve(&mut self, c: &Case) {
+        if c.fits.len() != 2 {
+            return;
+        }
+        self.space(176.);
+        let p = self.pages.last_mut().unwrap();
+        let y = self.y - 130.;
+        let lo = c.points[0][0];
+        let hi = c.points.last().unwrap()[0];
+        let max = c
+            .points
+            .iter()
+            .map(|p| p[1])
+            .chain(
+                c.fits
+                    .iter()
+                    .flat_map(|f| [f.at(lo).unwrap(), f.at(hi).unwrap()]),
+            )
+            .fold(0., f64::max)
+            * 1.05;
+        for i in 0..=4 {
+            let a = i as f64 / 4.;
+            let yy = y + 122. * a;
+            writeln!(p, "0.84 0.88 0.9 RG 0.5 w 110 {yy} m 550 {yy} l S").unwrap();
+            label(p, 36., yy - 3., 8, NAVY, 3, &format!("{:.3e}", max * a));
+            label(
+                p,
+                100. + a * 440.,
+                y - 14.,
+                8,
+                NAVY,
+                3,
+                &format!("{:.1}", lo + (hi - lo) * a),
+            );
+        }
+        for (f, color) in c.fits.iter().zip([TEAL, BLUE]) {
+            writeln!(p, "{color} RG 1.5 w").unwrap();
+            for i in 0..=100 {
+                let a = i as f64 / 100.;
+                let yy = y + 122. * f.at(lo + (hi - lo) * a).unwrap() / max;
+                writeln!(
+                    p,
+                    "{:.2} {yy:.2} {}",
+                    110. + a * 440.,
+                    if i == 0 { "m" } else { "l" }
+                )
+                .unwrap()
+            }
+            p.push_str("S\n")
+        }
+        for [k, v] in &c.points {
+            writeln!(
+                p,
+                "{NAVY} rg {:.2} {:.2} 5 5 re f",
+                107.5 + 440. * (k - lo) / (hi - lo),
+                y + 122. * v / max - 2.5
+            )
+            .unwrap()
+        }
+        label(
+            p,
+            36.,
+            y - 31.,
+            9,
+            NAVY,
+            1,
+            "Solute x vs T (K)    /    Squares = inputs",
+        );
+        label(p, 241., y - 31., 9, TEAL, 2, "log x vs T");
+        label(
+            p,
+            340.,
+            y - 31.,
+            9,
+            BLUE,
+            2,
+            "log x vs 1/T     (diagnostic fits)",
+        );
+        self.y -= 177.;
+    }
+    fn finish(self) -> Vec<u8> {
+        let n = self.pages.len();
+        let mut objs = vec![
+            "<< /Type /Catalog /Pages 2 0 R >>".into(),
+            format!(
+                "<< /Type /Pages /Count {n} /Kids [{}] >>",
+                (0..n)
+                    .map(|i| format!("{} 0 R ", 6 + 2 * i))
+                    .collect::<String>()
+            ),
+        ];
+        for f in ["Helvetica", "Helvetica-Bold", "Courier"] {
+            objs.push(format!("<< /Type /Font /Subtype /Type1 /BaseFont /{f} >>"))
+        }
+        for page in self.pages {
+            objs.push(format!("<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents {} 0 R >>",objs.len()+2));
+            objs.push(format!(
+                "<< /Length {} >>\nstream\n{page}endstream",
+                page.len()
+            ))
+        }
+        let mut pdf = "%PDF-1.4\n".to_owned();
+        let size = objs.len() + 1;
+        let mut refs = format!("xref\n0 {size}\n0000000000 65535 f \n");
+        for (i, obj) in objs.iter().enumerate() {
+            writeln!(refs, "{:010} 00000 n ", pdf.len()).unwrap();
+            writeln!(pdf, "{} 0 obj\n{}\nendobj", i + 1, obj).unwrap()
+        }
+        let start = pdf.len();
+        write!(
+            pdf,
+            "{refs}trailer\n<< /Size {size} /Root 1 0 R >>\nstartxref\n{start}\n%%EOF\n"
+        )
+        .unwrap();
+        pdf.into_bytes()
+    }
+}
+pub fn pdf(p: &Project, a: &Analysis, utc: &str) -> Vec<u8> {
+    let mut d = Doc {
+        pages: vec![],
+        y: 0.,
+        synthetic: p.synthetic,
+    };
+    d.page("01    /    Solvent comparison");
+    d.section("Campaign");
+    d.line(format!(
+        "{}    /    {}    /    {}",
+        p.name, p.compound, p.campaign
+    ));
+    d.line(&p.description);
+    d.line(format!(
+        "UTC {utc}   Workbench {}   Review {}   local-logx/1   global OLS/1",
+        a.version, a.core["engine"]
+    ));
+    let config = &p.config;
+    d.line(format!(
+        "Solute {}   {} g/mol   Form {}   Batch {}   Method {}",
+        config["solute"], config["solute_g_mol"], config["form"], config["batch"], config["method"]
+    ));
+    d.line(format!(
+        "{}    {} to {} K    {} mol    Loading {}    Inventory {:?} kg",
+        p.goal, config["hot_k"], config["cold_k"], p.feed_mol, config["loading"], p.inventory_kg
+    ));
+    d.line(format!(
+        "Recovery floor {}     Gross ceiling {} kg solvent/kg crystal",
+        config["floor"], config["max_gross_kg_kg"]
+    ));
+    d.section("Equilibrium    /    derived point estimates");
+    d.line("ID           Endpoint support                   Recovery    Gross kg/kg    Charge kg    Within limits");
+    for c in &a.cases {
+        let val = c
+            .base()
+            .map(|m| {
+                format!(
+                    "{:>7.2}%    {:>11}    {:>9.3}     {}",
+                    m.recovery * 100.,
+                    m.gross.map_or("-".into(), |v| format!("{v:.4}")),
+                    m.solvent_kg,
+                    m.within
+                )
+            })
+            .unwrap_or_else(|| "withheld".into());
+        d.line(format!("{:12} {:34} {val}", c.id, c.class))
+    }
+    d.section("Interpretation");
+    for s in ["MEASURED means an exact input location. In training all observations and permissions are simulated.","Closed system. One unchanged unsolvated solid, single liquid, equilibrium, no workup losses.","Use q=x/(1-x), solvent=feed/(loading*q_hot), crystals=max(0,feed-solvent*q_cold).","Local interpolation uses log10 x linear in K. Extrapolations never enter balances.","OLS fits use all distinct temperatures. Scatter and supplied bounds have no coverage guarantee.","The inventory limit applies to each scenario separately. Cost means charge times price only."]{d.line(s)}
+    d.section("Findings");
+    for i in &a.issues {
+        d.line(format!("{}   {}   {}", i.severity, i.id, i.message))
+    }
+    d.section("Reviewer notes");
+    d.line(&p.notes);
+    for (c, v) in a.cases.iter().zip(a.core["candidates"].as_array().unwrap()) {
+        d.space(if c.fits.len() == 2 { 310. } else { 110. });
+        d.section("Candidate record");
+        d.line(format!("{}     {}", p.label(&c.id), c.class));
+        d.line(
+            config["candidates"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .find(|s| s["id"] == c.id)
+                .unwrap()
+                .to_string(),
+        );
+        d.curve(c);
+        for k in ["cold", "hot", "uncertainty"] {
+            if !v[k].is_null() {
+                d.line(format!("{k}   {}", v[k]))
+            }
+        }
+        for f in &c.fits {
+            d.line(format!(
+                "OLS {}    intercept {:.6}    slope {:.6}    residual RMS {:.5} log10",
+                if f.inverse { "1/K" } else { "K" },
+                f.intercept,
+                f.slope,
+                f.rmse
+            ))
+        }
+        if !c.scenarios.is_empty() {
+            d.line("Base then sensitivities   Load      Hot x     Cold x   Crystal mol   Dissolved mol    Recovery")
+        }
+        for (i, m) in c.scenarios.iter().enumerate() {
+            d.line(format!(
+                "{:<24} {:>6.3}   {:>9.3e}  {:>9.3e}  {:>11.5}   {:>12.5}    {:>7.2}%",
+                ["Point", "Loading -10%", "Hot x -1%", "Cold x +1%"][i],
+                m.loading,
+                m.hot_x,
+                m.cold_x,
+                m.crystal_mol,
+                m.dissolved_mol,
+                100. * m.recovery
+            ))
+        }
+        for s in &c.tasks {
+            d.line(s)
+        }
+    }
+    d.page("02    /    Source ledger");
+    d.line("Global row -> source file and data record (one based). u_x is supplied absolute uncertainty in x.");
+    d.line("Normalized values are arithmetic only. Refer to candidate eligibility before interpretation.");
+    for (i, s) in p.sources.iter().enumerate() {
+        d.line(format!(
+            "File {}   {}   SHA256 {}",
+            i + 1,
+            s.file.name,
+            s.file.sha256
+        ))
+    }
+    d.line("Row   File/line   Source   ID     Temperature    Original value     Derived K and x      u_x");
+    for (i, r) in a.rows.iter().enumerate() {
+        let t = &r.fields;
+        d.line(format!(
+            "{:<5} {}/{}     {}    {}    {} {}    {} {}   ->   {:?}  {:?}    {}",
+            i + 1,
+            r.file,
+            r.line,
+            t[0],
+            t[2],
+            t[7],
+            t[8],
+            t[9],
+            t[10],
+            r.k,
+            r.x,
+            t[14]
+        ));
+        d.line(format!(
+            "      {}  {}   {}  {}  {}   Rep {}    {}   {}   {}",
+            t[1], t[3], t[4], t[5], t[6], t[13], t[12], t[15], t[16]
+        ))
+    }
+    d.finish()
+}
+pub fn export(dir: &std::path::Path, p: &Project, a: &Analysis) -> Result<String> {
+    let stamp = store::stamp();
+    let title = format!("Review-{stamp}");
+    let utc = chrono::Utc::now().to_rfc3339();
+    let data = serde_json::to_vec(&json!({"utc":utc,"project":p,"analysis":a}))?;
+    let pdf = pdf(p, a, &utc);
+    store::publish(&dir.join(format!("{title}.json")), &data)?;
+    store::publish(&dir.join(format!("{title}.pdf")), &pdf)?;
+    Ok(title)
+}

@@ -1,0 +1,50 @@
++ git rev-parse HEAD
+f71a623c0498f08e4cc1c540d0694d56a3f95396
++ uname -smr
+Linux 7.0.0-48-generic x86_64
++ rustc -Vv
+rustc 1.97.0 (2d8144b78 2026-07-07)
+binary: rustc
+commit-hash: 2d8144b7880597b6e6d3dfd63a9a9efae3f533d3
+commit-date: 2026-07-07
+host: x86_64-unknown-linux-gnu
+release: 1.97.0
+LLVM version: 22.1.6
++ bash scripts/phase_3/check.sh
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
++ cmp 'REPO/tmp/phase_3/demo.Jp9C78/review.json' experiments/phase_3/demo/expected.json
++ sha256sum --quiet -c benchmarks/phase_2/science.sha256 reports/phase_2/package.sha256
++ bash scripts/phase_3/validate.sh
+Local report links, CSV widths, JSON, selectable pages, sources and pinned evidence passed
++ bash scripts/phase_3/replay.sh
++ sha256sum
++ bash scripts/verify_inputs.sh
++ sha256sum --quiet -c benchmarks/phase_3/acquired.sha256
++ sha256sum --quiet -c -
++ sha256sum --quiet -c 'REPO/benchmarks/phase_3/results.sha256'
++ bash scripts/phase_3/auxiliary.sh
++ cmp - benchmarks/phase_3/economics.csv
++ cmp - benchmarks/phase_3/reference.json
++ sha256sum --quiet -c benchmarks/phase_2/acquired.sha256 benchmarks/phase_2/archive.sha256 reports/verification/archive.sha256
+PASS
