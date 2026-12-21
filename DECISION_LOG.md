@@ -20,3 +20,6 @@
 - Continue limited-reference transfer research. Reject a general blind accuracy claim. Maintain the enhanced forest, thermal residual and simple offset as controls. No required StericX, BitMako, GPU or FeOs dependency without broader evidence.
 - Reject endpoint-only peak optimization and autonomous cooling choices. Selected extra measurements can help, but the strongest matched decision control remains competitive and the recovery gate fails. Keep mixture basis and additional information budgets explicit.
 - Require external customer and legal validation before release. Do not revise speculative pricing from retrospective measurements. No Phase 2 publication, remote push or contact.
+
+## 4BCD registration
+Keep prior test outcomes retrospective. Reserve the Leeds source as one temperature case only. Freeze grouped development selection before fitting. Compare with nearest under equal information. Benchmark default scientific outputs before changing report construction. Keep cross-solvent weights out of Workbench.

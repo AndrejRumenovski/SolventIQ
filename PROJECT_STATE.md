@@ -21,3 +21,6 @@ Single-agent retrospective campaign evaluated. Starting HEAD and cached origin/m
 - Originals, generated Parquet parts, quarantines, fitted weights and the internal raw TAR are ignored by Git. The checked-in manifest covers 73 payloads totaling 741,302,534 bytes. Supporting metadata and catalogs are included separately in the TAR. Restricted sources have separate disposition records.
 - Rust production-path code, numerical verification fixtures, reports and review results are tracked. The independent references and document generation are optional. The raw archive can be checked against reports/verification/archive.sha256.
 - [Decision record](DECISION_LOG.md) tracks the analytical changes. SHA-256 files cover data, benchmark outputs, chosen configurations and supporting comparisons. Environment and performance measurements are host-specific.
+
+## 4BCD • single lead • 21 Dec 2026
+Local branch phase-4bcd from bd682fe7b988defb4086678c854691ab0b0a7806. Product sources match the documented clean freeze 6625d40. Phase 4A scratch replay passed. Protocols under reports/phase_4bcd. No release or customer activity.
