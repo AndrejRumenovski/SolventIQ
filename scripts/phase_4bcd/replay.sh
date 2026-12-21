@@ -38,3 +38,6 @@ cmp feos.json "$root/$b/feos_reference.json"
 "$py" "$s/chemistry.py" > chemistry.json
 cmp chemistry.json "$root/$b/chemistry.json"
 echo 'All five Rust prediction traces, five tables and three reference summaries matched.'
+"$py" "$s/external_decisions.py" > external-check.json
+cmp external-check.json "$root/$b/external.json"
+echo 'Exposure-stratified external decision metrics matched.'

@@ -5,3 +5,6 @@ P2,CPU kernels,measured,benchmarks/phase_4bcd/kernels.csv
 P3,CUDA,transfer limited,benchmarks/phase_4bcd/gpu.csv
 P4,BitMako,folded only,benchmarks/phase_4bcd/bit.csv
 P5,external probes,measured,benchmarks/phase_4bcd/probes.log
+P6,clean repeat,within 15 percent,benchmarks/phase_4bcd/regression.log
+P7,extracted GUI and CLI,matched,benchmarks/phase_4bcd/package.log
+P8,workload medians,measured,reports/phase_4bcd/PERFORMANCE_REGRESSION_MATRIX.csv

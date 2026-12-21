@@ -1,0 +1,58 @@
+Workload,Baseline ms,Optimized or measured ms,Speedup,Baseline KiB,Optimized KiB,Matched competitor,Competitor ms,Numerical equivalence,Benchmark limitations
+process 22,8.053859,7.455893,1.080,7524.0,7448.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+analysis 22,0.888,0.887,1.001,7524.0,7448.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+snapshot 22,0.143,0.143,1.000,7524.0,7448.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+export 22,1.149,0.651,1.765,7524.0,7448.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+process 1000,31.191588,20.276027,1.538,14812.0,12040.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+analysis 1000,4.815,4.796,1.004,14812.0,12040.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+snapshot 1000,1.602,1.543,1.038,14812.0,12040.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+export 1000,15.9,5.348,2.973,14812.0,12040.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+process 5000,122.634139,69.993299,1.752,45420.0,31096.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+analysis 5000,20.572,20.608,0.998,45420.0,31096.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+snapshot 5000,7.101,7.184,0.988,45420.0,31096.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+export 5000,76.547,24.632,3.108,45420.0,31096.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+process 20000,471.883343,260.881125,1.809,160236.0,103360.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+analysis 20000,84.351,83.873,1.006,160236.0,103360.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+snapshot 20000,28.793,28.75,1.001,160236.0,103360.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+export 20000,304.648,96.404,3.160,160236.0,103360.0,none,NA,default numeric equality,"RSS process-wide, synthetic rows, tmpfs"
+solve 10000,5.489495,3.124537,1.756899,NA,NA,none,NA,exact on fixture,prepare excluded
+nrtl 100000,1.73293,0.415171,4.174015,NA,NA,none,NA,exact on fixture,prepare excluded
+linear/100000/1,NA,0.981275,NA,NA,NA,none,NA,repeated checksum,warm kernel only
+inverse/100000/1,NA,1.067178,NA,NA,NA,none,NA,repeated checksum,warm kernel only
+parse/1000/1,NA,0.532221,NA,NA,NA,none,NA,repeated checksum,warm kernel only
+parse_features_fp/1000/1,NA,12.25025,NA,NA,NA,none,NA,repeated checksum,warm kernel only
+conditional_10/1000/1,NA,10.124252,NA,NA,NA,none,NA,repeated checksum,warm kernel only
+conformal/10000/1,NA,4.342027,NA,NA,NA,none,NA,repeated checksum,warm kernel only
+stream_csv_x/1000/1,NA,0.219964,NA,NA,NA,none,NA,repeated checksum,warm kernel only
+stream_csv_x/10000/1,NA,2.149593,NA,NA,NA,none,NA,repeated checksum,warm kernel only
+stream_csv_x/100000/1,NA,21.003565,NA,NA,NA,none,NA,repeated checksum,warm kernel only
+stream_csv_x/1000000/1,NA,209.36928,NA,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/1000/1,0.024626,0.024626,1.0,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/100000/1,1.625557,1.625557,1.0,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/1000000/1,16.193677,16.193677,1.0,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/1000/2,0.024626,0.016731,1.471879,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/100000/2,1.625557,0.888972,1.828581,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/1000000/2,16.193677,8.688281,1.863853,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/1000/4,0.024626,0.019537,1.26048,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/100000/4,1.625557,0.483749,3.360331,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/1000000/4,16.193677,4.814746,3.36335,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/1000/6,0.024626,0.017864,1.378527,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/100000/6,1.625557,0.428266,3.795671,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/1000000/6,16.193677,4.023839,4.024435,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/1000/8,0.024626,0.023404,1.052213,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/100000/8,1.625557,0.370246,4.390478,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/1000000/8,16.193677,3.910405,4.141176,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/1000/12,0.024626,0.024306,1.013165,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/100000/12,1.625557,0.411885,3.946628,NA,NA,none,NA,repeated checksum,warm kernel only
+batch_cooling/1000000/12,16.193677,3.329442,4.863781,NA,NA,none,NA,repeated checksum,warm kernel only
+GPU 1048576,2.063492,4.300352,0.479843,NA,NA,none,NA,max delta 0,setup extra
+trial 0 encode,NA,14.269339,NA,NA,NA,none,NA,reload equal,"single trial, different models"
+trial 0 train,NA,1211.554602,NA,NA,NA,none,NA,reload equal,"single trial, different models"
+trial 0 predict,NA,92.292581,NA,NA,NA,none,NA,reload equal,"single trial, different models"
+trial 0 reload,NA,23.294845,NA,NA,NA,none,NA,reload equal,"single trial, different models"
+trial 0 serialize,NA,13.80254,NA,NA,NA,none,NA,reload equal,"single trial, different models"
+trial 16 encode,NA,45.637027,NA,NA,NA,none,NA,reload equal,"single trial, different models"
+trial 16 train,NA,2757.66024,NA,NA,NA,none,NA,reload equal,"single trial, different models"
+trial 16 predict,NA,189.897393,NA,NA,NA,none,NA,reload equal,"single trial, different models"
+trial 16 reload,NA,57.765099,NA,NA,NA,none,NA,reload equal,"single trial, different models"
+trial 16 serialize,NA,46.327136,NA,NA,NA,none,NA,reload equal,"single trial, different models"

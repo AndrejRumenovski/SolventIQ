@@ -1,3 +1,7 @@
 id,scope,state,evidence
 C0,legacy,documented,research/competitors/competitor_matrix.csv
 F1,FastSolv replay,matched predictions,benchmarks/phase_4bcd/fastsolv.log
+F2,FeOs,zero-k development sensitivity,benchmarks/phase_4bcd/feos_reference.json
+F3,LibreOffice Calc,matched synthetic balances,benchmarks/phase_4bcd/workflow.csv
+F4,FastSolv first hit,retrospective only,benchmarks/phase_4bcd/external.json
+F5,21 alternatives,documented,reports/phase_4bcd/COMPETITOR_INVENTORY.csv

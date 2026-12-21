@@ -1,0 +1,7 @@
+# Molecular features and failure boundaries
+
+The Rust graph pipeline preserves raw strings and uses Chematic valence checks before descriptors. The identity ledger retains standard InChIKey, unassigned centers and full fragments. The connectivity block is only for grouping. Neither equal fingerprints nor a shared first block proves material equivalence.
+
+The new forest adds atom counts by element, aromatic count, absolute formal charge, isotope presence count, bonds, degree-squared sum, double and triple bonds and carbonyl edges. Polar surface area per mass, logP contrast and donor × acceptor cross-products are proxies. No solvent dielectric, protonation or activity label is inferred. G has 68 dimensions. B does not depend on SMILES motif spelling. Chiral identity stays in the record. These graph counts alone cannot distinguish enantiomers or all isomers. Use neither formula nor features to merge salts, tautomers, polymorphs or hydrates.
+
+Independent [RDKit re-evaluation](../../benchmarks/phase_4bcd/chemistry.json) on 1,952 archived Rust feature vectors found maximum MW difference .012 g/mol and no differences above 1e−6 in heavy atoms, donors, acceptors, TPSA including S/P, Crippen logP, rotors and formal charge. The old identity tests and the new equivalent-branch and carbonyl tests address different defects. No proof for arbitrary encodings, unsupported valences or full fingerprint invariance. A source placeholder “-” is unresolved. Reference metadata also supports grouping, so the two pipelines are not wholly independent.

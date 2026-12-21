@@ -1,0 +1,20 @@
+Capability,Phase 4A baseline,Phase 4BCD result,Absolute improvement,Relative improvement,Evaluation population,Independent group count (proxy),Statistical uncertainty 95%,Strongest matched comparator,Competitive result,Scientific readiness,Product integration status,Remaining limitations
+Blind MAE <.50,0.7249568,0.7249568,0.0,0.00%,24129 pure rows,247,"[0.64434, 0.81355]",extended,historical replay,FAILED,disabled,historical only
+Mole endpoint MAE <.15,0.1909947,0.1909947,0.0,0.00%,5459 interiors,36,"[0.14432, 0.23326]",Phase 1 regression,historical replay,FAILED,disabled,historical only
+Mass endpoint MAE <.15,0.2038593,0.2038593,0.0,0.00%,10544 interiors,41,"[0.15401, 0.24640]",RK,historical replay,FAILED,disabled,historical only
+Mole enhancement recall >.70,0.6294326,0.6294326,0.0,0.00%,564 positives,36,"[0.47413, 0.75552]",endpoint forest,historical replay,FAILED,disabled,historical only
+Mole enhancement precision >=.50,0.4047891,0.4047891,0.0,0.00%,877 alerts,36,"[0.16448, 0.72171]",endpoint forest,historical replay,FAILED,disabled,historical only
+Mass enhancement recall >.70,0.3290113,0.3290113,0.0,0.00%,617 positives,41,"[0.01732, 0.50288]",endpoint forest,historical replay,FAILED,disabled,historical only
+Mass enhancement precision >=.50,0.3258427,0.3258427,0.0,0.00%,623 alerts,41,"[0.02000, 0.42204]",endpoint forest,historical replay,FAILED,disabled,historical only
+Simultaneous >=.90 at useful width,0.9006623,0.9006623,0.0,0.00%,665 historical cold series,151,"[0.84768, 0.94056]",direct T,historical replay,UNPROVEN,disabled,useful width not approved
+Broad one reference MAE <.40,0.4508946,0.4508946,0.0,0.00%,2367 panels,203,"[0.40443, 0.49869]",Gaussian,half .45739 worse,FAILED,disabled,offset .4754
+RF control vs G19 MAE,.724957 historical,0.7482306,NA,NA,24129 rows / 52739 training,247,"vs matched A [-0.07780, -0.02698]",A .79976,matched gain .05153 or 6.44%,FAILED,research,smaller training split
+Ten references MAE,0.2056655,0.1905881,0.0150774,7.33%,258 fixed panels,33,"new minus old [-0.02876, -0.00240]",nearest,exploratory MAE gain,RESEARCH,disabled,33 components and old outcomes
+Ten references hit,0.7131783,0.7286822,0.0155039,2.17%,258 fixed panels,33,"new minus old [-0.01487, 0.04670]",nearest,inconclusive,RESEARCH,disabled,33 components and old outcomes
+Invalid <.05,0.0746269,0.0746269,0.0,0.00%,"237 menus, optimistic",160,"[0.04166, 0.11053]",highest-first,historical replay,FAILED,bounds review only,different stress scenarios
+Valid retention >=.90,0.8148148,0.8148148,0.0,0.00%,"237 menus, box_exact",160,"[0.75141, 0.87117]",highest-first,historical replay,FAILED,bounds review only,different stress scenarios
+Active practical margin,inconclusive,-0.004219 hit delta,NA,NA,"237 menus, two checks",160,"[-0.02381, 0.01310]",highest first,inconclusive,FAILED,missing evidence only,perfect simulated checks
+mass two interiors MAE,anchor policy differs,0.0661459,NA,NA,7967 hidden,39,"spline minus segment [-0.01584, -0.00470]",segments 0.07549,matched gain 0.00934,RESEARCH,disabled,separate target from endpoints
+mole two interiors MAE,anchor policy differs,0.0503708,NA,NA,3978 hidden,36,"spline minus segment [-0.01526, -0.00641]",segments 0.06099,matched gain 0.01063,RESEARCH,disabled,separate target from endpoints
+Leeds middle MAE,NA,0.025996,NA,NA,16 pairs,1,single source,1/T .02640,inconclusive,CASE,interpolation,derived temperatures
+Measured equilibrium,4 balances,4 balances,NA,NA,synthetic worksheet,0,numeric checks,Calc,agreed to 1e-11,ARITHMETIC ONLY,supported review,no yield

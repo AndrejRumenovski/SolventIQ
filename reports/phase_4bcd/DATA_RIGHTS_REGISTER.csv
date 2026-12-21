@@ -1,0 +1,14 @@
+asset,doi_or_evidence,version,acquired,terms,permitted_scope_here,hold
+Leeds Jackson et al,10.5518/1299,2023,2026-12-21,CC BY 4.0,attributed local case,verify attribution before any distribution
+Wax esters Brykczynski et al,10.5281/zenodo.15255508,record 15255508,2026-12-21,CC BY 4.0,local audit,literature fields and phase mapping
+Ions Nevolianis et al,10.5281/zenodo.15604045,2a,2026-12-21,CC BY 4.0 record,local audit,upstream iBonD terms and calculated values
+DES Rafique et al,10.5281/zenodo.20609958,2,2026-12-21,CC BY 4.0 record,local audit,upstream attribution and species
+Vonoprazan,10.1021/acsomega.5c12959,PMC13103789,2026-12-21,CC BY NC ND 4.0,read only,no adapted dataset or commercial use
+Paracetamol,10.1002/cphc.70593,PMC13691287,2026-12-21,CC BY 4.0,local audit,derived and previously examined
+Drug cosolvents,10.17632/g686s23sy5.1,1,2026-12-21,CC BY 4.0 listing only,metadata,403 numerical download
+BigSolDB and MixtureSolDB,reports/phase_3/DATA_RIGHTS_REGISTER.csv,22648301 and 18660057,prior,see inherited ledger,local research,training and redistribution clearance
+NIST ThermoML,10.18434/mds2-2422,2020 archive,prior,see inherited ledger,local validation,third-party source rights
+FastSolv,10.5281/zenodo.13943074,4 checkpoints 1701,prior,MIT snapshot,external comparison only,training provenance and redistribution
+StericX and BitMako,research/phase_2/acquisition.tsv,pinned,prior,MIT or Apache and MIT,isolated tests,not included
+FeOs,research/phase_2/acquisition.tsv,0.11.0,prior,code and parameter terms distinct,isolated tests,parameter bank review
+Linux dependencies,research/phase_4bcd/dependencies.csv,Workbench 0.4.1,prior,per dependency,local build only,notices and transitive terms

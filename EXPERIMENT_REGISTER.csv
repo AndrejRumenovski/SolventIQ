@@ -7,3 +7,6 @@ B4,interior spline,retrospective,benchmarks/phase_4bcd/profiles.csv
 B5,active and stress,sensitivity,benchmarks/phase_4bcd/checks.csv
 B6,Leeds temperature,one source,benchmarks/phase_4bcd/leeds.csv
 B7,reference verification,completed,benchmarks/phase_4bcd/reference.json
+B8,full prediction replay,byte matched,benchmarks/phase_4bcd/replay.log
+B9,external triplet comparison,secondary,benchmarks/phase_4bcd/external.json
+B10,debug and release,passed,benchmarks/phase_4bcd/qa.log

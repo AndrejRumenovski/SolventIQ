@@ -1,0 +1,9 @@
+# Equilibrium and local stability
+
+Preserve constant liquid-minus-solid heat capacity, ln(xγ) = −ΔHfus/R (1/T−1/Tm) + ΔCp/R (u−ln(1+u)), u = Tm/T−1. Natural logs in this equation, log10 x for error. Kelvin, J/mol and J/(mol K) required. The series guard near melting and bracketed root residual ≤1e−10 remain. No thermal parameter inferred from a fit.
+
+New prepared NRTL stores τ12, τ21 and exp(−ατ) only at one temperature. The second derivative of dimensionless mixing free energy is 1/(xy) − 2[τ21 G21²/(x+yG21)³ + τ12 G12²/(y+xG12)³] with y=1−x. Tests compare the Gibbs–Duhem derivative at 297 points, reject a mismatched T and find negative curvature at x=.6 for synthetic α=0 and τ12=τ21=1.5. A positive derivative does not exclude a lower separated state. Global tangent-plane analysis, alternate solid equilibria and verified coefficients are required before routing estimates into decisions.
+
+[FeOs replay](../../benchmarks/phase_4bcd/feos_reference.json) on 104 rows, 14 pairs and two development solutes found zero published binary coefficients among these systems. The zero-k sensitivity MAE .2248 beat ideal .3226, learned residual .4442 and structure .6208 here. Zero is a sensitivity, never a sourced interaction coefficient. Broad historical DSC residual .5135 vs .5995 over 86 groups, 9,238 rows, is a different task. Local FeOs typed code and [PC-SAFT documentation](https://docs.rs/feos/latest/feos/). No new transferable UNIQUAC, UNIFAC or COSMO-SAC parameters or standard states.
+
+[Leeds](../../benchmarks/phase_4bcd/leeds.csv) on 16 systems gave middle .02600 vs .02640, cold .06134 vs .06323, T then reciprocal T. Derived zero-rate dissolution temperatures, one source. No claim of generality. The previous three-anchor modified Apelblat and GP trials remain [historical](../../benchmarks/phase_2/final/temp3_cold.json).

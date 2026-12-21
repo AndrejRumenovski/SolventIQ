@@ -1,0 +1,14 @@
+risk,severity,control,remaining_evidence
+Hidden connected papers or laboratories,high,DOI and connectivity audit,independent custodian and laboratory map
+Model selected after prior public exposure,high,old results labeled retrospective,sealed consecutive new observations
+Wrong chemical or form,critical,identity and evidence gating,expert adjudication including salt hydrate and solvate
+Simultaneous interval too wide,high,report width and rejection cost,prospective utility limits
+Invalid recommendation,critical,decision automation disabled,replicate errors and group validation
+Reporting drift,high,exact scientific field parity tests,site workflow review
+Inventory at risk,high,hot lower endpoint charge check,actual validated bounds
+Wrong phase,critical,curvature and bracket checks,global stability and parameter validation
+Confidential inputs,high,offline private folder and immutable copies,no encryption or hostile file assurance
+Third party software,high,locked Linux snapshot and OSV,unmaintained ttf-parser and notices
+Data permissions,high,ignored raw data and private weights,licensing review
+Throughput generalization,medium,paired timing and regression check,other hosts and analyst tasks
+Scope and support,high,local prototype only,no industrial sponsor or approvals

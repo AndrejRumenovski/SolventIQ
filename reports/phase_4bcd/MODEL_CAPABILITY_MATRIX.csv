@@ -1,0 +1,21 @@
+identifier,version,role,status,scope,validation,limit
+local-logx,1,default interpolation,VERIFIED AND SUPPORTED,reviewed bracketed log x,worksheet plus profile snapshot and rollback,mathematical scope only
+local-reciprocal-logx,1,optional interpolation,VERIFIED AND SUPPORTED,reviewed bracketed log x,independent inverse line and GUI CLI parity,no apparent heat interpretation
+OLS-T,1,global fit,VERIFIED AND SUPPORTED,diagnostic log x,least squares numerical comparison,in-sample only
+OLS-inverse,1,global fit,VERIFIED AND SUPPORTED,diagnostic log x,least squares numerical comparison,in-sample only
+cooling,1,equilibrium calculation,VERIFIED AND SUPPORTED,single liquid unchanged solid,closed balance and Calc,no kinetics
+envelope,1,joint bounds,VERIFIED AND SUPPORTED,provided hot and cold box,corner and inventory checks,coverage not certified
+extended,SIQ2,blind RF,FAILED VALIDATION,archive only,.724957,missed .50
+blend,SIQ2,blind ensemble,FAILED VALIDATION,archive only,.73819,missed .50
+G19,BCD1,blind RF,FAILED VALIDATION,local checkpoints,.74823,wide intervals
+GP,SIQ2-covariance/1,conditional,FAILED VALIDATION,broad,.450895,missed .40
+nearest and offset,SIQ2,conditional controls,EXPERIMENTAL,historical,broad .4754,not qualified
+half,BCD1,conditional,EXPERIMENTAL,fixed ten,.19059,33 groups only
+sharp kernel,BCD1,conditional,EXPERIMENTAL,fixed ten,.20411,ranking loss
+pair and list,P3,ranking,EXPERIMENTAL,historical,six queries,no decisive advantage
+phase1 and RK,SIQ2,endpoint mixtures,FAILED VALIDATION,mole and mass,.19099 and .20386,missed .15
+natural spline,BCD1,interior mixtures,EXPERIMENTAL,anchors needed,.05037 and .06615 at two,phase unknown
+GNN and boosting,SIQ2,blind,FAILED VALIDATION,historical,above .50,not shipped
+physical residual,SIQ2,DSC subset,EXPERIMENTAL,86 groups,.51345,thermal evidence required
+PC-SAFT,FeOs 0.11,research probe,BLOCKED,two solutes,no published k for these pairs,rights and coverage
+FastSolv,1701,external comparator,BLOCKED,local reproduction only,exposure unresolved,never shipped

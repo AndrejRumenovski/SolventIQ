@@ -1,0 +1,57 @@
+id,alternative,primary URL,evidence
+01,DWSIM Premium+,https://dwsim.org/help/main/60-overview.html,preserved source register
+01,DWSIM Premium+,https://dwsim.org/help/main/63-results.html,4BCD source check
+01,DWSIM Premium+,https://dwsim.org/help/main/67-fitting-nrtl-to-the-measured-points.html,preserved source register
+01,DWSIM Premium+,https://dwsim.org/help/main/61-how-the-solubility-is-calculated.html,preserved source register
+01,DWSIM Premium+,https://dwsim.org/help/main/161-automation.html,preserved source register
+02,BIOVIA COSMOquick,https://www.3ds.com/products/biovia/cosmo-rs/cosmoquick,preserved source register
+02,BIOVIA COSMOquick,https://www.3ds.com/fileadmin/PRODUCTS-SERVICES/BIOVIA/PDF/BIOVIA-cosmoquick-datasheet.pdf,preserved source register
+03,BIOVIA COSMOtherm,https://www.3ds.com/products/biovia/cosmo-rs/cosmotherm,preserved source register
+03,BIOVIA COSMOtherm,https://www.3ds.com/support/documentation/t81-2026-notification-regarding-biovia-cosmotherm-2027,preserved source register
+03,BIOVIA COSMOtherm,https://www.3ds.com/assets/invest/2025-04/biovia-cosmotherm-ds.pdf,preserved source register
+04,SCM AMS COSMO-RS,https://www.scm.com/amsterdam-modeling-suite/cosmo-rs/,preserved source register
+04,SCM AMS COSMO-RS,https://www.scm.com/doc.2026/Tutorials/COSMO-RS/COSMO-RS_overview_properties.html,preserved source register
+04,SCM AMS COSMO-RS,https://www.scm.com/doc/COSMO-RS/pyCRS_Overview.html,preserved source register
+04,SCM AMS COSMO-RS,https://www.scm.com/pricing-and-licensing/,preserved source register
+04,SCM AMS COSMO-RS,https://www.scm.com/wp-content/uploads/pdfs/2014/COSMO-RS.pdf,preserved source register
+05,HSPiP,https://hansen-solubility.com/HSPiP/,preserved source register
+05,HSPiP,https://www.hansen-solubility.com/buy-HSPiP-software.php,preserved source register
+05,HSPiP,https://hansen-solubility.com/buy-HSPiP-software.php,4BCD source check
+06,MIT ASKCOS and SolProp,https://askcos.mit.edu/guide/3-Advanced-Usage/3.5-Utilities.html,preserved source register
+06,MIT ASKCOS and SolProp,https://askcos.mit.edu/solprop?tab=solscreen,preserved source register
+06,MIT ASKCOS and SolProp,https://github.com/fhvermei/SolProp_ML,preserved source register
+06,MIT ASKCOS and SolProp,https://doi.org/10.1021/jacs.2c01768,preserved source register
+07,FastSolv,https://askcos.mit.edu/solprop?tab=solscreen,preserved source register
+07,FastSolv,https://github.com/JacksonBurns/fastsolv,preserved source register
+07,FastSolv,https://www.nature.com/articles/s41467-025-62717-7,preserved source register
+07,FastSolv,https://zenodo.org/records/13943074,4BCD source check
+08,Aspen Plus,https://solutions.aspentech.com/en/products/engineering/batch-modeling-in-aspen-plus,preserved source register
+08,Aspen Plus,https://www.aspentech.com/en/resources/on-demand-webinars/deliver-consistent-quality-of-solids-using-crystallization-modeling,preserved source register
+08,Aspen Plus,https://home.aspentech.com/-/media/aspentech/home/resources/faq-documents/pdfs/fy19/q1/at-04178-faq-batch-process-improvement-jp.pdf?sc_lang=ru,preserved source register
+08,Aspen Plus,https://solutions.aspentech.com/-/media/aspentech/home/resources/case-study/pdfs/fy20/q3/at-05625-japan-pharma-cs-2020-0210.pdf?sc_lang=en,preserved source register
+08,Aspen Plus,https://www.aspentech.com/en/products/engineering/aspen-plus,4BCD source check
+09,METTLER TOLEDO Dynochem,https://www.scale-up.com/dynochem,preserved source register
+09,METTLER TOLEDO Dynochem,https://www.mt.com/us/en/home/products/L1_AutochemProducts/scale-up-systems/dynochem.html,4BCD source check
+09,METTLER TOLEDO Dynochem,https://www.mt.com/gb/en/home/applications/L1_AutoChem_Applications/L2_Crystallization.html,preserved source register
+09,METTLER TOLEDO Dynochem,https://sushelp.scale-up.com/help/overview.aspx,preserved source register
+09,METTLER TOLEDO Dynochem,https://sushelp.scale-up.com/help/DCfunctions.html,preserved source register
+10,Technobis Crystal16 and CrystalClear,https://www.crystallizationsystems.com/products/crystal16/,preserved source register
+10,Technobis Crystal16 and CrystalClear,https://www.crystallizationsystems.com/applications/solubility/,preserved source register
+10,Technobis Crystal16 and CrystalClear,https://pubs.acs.org/doi/10.1021/acs.oprd.9b00275,preserved source register
+11,Siemens gPROMS FormulatedProducts,https://www.siemens.com/en-us/products/gproms/formulated-products/,preserved source register
+12,Schrödinger Materials Science,https://www.schrodinger.com/materials-science/solutions/pharmaceutical-formulations-delivery/,preserved source register
+12,Schrödinger Materials Science,https://www.schrodinger.com/materials-science/learn/white-papers/pharmaceutical-formulation/,preserved source register
+12,Schrödinger Materials Science,https://www.schrodinger.com/wp-content/uploads/2022/05/25_326_Pharmaceutical-Formulation_Application-Note_Mkt_R4-2_Digital.pdf,preserved source register
+13,Compular Lab,https://www.compulartech.com/applicationareas/pharma,preserved source register
+14,Citrine Platform,https://citrine.io/solution/ai/,preserved source register
+14,Citrine Platform,https://github.com/CitrineInformatics/citrine-python,preserved source register
+14,Citrine Platform,https://citrine.io/media-post/citrine-informatics-and-perstorp-partner-to-accelerate-alkyd-emulsion-innovation-using-ai/,preserved source register
+15,Revvity Signals One,https://revvitysignals.com/solutions/chemicals-and-materials,preserved source register
+15,Revvity Signals One,https://revvitysignals.com/case-study/successfully-implementing-trilogy-notebook-material-libraries-and-inventory,preserved source register
+16,Lilly in-house solvent selection portal,https://pubmed.ncbi.nlm.nih.gov/30905703/,preserved source register
+16,Lilly in-house solvent selection portal,https://www.sciencedirect.com/science/article/abs/pii/S0022354919301595,preserved source register
+17,APC solvent selection service,https://approcess.com/services/solvent-selection,preserved source register
+18,Ardena solid-state screening,https://ardena.com/services/solid-state/solid-state-research-quote/,preserved source register
+19,LibreOffice Calc,https://www.libreoffice.org/discover/calc/,4BCD source check
+20,FeOs,https://docs.rs/feos/latest/feos/,4BCD source check
+21,Solvmate,https://doi.org/10.1039/D4DD00138A,preserved source register

@@ -3,7 +3,7 @@
   "responsibilities": [
     "single lead for Phases 4B-4D"
   ],
-  "status": "verification and report",
+  "status": "local qualification",
   "completed": [
     "reviewed historical evidence and isolated development",
     "pinned replay",
@@ -15,7 +15,10 @@
     "paired profiling",
     "Leeds one-source case",
     "FeOs and StericX replay",
-    "independent code-path audit"
+    "independent code-path audit",
+    "clean tests and extracted Linux rehearsal",
+    "prediction and reference replay",
+    "matched external triplets"
   ],
   "sources": [
     "https://archive.researchdata.leeds.ac.uk/1075/",
@@ -44,7 +47,7 @@
     "local pinned inputs"
   ],
   "next_actions": [
-    "final QA",
-    "scorecards and report"
+    "review scorecards and educational material",
+    "render and review PDF"
   ]
 }

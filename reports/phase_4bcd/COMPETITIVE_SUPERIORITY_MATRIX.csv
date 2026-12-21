@@ -1,0 +1,34 @@
+Task,Competitor,Competitor result,SolventIQ result,Evaluation population,Input parity,Statistical uncertainty,Runtime parity,Memory,Evidence quality,Verdict
+Direct,DWSIM Premium+,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,BLOCKED BY ACCESS
+Direct,BIOVIA COSMOquick,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,BLOCKED BY ACCESS
+Direct,BIOVIA COSMOtherm,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,BLOCKED BY ACCESS
+Direct,SCM AMS COSMO-RS,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,BLOCKED BY ACCESS
+Selection substitute,HSPiP,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,BLOCKED BY ACCESS
+Direct,MIT ASKCOS and SolProp,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,SCIENTIFICALLY INCOMPARABLE
+Process suite,Aspen Plus,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,BLOCKED BY ACCESS
+Direct process suite,METTLER TOLEDO Dynochem,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,BLOCKED BY ACCESS
+Instrument and complement,Technobis Crystal16 and CrystalClear,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,BLOCKED BY ACCESS
+Process suite,Siemens gPROMS FormulatedProducts,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,BLOCKED BY ACCESS
+Molecular platform,Schrödinger Materials Science,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,BLOCKED BY ACCESS
+Molecular screening,Compular Lab,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,UNVERIFIED
+Materials informatics,Citrine Platform,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,UNVERIFIED
+Materials informatics and record system,Revvity Signals One,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,SCIENTIFICALLY INCOMPARABLE
+Internal substitute,Lilly in-house solvent selection portal,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,UNVERIFIED
+Outsourcing substitute,APC solvent selection service,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,SCIENTIFICALLY INCOMPARABLE
+Outsourcing substitute,Ardena solid-state screening,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,SCIENTIFICALLY INCOMPARABLE
+control,Solvmate,NA,NA,no common evaluation,unestablished,NA,NA,NA,documentation only,UNVERIFIED
+blind MAE,FastSolv,0.4178274903013814,0.6978037316612425,matched 21037 rows 217 groups,"same SMILES and K, approximate target map","macro SIQ minus external 0.2376 [0.1685186831071148, 0.3150353504657879]",unmatched,unmatched,"executed, exposure unresolved",BLOCKED BY DATA
+blind MAE,FastSolv,0.20557852896456,0.7086221589814772,possible_v1 10926 rows 106 groups,"same SMILES and K, approximate target map","macro SIQ minus external 0.5351 [0.43804479883729375, 0.6415276815866966]",unmatched,unmatched,"executed, exposure unresolved",BLOCKED BY DATA
+blind MAE,FastSolv,0.6471848388886735,0.6861132819628069,outside_v1 10111 rows 115 groups,"same SMILES and K, approximate target map","macro SIQ minus external -0.0330 [-0.11148013153063388, 0.03870631608107274]",unmatched,unmatched,"executed, exposure unresolved",STATISTICALLY INCONCLUSIVE
+blind MAE,FastSolv,0.6834727313433775,0.6052731832565045,absent_v2 2819 rows 27 groups,"same SMILES and K, approximate target map","macro SIQ minus external -0.0907 [-0.23065373470447426, 0.04624748924088532]",unmatched,unmatched,"executed, exposure unresolved",STATISTICALLY INCONCLUSIVE
+first hit vs extended,FastSolv,0.737045203969129,0.5551267916207276,matched 1814 panels 183 groups,same complete triplets with no references,"delta versus external [-0.23354085030814317, -0.13483951284009554]",unmatched,unmatched,"secondary, exposure unknown",BLOCKED BY DATA
+first hit vs G19,FastSolv,0.737045203969129,0.5231532524807057,matched 1814 panels 183 groups,same complete triplets with no references,"delta versus external [-0.26378896307273925, -0.1671727224811053]",unmatched,unmatched,"secondary, exposure unknown",BLOCKED BY DATA
+first hit vs extended,FastSolv,0.6039488966318235,0.5481997677119629,outside_v1 861 panels 93 groups,same complete triplets with no references,"delta versus external [-0.12328970246510343, 0.004018770169350076]",unmatched,unmatched,"secondary, exposure unknown",STATISTICALLY INCONCLUSIVE
+first hit vs G19,FastSolv,0.6039488966318235,0.48664343786295006,outside_v1 861 panels 93 groups,same complete triplets with no references,"delta versus external [-0.19222891079508728, -0.04139969659111202]",unmatched,unmatched,"secondary, exposure unknown",BLOCKED BY DATA
+first hit vs extended,FastSolv,0.5432098765432098,0.5390946502057613,absent_v2 243 panels 27 groups,same complete triplets with no references,"delta versus external [-0.11583135864251745, 0.10526829769736838]",unmatched,unmatched,"secondary, exposure unknown",STATISTICALLY INCONCLUSIVE
+first hit vs G19,FastSolv,0.5432098765432098,0.4444444444444444,absent_v2 243 panels 27 groups,same complete triplets with no references,"delta versus external [-0.22422660555895776, 0.02869147608446332]",unmatched,unmatched,"secondary, exposure unknown",STATISTICALLY INCONCLUSIVE
+first hit vs extended,FastSolv,0.857292759706191,0.5613850996852047,possible_v1 953 panels 93 groups,same complete triplets with no references,"delta versus external [-0.358288896773703, -0.23310798081242848]",unmatched,unmatched,"secondary, exposure unknown",BLOCKED BY DATA
+first hit vs G19,FastSolv,0.857292759706191,0.5561385099685204,possible_v1 953 panels 93 groups,same complete triplets with no references,"delta versus external [-0.36223753261429054, -0.2411477977715362]",unmatched,unmatched,"secondary, exposure unknown",BLOCKED BY DATA
+SLE MAE,FeOs .11 zero k,.22476,.44420 residual,"104 dev rows, two solutes","fusion shared, activity assumptions differ",insufficient solutes,unmatched,unmatched,"executed, no binary parameters",BLOCKED BY DATA
+measured balances,LibreOffice Calc,4 reproduced,4 reproduced,22 synthetic values,yes on arithmetic,numeric within 1e-11,different outputs,NA,executed,PRACTICALLY EQUIVALENT
+ten-reference hit,nearest correction,.71318,.72868,33 components,identical,"[-.01487,.04670]",not timed alone,NA,historical,STATISTICALLY INCONCLUSIVE

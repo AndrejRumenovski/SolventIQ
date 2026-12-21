@@ -1,0 +1,6 @@
+task,method,ms,RSS KiB,scope,verdict
+workbench,synthetic process,3.491,NA,"5 trials, different reports",SCIENTIFICALLY INCOMPARABLE
+legacy,synthetic process,1.912,NA,"5 trials, different reports",SCIENTIFICALLY INCOMPARABLE
+calc,synthetic process,252.35,NA,"5 trials, different reports",SCIENTIFICALLY INCOMPARABLE
+FastSolv,external run,119360,1476796,"cached descriptors, includes overlap audit",UNVERIFIED
+FeOs,parameter probe,730,85908,includes parameter audit,UNVERIFIED

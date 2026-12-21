@@ -1,3 +1,8 @@
 id,scope,state,evidence
 M0,baseline,retrospective,benchmarks/phase_2/models.md
 G19,augmented RF,experimental,benchmarks/phase_4bcd/selection.sha256
+C1,local-logx/1,supported mathematical review,crates/review/src/registry.rs
+C2,local-reciprocal-logx/1,supported mathematical review,crates/review/src/registry.rs
+C3,half nearest and Gaussian,experimental,benchmarks/phase_4bcd/conditional.csv
+C4,interior spline,experimental,benchmarks/phase_4bcd/profiles.csv
+C5,all capability classifications,reviewed,reports/phase_4bcd/MODEL_CAPABILITY_MATRIX.csv

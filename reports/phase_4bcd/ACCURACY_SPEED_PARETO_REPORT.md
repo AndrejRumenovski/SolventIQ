@@ -1,0 +1,5 @@
+# Trade-offs available to a scientist
+
+Two matched blind experiments have both errors and observed cost. A MAE .79976, fit 1.212 s, inference .092 s, 12.23 MB. G19 MAE .74823, fit 2.758 s, inference .190 s, 30.70 MB. Both remain nondominated on that small set. G19 required 5.28 log units for 90.28% simultaneous coverage and missed the blind gate. Cost includes the specific Rust tree implementation and repeated solvent/temperature observations. No uncertainty around single-fit timing. No competitive frontier with unknown or unequal preprocessing.
+
+Decision frontier at k=10 is distinct. Half reached .19059 MAE and 72.87% hit, while nearest retained slightly more true maxima in a two-item list. At k=1 the Gaussian had lower error and the half blend slightly higher hit. No common validated profile follows. See [model inventory](MODEL_CAPABILITY_MATRIX.csv). The only supported use remains measured review with optional bracketed interpolation. Snapshot and reporting improvements transport to this workload independently of any model promotion.
