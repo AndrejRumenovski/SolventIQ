@@ -1,5 +1,11 @@
 # SolventIQ
 
+## Phase 3 · measurement-analysis prototype
+
+[Decision and evidence](reports/phase_3/PHASE_3_FINAL_REPORT.md) · [13-page study](output/pdf/SolventIQ-Phase-3.pdf) · [Workflow](reports/phase_3/PRODUCT_WORKFLOW_GUIDE.md) · [Learning guide](learning/phase_3/LEARNING_GUIDE.md) · [Reproduction](reports/phase_3/REPRODUCING.md)
+
+Run `bash scripts/phase_3/demo.sh` for an offline synthetic review with the cached Rust dependencies. This prototype validates measurements, compares temperature correlations and calculates theoretical equilibrium recovery. It makes no automatic selection. Treat the generated JSON as confidential. Customer demand, external scientific validation and deployment rights remain open. Use the Phase 3 scratch scripts to reproduce archived results.
+
 ## Phase 2 · local research update
 
 [Decision and evidence](reports/phase_2/README.md) · [148-page study](output/pdf/SolventIQ-Phase-2.pdf) · [Benchmarks](benchmarks/phase_2/final/) · [Verification](reports/phase_2/verification.md) · [Phase 3 handoff](reports/phase_2/phase_3.md)

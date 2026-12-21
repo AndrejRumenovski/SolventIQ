@@ -1,0 +1,9 @@
+# Which check changes the decision?
+
+The replayed ten strategies in benchmarks/phase_2/final/workload.csv include uniform order, seeded random (32 paths), high/low recovery, diversity, uncertainty, information, expected improvement, constraint crossing and expected loss. Budgets 0,1,2,3,5,10,all and ceiling of 20% per menu, capped by exhaustion. Correct only the revealed candidate. Maximum-recovery hit and regret use the corrected whole ranking, separately from the floor-constrained gross selection.
+
+At 456 additional reveals, expected loss hit 206 vs highest 202, with 13 vs 12 violations. Component-mean hit difference +1.32 pp [−4.06, +6.71], regret difference −.087 pp [−.237,+.057]. Neither establishes the practical paired advantage. Reproduced, no new test.
+
+**New two-stage policy.** Reveal cheapest forecast over the floor until first verified pass, then check highest remaining recovery. Maintain equal budgets. At one reveal per menu hit .768 vs .747 highest, paired +.0082 [−.0406,+.0582]. At 20%, .814 vs .852, regret .00447 vs .00363 in recovery fraction. Paired hit change −.0304 [−.0731,.0113]. Restricting decisions to measured passes protects simulated feasibility by construction and loses 3 feasible menus here. See OPTIMIZATION_REPORT.md. This is a trade-off, not a replacement for highest first. Changing the gross objective cannot pass the best-recovery gate.
+
+Count warm anchors, review, repeats, exclusions and downstream follow-up. Measurements of time and cost, assay noise, probability of changing a decision at a real site and true counterfactual failures are absent. No Bayesian price-weighted policy or laboratory saving claimed. Compare the incumbent, highest-first with confirmation, and a fixed gross-first sequence with the exact same evidence costs and prespecified abstention loss in a future authorized study. No prompt to a laboratory or autonomous experiment.

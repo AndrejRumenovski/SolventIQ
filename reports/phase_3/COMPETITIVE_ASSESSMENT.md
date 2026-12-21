@@ -1,0 +1,23 @@
+# Which existing workflow would change?
+
+Desktop process development and solid-state laboratories are the intended comparison. Public pages checked 21 December 2026. Documentation establishes capabilities, not measured advantages. A price, support commitment, cloud mode, trial or benchmark absent below remains unverified. No quote request, account, license acceptance or external job.
+
+| Alternative and primary source | Evidence and input | Match status |
+|---|---|---|
+| Competent worksheet | Two warm readings per solvent, log x linear in T and reciprocal T, exact solvent odds, confirmed-high and minimum-gross choices | Reimplemented numerically, no observed scientist time |
+| [FastSolv](https://www.nature.com/articles/s41467-025-62717-7) | Structures and T, neural ensemble, public [weights](https://zenodo.org/records/13943074), local Python | Previously run, results rehashed. No new checkpoint fit |
+| [DWSIM](https://dwsim.org/help/main/61-overview.html) | Local flowsheet and property package, hot/cold screen, [yield, activity and antisolvent outputs](https://dwsim.org/help/main/63-results.html). [Desktop GPLv3](https://dwsim.org/wiki/index.php?title=Licensing) | Documentation. No installed engine or common verified solid inputs and interaction parameters |
+| [BIOVIA COSMOquick](https://www.3ds.com/products/biovia/cosmo-rs/cosmoquick) | Rapid property, solubility, cocrystal and solvate screening | Documentation. No local licensed package |
+| [BIOVIA COSMOtherm](https://www.3ds.com/products/biovia/cosmo-rs/cosmotherm) | Quantum and statistical thermodynamics, chemical potentials in pure and mixed liquids | Documentation. No matched molecular surface and solid inputs |
+| [SCM COSMO-RS](https://www.scm.com/doc/Tutorials/COSMO-RS/COSMO-RS_overview_properties.html) | Activity coefficients and solution properties, AMS tooling, [30-day trial offered](https://www.scm.com/free-trial/) | Documentation. Trial not requested |
+| [HSPiP](https://hansen-solubility.com/HSPiP/) | Hansen parameters and solvent compatibility, Windows. [Price page](https://hansen-solubility.com/buy-HSPiP-software.php) lists USD 1,650 single, 1,450 each for 2–5 and 1,350 each for 6+ online | Different endpoint, no numerical claim |
+| [ASKCOS](https://askcos.mit.edu/guide/11-References/11.1-ASKCOS-related-papers.html) | Web-accessible guide for synthesis and reaction conditions from reaction inputs | Adjacent task, not equilibrium solubility |
+| [Dynochem](https://www.mt.com/us/en/home/products/L1_AutochemProducts/scale-up-systems/dynochem.html) | Process modeling and unit-operation scale-up for chemists and engineers | Documentation only |
+| [Aspen Plus](https://www.aspentech.com/-/media/aspentech/home/resources/faq-documents/pdfs/fy19/q1/at-04178-faq-batch-process-improvement-jp.pdf?sc_lang=en#page=5) | Batch simulation and crystallization kinetics | Requires process data and license |
+| [Technobis Crystal16](https://www.crystallizationsystems.com/products/crystal16/) | Instrument and software workflow using transmissivity and cloud/clear points | Measurement alternative, method equivalence unresolved |
+
+**Equal-information checks.** In the reconstructed worksheet challenge, the historical 665 series favor direct .0661 vs inverse .0735 with article interval crossing zero. The new eight-series case reverses order but ties best solvent even for carry. At 20% confirmation budget the simple highest-first rule retains all 189 feasible menus and gets 88 minimum-gross choices. The two-stage gross policy gets 171 while losing three feasible menus. An informed spreadsheet can implement both. This is a formula benchmark, not a timed customer comparison. A [Crystal Pharmatech case](https://www.crystalpharmatech.com/resources/case-study-crystallization-process-particle-size-bulk-density) also illustrates why stability and morphology can supersede recovery.
+
+**External model.** Phase 2 matched 21,037 compatible zero-reference cases and inverted an approximate density convention. After screening apparent older source overlaps, 10,111 rows gave FastSolv .6472 vs SolventIQ .6861. The component mean SolventIQ-minus-FastSolv difference −.033 [−.1115,.0387] over 115 groups changed direction under weighting. Training exposure unresolved. See research/phase_2/competition.md. The new source case lacks a verified structure/temperature/solid-form mapping for a fair blind comparison. No claim of superiority.
+
+The testable product advantage is catching inconsistent metadata and creating a reproducible audit package locally with low setup burden. Offline execution alone is not unique. No evidence yet of less review time, lower net cost, superior calibration, fewer experiments or preference over site tools.

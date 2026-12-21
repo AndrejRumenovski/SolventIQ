@@ -1,0 +1,22 @@
+stage,command_or_script,result
+inspection,"git status --short --branch, git log --oneline --decorate -30, git ls-files, pdftotext -layout, rustc -V, df -h",clean at 8a8ebc6 before work and 270 GiB free
+isolation,git switch -c phase-3-measured-review,success
+historical,bash scripts/phase_3/baseline.sh,archive and package digests plus 65 tests and 44 science digests matched
+acquisition,bash scripts/phase_3/acquire.sh,4 public inputs staged and ZIP validation passed
+freeze,git commit faaf3f2,registration before outcome extraction and new fit
+development,cargo build --release --manifest-path experiments/phase_3/Cargo.toml,initial incomplete forest module and borrowed lifetime failed during edits then owned keys and completed module fixed
+development,cargo metadata --offline --format-version 1,root lock added only local review package
+study,cargo build --release --locked --manifest-path experiments/phase_3/Cargo.toml,success
+study,"solventiq-study source, forest, rank, mix, decision",five tasks completed and private traces hashed
+diagnostic,cargo run --release --locked --manifest-path experiments/phase_3/Cargo.toml -- diagnostics,extension 48f4188 scored separately
+format,cargo fmt -p solventiq-review and cargo fmt --manifest-path experiments/phase_3/Cargo.toml,development formatting corrected then checks passed
+review,cargo test --locked -p solventiq-review,9 tests passed after table addition
+qualification,bash scripts/phase_3/check.sh,Git archives e793ef3 and 6a4185b passed with 63 then 64 tests
+replay,bash scripts/phase_3/replay.sh,12 original result hashes matched with freshly regenerated prior inputs and 13 including diagnostics matched on staged inputs
+profile,bash scripts/phase_3/profile.sh,three thread settings and 50 CLI demos matched
+probes,bash scripts/phase_3/auxiliary.sh,matched BitMako outputs and 28 economic scenarios plus dependency declarations
+reference,OPENBLAS_NUM_THREADS=1 .venv/bin/python scripts/phase_3/verify.py,reference.json and second run matched
+demo,bash scripts/phase_3/demo.sh,matched expected.json
+report,.venv/bin/python scripts/phase_3/report.py,13 selectable pages generated
+layout,pdftoppm -png -scale-to 740 output/pdf/SolventIQ-Phase-3.pdf tmp/pdfs/phase3/p,all pages visually checked
+integrity,bash scripts/phase_3/validate.sh,source and result manifests plus document checks

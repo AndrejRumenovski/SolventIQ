@@ -1,13 +1,17 @@
 {
   "id": "19",
   "responsibilities": "Phase 3 sole lead, local science, prototype and qualification",
-  "status": "registered and implemented",
+  "status": "complete with external gates blocked",
   "completed": [
     "history, source, protocols and evidence review",
     "two supplemental archives",
     "65 baseline tests and 44 replay digests",
     "matched Rust experiments",
-    "local review CLI"
+    "local review CLI",
+    "clean qualification 64 tests",
+    "independent arithmetic and new source audit",
+    "commercial review",
+    "learning guide and PDF"
   ],
   "sources": [
     "https://doi.org/10.3390/pharmaceutics18060657",
@@ -17,23 +21,32 @@
     "reports/phase_3/PROJECT_STATE.md",
     "crates/review",
     "experiments/phase_3",
-    "benchmarks/phase_3"
+    "benchmarks/phase_3",
+    "learning/phase_3",
+    "scripts/phase_3",
+    "reports/phase_3",
+    "output/pdf/SolventIQ-Phase-3.pdf"
   ],
   "findings": [
     "Historical panels exhausted",
     "Six-choice accuracy moves little despite MAE gain",
-    "Perfect confirmation is a different task"
+    "Perfect confirmation is a different task",
+    "Measurements improve error without reliable top-choice gain",
+    "High confirmation retains 187 but finds 63 minima",
+    "Commercial qualification unproven"
   ],
   "unresolved": [
     "external evidence",
-    "customer authorization"
+    "customer authorization",
+    "useful simultaneous width",
+    "solid and site qualification",
+    "security and rights",
+    "verified economics"
   ],
   "dependencies": [
     "local snapshots"
   ],
   "next_actions": [
-    "clean verification",
-    "economic and competitor evidence",
-    "report"
+    "independent custody and discovery only after authorization"
   ]
 }

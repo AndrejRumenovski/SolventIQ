@@ -1,0 +1,20 @@
+dimension,gate,task,evidence,decision,feature
+science,MAE below 0.50,blind Phase 2,0.724957 on 247 groups,FAIL,blind estimate disabled
+science,MAE below 0.40,one reference broad,0.450895 on 203 groups,FAIL,other-solvent prediction disabled
+science,MAE below 0.15,mole endpoints,0.190995,FAIL,mixture optimization disabled
+science,MAE below 0.15,mass endpoints,0.203859,FAIL,mixture optimization disabled
+science,recall above 70% and precision at least 50%,mole endpoint enhancement,62.94% and 40.48%,FAIL,enhancement alerts disabled
+science,recall above 70% and precision at least 50%,mass endpoint enhancement,32.90% and 32.58%,FAIL,enhancement alerts disabled
+science,simultaneous external at least 90% at useful width,temperature transport,136 of 151 historical only and width unapproved,UNPROVEN,no coverage claim
+science,risk below 5% plus retention at least 90%,unconfirmed 75% floor,margin 1 of 152 failed but only 151 of 189 retained,FAIL,no selection
+science,paired practical benefit without feasibility deterioration,20% checks,loss vs highest hit CI crosses zero and one more failure,FAIL,no adaptive instruction
+technical,locked build and tests,local archive,64 tests plus original 65 separately,LOCAL PASS,review prototype
+technical,determinism and provenance,synthetic workflow,hash and byte agreement with versioned artifacts,LOCAL PASS,local JSON
+technical,numerical and invalid input controls,supported domain,synthetic tests and reference paths,LOCAL PASS,review only
+technical,external reproducibility and security,customer environment,no signed release or site controls,BLOCKED,no distribution
+commercial,segment and measurable problem,recurring CDMO panels,public capabilities only,HYPOTHESIS,discovery only
+commercial,competitive advantage,incumbent process,no timed comparison,UNPROVEN,no superiority claim
+commercial,buyer benefit,paid deployment,no verified savings,UNPROVEN,no ROI claim
+commercial,provider margin and capacity,annual economics,reference break-even exceeds capacity,UNPROVEN,no launch
+commercial,rights and scientific validation,site study,approvals and measurements absent,BLOCKED,no pilot
+commercial,purchase or paid pilot,customer decision,no expressed interest or budget,BLOCKED,no sales claim

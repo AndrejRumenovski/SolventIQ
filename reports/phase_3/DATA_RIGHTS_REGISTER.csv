@@ -1,0 +1,10 @@
+asset,terms,local_analysis,training,commercial,redistribution,next_review,source
+BigSolDB 2.2,CC BY 4.0 record,yes,local development only,unresolved,hold,verify attribution and upstream terms,https://zenodo.org/records/22648301
+MixtureSolDB,CC BY 4.0 record,yes,local development only,unresolved,hold,overlaps and attribution,https://zenodo.org/records/18660057
+ThermoML,publisher cooperation,historical diagnostics,hold,unresolved,hold,SRD and publisher distinctions,https://www.nist.gov/open/license
+Wen et al.,CC BY 4.0 article,supplement case,no,unresolved,hold,verify attachment grant and third party exclusions,https://doi.org/10.3390/pharmaceutics18060657
+Ren et al.,CC BY 4.0 article,inventory,no,unresolved,hold,verify attachment grant and provenance,https://doi.org/10.3390/molecules31111855
+FastSolv,MIT signal,isolated prior audit,no,unresolved,hold,weights and training history,https://zenodo.org/records/13943074
+FeOs parameters,source-specific,prior probe,no,unresolved,hold,pair provenance and grant,https://doi.org/10.1007/s10765-023-03290-3
+Prior records incl NC supplements,per file,retain prior dispositions,no new use,unresolved,hold,see inherited source-by-source matrix,research/intellectual_property/dataset_rights_matrix.csv
+Customer data,no agreement,no,no,no,no,get scoped permission first,none

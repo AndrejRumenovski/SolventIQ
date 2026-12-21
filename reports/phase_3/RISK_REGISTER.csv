@@ -1,0 +1,15 @@
+id,severity,exposure,control,residual,owner_for_next_stage
+01,critical,site or customer records absent,block prospective scoring,obtain written permission and custodian,sponsor
+02,critical,solid form or species changes,deny unsupported single solid assumptions,form and batch verification,solid state scientist
+03,high,duplicate DOI alias or repeated endpoint,connected split and graph replay,assess shared laboratories and source reuse,data steward
+04,high,training exposure and rights,exclude weights from CLI,parameter attribution and notice review,rights reviewer
+05,critical,unusable width,show scenario origin and abstain,agree simultaneous width before escrow,statistician
+06,critical,wrong gross choice,review only and confirmation stress,real uncertainty and inventory,process scientist
+07,high,mass and mole confusion,require declared basis,exclude volume and unverified density,assay lead
+08,critical,confidentiality loss,no network or implicit export,secure workspaces and support controls,IT owner
+09,high,unsubstantiated demand,prohibit launch,measured cost and funded sponsor,founder
+10,high,weak competitive case,worksheet and highest confirmation controls,observe users and licensed incumbent,product owner
+11,high,partial artifact on crash,new path and checksum review,atomic artifact lifecycle and signing,engineer
+12,high,limits of single author verification,second implementation and locked hashes,independent blinded assessment,external custodian
+13,high,unstable extreme inputs and malicious files,strict schema and numerical checks,resource limits and separate security testing,engineer
+14,high,old script rewrites historical data,use archive replay and checksums,keep older environments isolated,maintainer
